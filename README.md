@@ -1,11 +1,11 @@
-# Blender Sign Studio (ASL)
+# Blender ASL Cheremes
 
 Build signing game characters, tutors, VTubers. Base: open
 source Amazon Sumerian Hosts SDK, Babylon.js. Contents:
 158-sign ASL dictionary (58 validated v1 + 100 v2), 23
 reviewed engine clips on the Fiona rig, headless Blender
 scripts that rebuild every still and clip.
-[Watch it run](https://bryanchasko.com/blender-sign-studio/?host=fiona&shot=signing):
+[Watch it run](https://bryanchasko.com/blender-asl-cheremes/?host=jay&shot=signing):
 live page, host signing.
 [All 23 clips](https://github.com/bryanchasko/blender-sign-studio-asl-public/releases/tag/v0.2-batch5):
 finished .glb files. The tutorial builds them below — start
@@ -19,6 +19,9 @@ final ASL. Hand-adjust in Blender or fine-tune
 programmatically before calling any sign correct. Breadth is
 the win: 158 labeled, close signs as in-Blender references
 (58 validated v1 + 100 v2). No starting from scratch.
+November scorecard: 115 signs scored (16 ship / 94 fix /
+5 re-author); only 23 clipped publicly. 158 is the lexicon
+entry count, not the playable count.
 
 Method: Muse Code workflows split the work across focused
 subagents — renders, lexicon, evidence tables, site — while
@@ -31,9 +34,9 @@ Blender, export one clip.
 
 <img src="docs/assets/live-fiona-face.png" width="760" alt="Fiona on the live signing page: face camera, sign deck with practice rings, lineup strip, transport bar">
 
-The live page: face camera on Fiona, sign deck with practice
+The live page: face camera on Jay, sign deck with practice
 rings, lineup strip with up/down/remove, transport with
-timeline blocks, quiz mode. Shot 2026-11-05, ?host=fiona&shot=face.
+timeline blocks, quiz mode. Live version v0.142, ?host=jay&shot=face.
 
 ## Requirements
 

@@ -99,4 +99,6 @@ single concept) over both streaming and non-streaming
 paths — while image generation on the same key succeeds.
 Verdict: the wall is endpoint-side (sam-3.1 capacity or
 provisioning on this account), not the request. Verdicts
-stay author-inspected until a call succeeds.
+stay author-inspected until a call succeeds. Wave spend to
+date: 7 images, 2 transcripts, 0 SAM masks. No hand-check
+claim is made from SAM.

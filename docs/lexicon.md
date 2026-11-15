@@ -52,6 +52,10 @@ THAT form, HERE vs THIS.
 per `docs/asl-gloss-core-rules.md` — all entries are `proposed`,
 pending AI review. Ships only after passing `docs/ai-review.md`.
 
+Private signs repo holds 129 v2 signs (116 reviewed / 13
+proposed); delta 29 with 3 blocked clip-null (AUTO, MESH,
+WAY). Port to this fork is open behind issue #2.
+
 Sources:
 
 - CNCF Cloud Native Glossary (https://github.com/cncf/glossary) —

@@ -9,6 +9,13 @@ main, and a greetings bake is in flight. Track it in
 [issue #2](https://github.com/bryanchasko/blender-sign-studio-asl-public/issues/2),
 the upstream port queue.
 
+November scorecard (115 scored, verdicts fix 94 / re-author
+5 / ship 16) is the current denominator. Ship is 16, not 115.
+SIX, SEVEN, EIGHT carry thumb-contact FLAG; 9 stock emotes
+are unjudged. Private lexicon.v2 is 129 signs (116 reviewed /
+13 proposed); this fork holds 100 proposed / 0 reviewed.
+Port is open behind issue #2.
+
 Five signs carry the full comparison: human reference, Muse
 Image output with its exact prompt, the rig still, and a
 verdict. The table judges each side against the reference

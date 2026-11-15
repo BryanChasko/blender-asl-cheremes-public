@@ -42,6 +42,12 @@ Total: 13/24. Ship bar fails: rows 6 and 11 score 0.
 A row without a screenshot is a hypothesis, not a finding.
 File it as "unconfirmed" or do not file it.
 
+> Freshness note (2026-11-15): audits below pin to v0.074 /
+> v0.077 on the old URL. Live is v0.142 on
+> blender-asl-cheremes. Totals are stale. Re-run pixel-grounded
+> on the live URL before quoting any total. Do not copy
+> 18/24 or 21/24 as current.
+
 ## Audit 2026-11-05 (evening) — evolved build (v0.074)
 
 Same method. Screenshots `docs/site-audit/20`–`26`.
