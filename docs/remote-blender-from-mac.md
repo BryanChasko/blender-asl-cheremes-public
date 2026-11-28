@@ -1,127 +1,178 @@
-# Remote Blender from a Mac: view the THANK-YOU animation
+# Remote Blender from a Mac: watch THANK-YOU in the Blender window
 
-This guide covers running Blender on a remote Linux render box
-from a Mac over SSH. You render and export a sign there, then
-watch it on the Mac. THANK-YOU on the Fiona rig is the worked
-example. Run every Blender command from the repo root on the
-remote host.
+This guide runs the interactive Blender window on a Linux render
+box and shows it on a Mac's display. THANK-YOU on the Fiona rig
+is the worked example. Blender, the rig, and this repo stay on the
+Linux box. The Mac only displays the window and sends mouse and
+keyboard input.
 
-Placeholders: `<render-host>` is your Linux box's SSH host or
-alias. `<repo>` is the path to this repo on that host.
-`<rig-root>` is the rig folder described in the README section
-"Get a rig".
+Placeholders used below:
+
+| placeholder     | meaning                                                 |
+| --------------- | ------------------------------------------------------- |
+| `<render-host>` | the Linux box's SSH host or alias, as used from the Mac |
+| `<repo>`        | this repo's path on the Linux box                       |
+| `<rig-root>`    | the rig folder from the README section "Get a rig"      |
+
+Two ways to get the window onto the Mac:
+
+| path                         | Mac needs                    | Linux box needs     | status 2026-11-28 |
+| ---------------------------- | ---------------------------- | ------------------- | ----------------- |
+| A: virtual display over VNC  | built-in Screen Sharing only | Xvfb, x11vnc        | verified          |
+| B: X11 forwarding (`ssh -Y`) | XQuartz (admin install)      | `X11Forwarding yes` | not verified      |
+
+Path A needs no installs on the Mac, so it comes first.
 
 ## Prerequisites
 
-| item                     | where  | check                                          |
-| ------------------------ | ------ | ---------------------------------------------- |
-| SSH access               | Mac    | `ssh <render-host> true` exits 0               |
-| Blender 5.2 LTS          | remote | `blender --version` prints `Blender 5.2.x LTS` |
-| this repo, cloned        | remote | `<repo>/scripts/blender/` exists               |
-| Fiona rig                | remote | `<rig-root>/fiona/fiona.glb` exists            |
-| Blender 5.2 LTS (viewer) | Mac    | optional, for interactive playback             |
+| item                | where     | check                                      |
+| ------------------- | --------- | ------------------------------------------ |
+| SSH from Mac to box | Mac       | `ssh <render-host> true` exits 0           |
+| Blender 5.2 LTS     | Linux box | `blender --version` prints `Blender 5.2.x` |
+| Xvfb and x11vnc     | Linux box | `command -v Xvfb x11vnc` prints two paths  |
+| this repo           | Linux box | `<repo>/scripts/blender/` exists           |
+| Fiona rig           | Linux box | `<rig-root>/fiona/fiona.glb` exists        |
 
-The commands below call the binary as `blender`. If yours is
-named `blender-5.2`, swap the name.
+If `xvfb` or `x11vnc` is missing, install them with the box's
+package manager. On Debian or Ubuntu that is
+`sudo apt install xvfb x11vnc`.
 
-## Path A: headless render, view on the Mac (verified)
+## Path A: Blender on a virtual display, viewed with Screen Sharing
 
-This path needs no remote display. It works over plain SSH.
+### 1. Export the THANK-YOU clip on the Linux box
 
-1. Connect and set up:
+```bash
+ssh <render-host>
+cd <repo>
+export RIG_DIR=<rig-root>
+mkdir -p /tmp/asl-gui
+blender -b --factory-startup --python-exit-code 1 \
+  -P scripts/blender/export_sign_clip.py -- \
+  --sign thank-you --rig fiona --out /tmp/asl-gui/sign-thank-you-fiona.glb
+# CLIP_OK /tmp/asl-gui/sign-thank-you-fiona.glb action=thank-you
+```
 
-   ```bash
-   ssh <render-host>
-   cd <repo>
-   export RIG_DIR=<rig-root>
-   mkdir -p /tmp/asl-thank-you-test
-   ```
+### 2. Start a virtual display and a VNC server bound to localhost
 
-2. Render the citation still:
+Still on the Linux box. The VNC server listens on 127.0.0.1 only,
+so it is reachable only through the SSH tunnel in step 4. The
+password file is per session; pick any throwaway password.
 
-   ```bash
-   blender -b --factory-startup --python-exit-code 1 \
-     -P scripts/blender/render_host_shots.py -- \
-     --out-dir /tmp/asl-thank-you-test --shot sign-thank-you --rig fiona
-   # RENDER_OK /tmp/asl-thank-you-test/spike-sign-thank-you.png posed=36
-   ```
+```bash
+mkdir -p ~/.vnc-blender && chmod 700 ~/.vnc-blender
+x11vnc -storepasswd ~/.vnc-blender/passwd   # prompts for a session password
+nohup Xvfb :77 -screen 0 1920x1080x24 +extension GLX \
+  > ~/.vnc-blender/xvfb.log 2>&1 &
+nohup x11vnc -display :77 -localhost -rfbport 5977 \
+  -rfbauth ~/.vnc-blender/passwd -forever -shared -noxdamage \
+  > ~/.vnc-blender/x11vnc.log 2>&1 &
+ss -ltn | grep 5977   # expect 127.0.0.1:5977 LISTEN
+```
 
-3. Export the 72-frame engine clip:
+### 3. Open Blender on that display with THANK-YOU loaded
 
-   ```bash
-   blender -b --factory-startup --python-exit-code 1 \
-     -P scripts/blender/export_sign_clip.py -- \
-     --sign thank-you --rig fiona \
-     --out /tmp/asl-thank-you-test/sign-thank-you-fiona.glb
-   # CLIP_OK /tmp/asl-thank-you-test/sign-thank-you-fiona.glb action=thank-you
-   ```
+`scripts/blender/open_sign_in_gui.py` does the README's GUI steps
+for you. It starts from an empty scene, imports the rig and the
+clip, and hides the clip's own armature. Then it puts the
+`thank-you` action on Fiona's armature, switches the bottom editor
+to Action Editor, frames Fiona, and jumps to the chosen frame.
+Add `--play` to start playback.
 
-4. From a Mac terminal, pull the outputs and the rig:
+```bash
+cd <repo>
+DISPLAY=:77 nohup blender -P scripts/blender/open_sign_in_gui.py -- \
+  --rig <rig-root>/fiona/fiona.glb \
+  --clip /tmp/asl-gui/sign-thank-you-fiona.glb \
+  --frame 20 > ~/.vnc-blender/blender.log 2>&1 &
+sleep 10; grep GUI_OK ~/.vnc-blender/blender.log
+# GUI_OK rig=Armature action=thank-you frame=20
+```
 
-   ```bash
-   mkdir -p ~/Downloads/asl-thank-you
-   scp '<render-host>:/tmp/asl-thank-you-test/*' ~/Downloads/asl-thank-you/
-   scp -r '<render-host>:<rig-root>/fiona' ~/Downloads/asl-thank-you/
-   open ~/Downloads/asl-thank-you/spike-sign-thank-you.png
-   ```
+On a first run of Blender 5.2, a "Create New Preferences" dialog
+covers the viewport. Click "Save New Preferences" once in the
+window and it stays gone.
 
-5. Play the clip in Blender on the Mac. Open Blender and delete
-   the cube. Import `fiona/fiona.glb` with
-   `File > Import > glTF 2.0`, then import
-   `sign-thank-you-fiona.glb` the same way. Open a Dope Sheet
-   and switch it to Action Editor. Select Fiona's armature, pick
-   the `thank-you` action, then press Spacebar. At frame 36 the
-   fingertips of the flat hand touch the chin.
+### 4. On the Mac: tunnel and open Screen Sharing
 
-The clip carries animation on the armature only, with no mesh.
-That is why you import the rig first.
+```bash
+ssh -f -N -L 5977:localhost:5977 <render-host>
+open vnc://localhost:5977
+```
 
-## Path B: the live web viewer (no Blender needed)
+Screen Sharing asks for the session password from step 2. The
+Blender window then fills the Screen Sharing window.
 
-Open this URL in a browser on the Mac:
+### 5. Watch the sign
 
-<https://bryanchasko.com/blender-asl-cheremes/?host=fiona&shot=signing>
+In the Blender window, hover over the viewport and press Spacebar
+to play. Spacebar again stops. Drag the playhead in the Action
+Editor to scrub. Frame 20 is the chin contact: the flat hand's
+fingertips touch the chin.
 
-Set `host=` to pick a different rig. If a fresh deploy still
-shows old content, add a cache buster such as `&bust=1`.
+![Blender on the render box at frame 20 of thank-you, viewed over Screen Sharing](assets/remote-gui-thank-you-frame20.webp)
 
-## Path C: the remote Blender window (not verified)
+Expect about 3 frames per second. Xvfb has no GPU, so Blender
+draws the viewport with software OpenGL. Scrubbing frame by frame
+reads better than live playback.
 
-You can drive the Blender GUI on the remote host from the Mac.
-The test run below did not verify this path.
+### 6. Shut down
 
-| option         | remote side                          | Mac side                                             |
-| -------------- | ------------------------------------ | ---------------------------------------------------- |
-| X11 forwarding | `X11Forwarding yes` in `sshd_config` | install XQuartz, then `ssh -Y <render-host> blender` |
-| VNC            | x11vnc against a running X display   | Screen Sharing or any VNC client over an SSH tunnel  |
+On the Linux box:
 
-Over X11 forwarding, the remote host renders the viewport and
-streams it to the Mac. Expect lag, and expect OpenGL errors with
-some XQuartz setups. VNC needs a running desktop session on the
-remote host. For watching a sign, Path A is faster.
+```bash
+pkill -f 'blender -P scripts/blender/open_sign_in_gui.py'
+pkill -f 'x11vnc -display :77'
+pkill -f 'Xvfb :77'
+```
+
+On the Mac, close Screen Sharing and stop the tunnel:
+
+```bash
+pkill -f 'L 5977:localhost:5977'
+```
+
+## Path B: X11 forwarding with XQuartz (not verified)
+
+Path B draws the Blender window natively on the Mac, with no
+Screen Sharing in between. It needs XQuartz, and the XQuartz
+installer asks for a macOS admin password.
+
+1. On the Mac: `brew install --cask xquartz`, then log out of
+   macOS and back in once.
+2. Start XQuartz and leave it running.
+3. Connect with trusted forwarding: `ssh -Y <render-host>`. Use
+   `-Y`, not `-X`: untrusted forwarding breaks the OpenGL calls
+   Blender makes.
+4. On the Linux box, run step 3 of Path A without `DISPLAY=:77`
+   and without `nohup`.
+
+If Blender fails with OpenGL errors, try
+`LIBGL_ALWAYS_INDIRECT=1 blender`, or fall back to Path A.
 
 ## Test results, 2026-11-28
 
-Blender 5.2.5 LTS ran headless on the remote Linux host with the
-Fiona rig. Commands ran exactly as written in Path A.
+Blender 5.2.5 LTS on the Linux box, Fiona rig, macOS Screen
+Sharing on the Mac.
 
-| step                  | result                                                                   |
-| --------------------- | ------------------------------------------------------------------------ |
-| `blender --version`   | pass, `Blender 5.2.5 LTS`                                                |
-| render citation still | pass, exit 0, `RENDER_OK ... posed=36`, 960x540 PNG                      |
-| visual check of still | pass, flat-hand fingertips at the chin on Fiona                          |
-| export clip           | pass, exit 0, `CLIP_OK ... action=thank-you`, 141620-byte GLB            |
-| live viewer URL       | HTTP 200; animation playback in a browser not checked in this run        |
-| scp to Mac            | not run in this test, the test ran on the remote host                    |
-| Path C, remote GUI    | not verified; sshd allows X11 forwarding, no desktop session was running |
+| step                                | result                                                                        |
+| ----------------------------------- | ----------------------------------------------------------------------------- |
+| export clip                         | pass, `CLIP_OK ... action=thank-you`, 141620-byte GLB                         |
+| Xvfb and x11vnc on `:77`, port 5977 | pass, listening on 127.0.0.1 only                                             |
+| Blender GUI on the virtual display  | pass, Blender 5.2.5 window drawn by software OpenGL                           |
+| `open_sign_in_gui.py`               | pass, `GUI_OK rig=Armature action=thank-you frame=20`                         |
+| visual check, frame 20              | pass, fingertips at the chin                                                  |
+| visual check, playback              | pass, frame 16 hand at chin, frame 70 back at rest, about 3 frames per second |
+| Mac tunnel and Screen Sharing       | pass, x11vnc logged the client connection and encoding setup                  |
+| what the Mac's screen showed        | not captured, macOS blocks screen capture from an SSH session                 |
+| Path B, XQuartz install over SSH    | blocked, the installer needs the admin password at the Mac                    |
 
 ## Troubleshooting
 
-| symptom                                 | likely cause                      | fix                                                         |
-| --------------------------------------- | --------------------------------- | ----------------------------------------------------------- |
-| rig not found                           | `RIG_DIR` unset or wrong          | `ls $RIG_DIR/fiona/fiona.glb` must succeed                  |
-| `blender: command not found`            | binary not on `PATH`              | call it by full path or the `blender-5.2` name              |
-| no `RENDER_OK` or `CLIP_OK`, exit 1     | Python error in the script        | rerun without filtering output and read the traceback       |
-| clip imports but nothing moves          | rig not imported, or wrong action | import `fiona.glb` first, pick `thank-you` in Action Editor |
-| `scp` glob fails                        | local shell expanded the `*`      | keep the remote path in single quotes                       |
-| X11 window is black or errors on OpenGL | XQuartz GL limits                 | use Path A                                                  |
+| symptom                                       | likely cause                               | fix                                                                  |
+| --------------------------------------------- | ------------------------------------------ | -------------------------------------------------------------------- |
+| Screen Sharing cannot connect                 | tunnel not up, or x11vnc not running       | on the Mac `nc -z localhost 5977`; on the box `ss -ltn`              |
+| Blender window shows only a dot at the origin | view not framed                            | use `open_sign_in_gui.py`, or select the meshes and press numpad `.` |
+| huge spikes or spheres fill the viewport      | a second rig or the clip armature is shown | start from an empty scene, import the rig once                       |
+| hand stays at the waist all through playback  | the action is on the clip's armature       | put `thank-you` on Fiona's armature, hide the clip armature          |
+| `prepare_ui_blend.py --rig fiona` fails       | that script wants a file path              | pass `--rig <rig-root>/fiona/fiona.glb`                              |
+| `GUI_FAIL no action named thank-you`          | wrong clip file                            | re-run step 1, check for `CLIP_OK ... action=thank-you`              |
