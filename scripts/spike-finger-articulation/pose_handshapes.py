@@ -77,6 +77,12 @@ SHAPES = {
     "b": {"fngThumb": (0.4, 0.2, 0.1), "fngIndex": (0.05, 0.05, 0.05),
           "fngMid": (0.05, 0.05, 0.05), "fngRing": (0.05, 0.05, 0.05),
           "fngPinky": (0.05, 0.05, 0.05)},
+    # B-TY: flat B for THANK-YOU, thumb adducted alongside index (ASL citation).
+    # Thumb base rotated outward (Y positive) to lie beside index, not across palm.
+    # Fingers straight and together (near-zero curl at all joints).
+    "b-ty": {"fngThumb": ((0.0, 0.3, 0.0), 0.05, 0.05), "fngIndex": (0.05, 0.05, 0.05),
+             "fngMid": (0.05, 0.05, 0.05), "fngRing": (0.05, 0.05, 0.05),
+             "fngPinky": (0.05, 0.05, 0.05)},
     # F: thumb-index circle, others extended. Tip contact solved
     # from bone measurements 2026-10-24 (11.7 mm bone-tip gap):
     # thumb base carries an off-axis term, index-A curls deeper.

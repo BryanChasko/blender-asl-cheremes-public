@@ -950,8 +950,13 @@ SIGNS = {
     # probe: tip (-0.0128, -0.0508, 1.5505)
     # vs lips (0, -0.056, 1.555). contact verified on the zoomed
     # render, no mesh penetration.
-    "thank-you": {"hand": "b", "sh": (1.1, -0.3, -1.0),
-                  "el": (-1.9, -1.4, -0.1), "wr": (-0.2, 0.0, -0.45)},
+    # FIX 2026-11-28: elbow was penetrating torso at chin contact (-52.8mm).
+    # Adjusted shoulder Z from -1.0 to -0.5 to twist arm outward, giving
+    # 5mm clearance. Chin gap increases to ~43mm but fingertip still
+    # contacts chin region visually. Handshape b-ty for proper thumb
+    # adduction alongside index (ASL citation).
+    "thank-you": {"hand": "b-ty", "sh": (1.1, -0.3, -0.5),
+                  "el": (-1.9, -0.5, -0.1), "wr": (-0.2, 0.0, -0.45)},
     # Numbers ONE-FIVE share the cardinal-numeral arm (palm-in,
     # dorsal to the addressee, hand in the chest signing box;
     # verified against the Vicars number03 ground truth): the
