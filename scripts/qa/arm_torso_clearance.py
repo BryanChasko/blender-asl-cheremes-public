@@ -8,7 +8,7 @@ penetration is found or clearance is below threshold.
 
 Usage:
     blender -b --python scripts/qa/arm_torso_clearance.py -- \
-        --rig ~/code/chasko-labs/sumerian-hosts/fixtures/hosts/fiona/fiona.glb \
+        --rig $RIG_DIR/fiona/fiona.glb \
         --clip /tmp/sign-thank-you-fiona.glb \
         --sign thank-you \
         --out /tmp/clearance-report.json

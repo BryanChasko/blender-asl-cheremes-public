@@ -54,14 +54,19 @@ def _load_handshapes():
 
 HOST_NAME = os.environ.get("HOST_NAME", "cristine")
 
-# Fixture root for host rigs. RIG_DIR overrides the default sibling
-# sumerian-hosts checkout so the pipeline runs on any workstation
-# (gh issue 70); every script in this repo resolves rigs through
-# rig_glb() below instead of hardcoding a home directory.
-RIG_BASE = os.environ.get(
-    "RIG_DIR",
-    os.path.expanduser("~/code/chasko-labs/sumerian-hosts/fixtures/hosts"),
-)
+# Fixture root for host rigs. RIG_DIR is REQUIRED for this public repo.
+# The private site repo holds the rigs at blender-asl-cheremes/fixtures/hosts.
+# If RIG_DIR is not set, the script fails with a clear message.
+def _require_rig_dir():
+    if "RIG_DIR" in os.environ:
+        return os.environ["RIG_DIR"]
+    raise RuntimeError(
+        "RIG_DIR not set. Set RIG_DIR to a folder holding "
+        "<rig>/<rig>.glb (for example RIG_DIR/fiona/fiona.glb). "
+        "See the README section 'Get a rig'."
+    )
+
+RIG_BASE = _require_rig_dir()
 
 
 def rig_glb(host):
