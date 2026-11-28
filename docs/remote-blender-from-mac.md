@@ -58,6 +58,29 @@ Still on the Linux box. The VNC server listens on 127.0.0.1 only,
 so it is reachable only through the SSH tunnel in step 4. The
 password file is per session; pick any throwaway password.
 
+#### Option A: one script for steps 2 and 3
+
+`scripts/remote/blender-gui-session.sh` runs as your normal user.
+No step needs an admin password on either machine.
+
+```bash
+cd <repo>
+scripts/remote/blender-gui-session.sh start \
+  --rig <rig-root>/fiona/fiona.glb \
+  --clip /tmp/asl-gui/sign-thank-you-fiona.glb --frame 20
+scripts/remote/blender-gui-session.sh status
+scripts/remote/blender-gui-session.sh stop
+```
+
+On the first start, the script asks for a throwaway VNC password
+and stores it in `~/.vnc-blender/passwd`. Without a terminal it
+generates one instead and writes it to
+`~/.vnc-blender/session-pass`, mode 600. It also seeds a
+throwaway Blender preferences folder, so the first-run dialog
+never covers the viewport. Then skip to step 4.
+
+#### Option B: manual steps
+
 ```bash
 mkdir -p ~/.vnc-blender && chmod 700 ~/.vnc-blender
 x11vnc -storepasswd ~/.vnc-blender/passwd   # prompts for a session password
@@ -176,3 +199,26 @@ Sharing on the Mac.
 | hand stays at the waist all through playback  | the action is on the clip's armature       | put `thank-you` on Fiona's armature, hide the clip armature          |
 | `prepare_ui_blend.py --rig fiona` fails       | that script wants a file path              | pass `--rig <rig-root>/fiona/fiona.glb`                              |
 | `GUI_FAIL no action named thank-you`          | wrong clip file                            | re-run step 1, check for `CLIP_OK ... action=thank-you`              |
+
+## Arm-to-torso clearance gate
+
+`scripts/qa/arm_torso_clearance.py` plays a clip on a rig frame by
+frame. For the right upper arm and forearm it measures the
+distance to the torso, and it measures the fingertip-to-chin gap
+at the contact frames. It exits 1 on penetration or a contact gap
+out of band, and 2 on clearance under the threshold.
+
+```bash
+blender -b --factory-startup --python-exit-code 1 \
+  -P scripts/qa/arm_torso_clearance.py -- \
+  --rig <rig-root>/fiona/fiona.glb \
+  --clip /tmp/asl-gui/sign-thank-you-fiona.glb \
+  --sign thank-you --out /tmp/asl-gui/clearance.json
+```
+
+On 2026-11-28 the THANK-YOU clip on main fails it: the upper arm
+penetrates the torso by 52.8 mm at frame 12, with a 12.3 mm
+fingertip-to-chin gap. That matches the elbow sinking into her
+side in the Blender window. The pose fix is still open work.
+Reference for the target form:
+[Handspeak THANK-YOU](https://www.handspeak.com/word/2186/).
