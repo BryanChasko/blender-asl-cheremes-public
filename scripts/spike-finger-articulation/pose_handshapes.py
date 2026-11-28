@@ -86,6 +86,14 @@ SHAPES = {
     "b": {"fngThumb": (0.4, 0.2, 0.1), "fngIndex": (0.05, 0.05, 0.05),
           "fngMid": (0.05, 0.05, 0.05), "fngRing": (0.05, 0.05, 0.05),
           "fngPinky": (0.05, 0.05, 0.05)},
+    # B-TY: citation flat B for THANK-YOU (2026-11-28). Fingers straight
+    # and closed (index-to-pinky spread 2.4 deg, was 8.6), thumb base
+    # rotated into the palm plane alongside the index (tip 11 mm from
+    # the index line, was 44 mm). Other B signs keep "b".
+    "b-ty": {"fngThumb": ((0.4, 0.5, -0.1), 0.1, 0.05),
+             "fngIndex": ((0.0, 0.06, 0.0), 0.0, 0.0), "fngMid": (0.0, 0.0, 0.0),
+             "fngRing": ((0.0, -0.04, 0.0), 0.0, 0.0),
+             "fngPinky": ((0.0, -0.1, 0.0), 0.0, 0.0)},
     # F: thumb-index circle, others extended. Tip contact solved
     # from bone measurements 2026-10-24 (11.7 mm bone-tip gap):
     # thumb base carries an off-axis term, index-A curls deeper.

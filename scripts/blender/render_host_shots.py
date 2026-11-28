@@ -955,8 +955,15 @@ SIGNS = {
     # probe: tip (-0.0128, -0.0508, 1.5505)
     # vs lips (0, -0.056, 1.555). contact verified on the zoomed
     # render, no mesh penetration.
-    "thank-you": {"hand": "b", "sh": (1.1, -0.3, -1.0),
-                  "el": (-1.9, -1.4, -0.1), "wr": (-0.2, 0.0, -0.45)},
+    # Elbow and handshape fix 2026-11-28: the start above sank the
+    # elbow 56-68 mm into the torso on fiona and cristine and used a
+    # loose B. Re-solved on the deformed mesh (scripts/qa/
+    # sign_pose_metrics.py): chin gap 5.3-10.2 mm, arm clear of the
+    # torso by 14 mm or more through the whole sign on the female
+    # rigs, palm toward the signer. Elbow forward and out via shoulder
+    # flexion and abduction.
+    "thank-you": {"hand": "b-ty", "sh": (1.25, -1.2, -0.6625),
+                  "el": (-2.325, -1.425, 0.1375), "wr": (-0.525, 0.0, -0.45)},
     # Numbers ONE-FIVE share the cardinal-numeral arm (palm-in,
     # dorsal to the addressee, hand in the chest signing box;
     # verified against the Vicars number03 ground truth): the
@@ -1183,8 +1190,10 @@ def shot_sign(name, out):
 # fingers (0.18,-0.98,0.08), palm (0.19,-0.05,-0.98)) — the
 # Vicars thank-you-02 frame.
 SIGNS_END = {
-    "thank-you": {"sh": (0.4, -0.3, -0.55), "el": (0.0, -0.85, 0.0),
-                  "wr": (0.9, 0.0, 0.0)},
+    # 2026-11-28: same wrist target, palm down (-0.84), elbow kept
+    # bent so the arc never locks straight.
+    "thank-you": {"sh": (0.4, -0.45, -0.25), "el": (-0.15, -0.8125, -0.375),
+                  "wr": (0.9, 0.45, -0.15)},
     # HELLO end: the wave finishes a hand-width outward of the
     # forehead, still high, palm out (same wrist as the citation;
     # the travel is shoulder abduction, not a drop).

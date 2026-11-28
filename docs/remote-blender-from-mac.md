@@ -200,25 +200,37 @@ Sharing on the Mac.
 | `prepare_ui_blend.py --rig fiona` fails       | that script wants a file path              | pass `--rig <rig-root>/fiona/fiona.glb`                              |
 | `GUI_FAIL no action named thank-you`          | wrong clip file                            | re-run step 1, check for `CLIP_OK ... action=thank-you`              |
 
-## Arm-to-torso clearance gate
+## Sign pose gate
 
-`scripts/qa/arm_torso_clearance.py` plays a clip on a rig frame by
-frame. For the right upper arm and forearm it measures the
-distance to the torso, and it measures the fingertip-to-chin gap
-at the contact frames. It exits 1 on penetration or a contact gap
-out of band, and 2 on clearance under the threshold.
+`scripts/qa/sign_pose_metrics.py` poses the rig the way
+`export_sign_clip.py` keys a sign: bind, start, end, bind. It samples
+the rise, the movement and the return on the deformed mesh. It checks
+the right arm against the torso in horizontal cross-sections, the
+fingertip-to-chin distance at the start, and the handshape (finger
+spread, thumb distance from the index). The geometry lives in
+`scripts/qa/pose_metrics_geom.py`, tested by
+`tests/test_pose_metrics_geom.py`.
 
 ```bash
-blender -b --factory-startup --python-exit-code 1 \
-  -P scripts/qa/arm_torso_clearance.py -- \
-  --rig <rig-root>/fiona/fiona.glb \
-  --clip /tmp/asl-gui/sign-thank-you-fiona.glb \
-  --sign thank-you --out /tmp/asl-gui/clearance.json
+RIG_DIR=<rig-root> blender -b --factory-startup --python-exit-code 1 \
+  -P scripts/qa/sign_pose_metrics.py -- --sign thank-you --host fiona --gate
 ```
 
-On 2026-11-28 the THANK-YOU clip on main fails it: the upper arm
-penetrates the torso by 52.8 mm at frame 12, with a 12.3 mm
-fingertip-to-chin gap. That matches the elbow sinking into her
-side in the Blender window. The pose fix is still open work.
-Reference for the target form:
+`--gate` exits 1 when a limit fails. The defaults suit chin-contact
+signs: arm at least 8 mm outside the torso, contact between -2 and
+15 mm, spread at most 6 degrees, thumb within 20 mm of the index.
+
+THANK-YOU results, 2026-11-28:
+
+| pose           | rig      | arm clearance | chin contact | spread | thumb   | result |
+| -------------- | -------- | ------------- | ------------ | ------ | ------- | ------ |
+| before the fix | fiona    | -68.1 mm      | -5.4 mm      | 8.6°   | 43.6 mm | FAIL   |
+| before the fix | cristine | -56.2 mm      | -4.9 mm      | 8.6°   | 43.6 mm | FAIL   |
+| after the fix  | fiona    | 24.4 mm       | 5.6 mm       | 2.4°   | 11.1 mm | PASS   |
+| after the fix  | cristine | 14.0 mm       | 5.3 mm       | 2.4°   | 11.1 mm | PASS   |
+
+Negative numbers are depth inside: before the fix the elbow sat
+inside her side and the fingertips pressed into the chin. The earlier
+capsule-based `arm_torso_clearance.py` passed this clip, so it was
+removed. Reference for the target form:
 [Handspeak THANK-YOU](https://www.handspeak.com/word/2186/).
