@@ -24,10 +24,19 @@ import argparse
 import os
 import sys
 
-RIG_BASE = os.environ.get(
-    "RIG_DIR",
-    os.path.expanduser("~/code/chasko-labs/sumerian-hosts/fixtures/hosts"),
-)
+# RIG_DIR is REQUIRED for this public repo.
+# The private site repo holds the rigs at blender-asl-cheremes/fixtures/hosts.
+# If RIG_DIR is not set, the script fails with a clear message.
+def _require_rig_dir():
+    if "RIG_DIR" in os.environ:
+        return os.environ["RIG_DIR"]
+    raise RuntimeError(
+        "RIG_DIR not set. Set RIG_DIR to a folder holding "
+        "<rig>/<rig>.glb (for example RIG_DIR/fiona/fiona.glb). "
+        "See the README section 'Get a rig'."
+    )
+
+RIG_BASE = _require_rig_dir()
 
 P = {
     "cristine_glb": os.path.join(RIG_BASE, "cristine", "cristine.glb"),
