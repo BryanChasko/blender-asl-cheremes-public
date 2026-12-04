@@ -37,14 +37,15 @@ letter pages, THANK-YOU cites the Lifeprint Lesson 01 page — every
 cookbook section links its citation.
 
 Reference landmark signature (same check, numeric half): every
-`ref-*.png` carries a MediaPipe extended-set that must equal the
-citation formation (`scripts/qa/compare_landmarks.py`, rocmaibox):
+archive reference still carries a MediaPipe extended-set that must
+equal the citation formation (`scripts/qa/compare_landmarks.py`,
+rocmaibox):
 
 ```sh
 LD_LIBRARY_PATH=~/.cache/gles/usr/lib/x86_64-linux-gnu \
   .venv/bin/python scripts/qa/compare_landmarks.py \
   --model ~/.cache/mediapipe/hand_landmarker.task \
-  --pairs docs/assets/ref-a.png docs/assets/ref-a.png [... all 8]
+  --pairs <reference-still.png> <reference-still.png> [... all 8]
 ```
 
 Pass: extended-set per still equals the signature table in
