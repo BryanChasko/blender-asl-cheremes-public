@@ -74,7 +74,7 @@ python3 scripts/lint_lexicon.py
 
 a model may propose a draft, but the validators dispose. the review gate in [docs/ai-review.md](docs/ai-review.md) sets the bar: a clip must match its dictionary citation before it is called a sign. never improvise a sign or label a generic gesture as one.
 
-reviewers compare playback sheets next to reference stills. generated images are foils, never references. a human reviewer makes the final call. human eye review is acceptance. per-sign verdicts live in [docs/reviewed-signs.md](docs/reviewed-signs.md), and the evidence is in [docs/ai-vs-rig/verdicts.md](docs/ai-vs-rig/verdicts.md). [docs/reviewer-guide.md](docs/reviewer-guide.md) describes the signer path, and [docs/ai-vs-rig/scorecards.md](docs/ai-vs-rig/scorecards.md) holds the per-gloss pose values.
+reviewers compare playback sheets next to reference stills. generated images are foils, never references. a human reviewer makes the final call. human eye review is acceptance. per-sign verdicts live in [docs/reviewed-signs.md](docs/reviewed-signs.md), and [docs/inspiration.md](docs/inspiration.md) shows why image generators cannot stand in for the rigs. [docs/reviewer-guide.md](docs/reviewer-guide.md) describes the signer path, and [docs/ai-vs-rig/scorecards.md](docs/ai-vs-rig/scorecards.md) holds the per-gloss pose values.
 
 ## repository map
 

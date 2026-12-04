@@ -24,7 +24,8 @@ evidence. Each row names the exact proof.
 - SAM 3.1 (API) — hand-segmentation QA attempted on all 10
   images; capacity 429s all day, zero masks. Proof:
   `docs/ai-vs-rig/verdicts.md`, `sam-*.json` (error bodies).
-  Rerun queued (issue #3).
+  `docs/inspiration.md` is the summary of the image outputs: all
+  fail as asl by owner review (2026-12-04). Rerun queued (issue #3).
 - Muse Glimmer (local) — same gloss task on-device; too slow to
   finish, fragment recorded as a limitation. Proof:
   `docs/meta-evidence/gloss-glimmer-raw.json`.
