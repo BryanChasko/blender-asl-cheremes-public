@@ -33,7 +33,7 @@ def _require_rig_dir():
     raise RuntimeError(
         "RIG_DIR not set. Set RIG_DIR to a folder holding "
         "<rig>/<rig>.glb (for example RIG_DIR/fiona/fiona.glb). "
-        "See the README section 'Get a rig'."
+        "See the README section 'requirements and a rig'."
     )
 
 RIG_BASE = _require_rig_dir()

@@ -224,7 +224,7 @@ Wrist/camera: `letter_or_digit` preset — shoulders (0, -0.8, 0.15), elbows (0,
 
 Reference: [Lifeprint F](https://www.lifeprint.com/asl101/pages-signs/f/f.htm)
 (thumb-index circle, letter form — no tap). Citation formation:
-thumb-index circle, rest extended — matches the archive reference.
+thumb-index circle, rest extended, matches the archive reference.
 Formation (ADR 0003 draft): thumb-index circle, others extended.
 
 Circle verdict (2026-10-24): bone-tip measurement drove the

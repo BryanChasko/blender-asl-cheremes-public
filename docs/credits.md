@@ -24,7 +24,7 @@ provides the required credit.
 ## Archive comparison stills (no longer committed)
 
 Cropped Documentation MP4 frames from the Sign-Language-Mocap-Archive
-(Studio Galt, CC0-1.0 — license verified via GitHub API 2026-10-24).
+(Studio Galt, CC0-1.0, license verified via GitHub API 2026-10-24).
 This repo commits no images of people other than the project hosts, so the stills are not committed. Source entries:
 
 - [SG ASL Fingerspelling/Letters](https://github.com/Studio-Galt/Sign-Language-Mocap-Archive/tree/main/SG%20ASL%20Fingerspelling/Letters)

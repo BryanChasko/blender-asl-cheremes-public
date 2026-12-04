@@ -1,7 +1,39 @@
+# blender asl cheremes
+
 this repo is an asl sign dictionary and the pipeline that builds signing hosts: author a sign in blender, export it as a glb action, and play it on a host in babylon.js. it targets game characters, tutors, and vtubers on the amazon sumerian hosts sdk. the two lexicons hold 158 glosses, 58 v1 and 100 v2. 23 v1 signs have reviewed engine clips and the other 35 v1 signs are unscored drafts, tracked in [docs/reviewed-signs.md](docs/reviewed-signs.md). the clips are starting references, not final asl, and need review before use.
 
 ![friend playback contact sheet on fiona, cristine, maya and grace](docs/assets/friend-playback-index.png)
 _playback frames of the sign friend on the four hosts, captured from the babylon.js demo._
+
+## requirements and a rig
+
+you need blender 5.2 lts, python 3 and a host rig.
+
+```bash
+mkdir -p ~/opt && cd ~/opt
+curl -sSO https://download.blender.org/release/Blender5.2/blender-5.2.3-linux-x64.tar.xz
+tar xf blender-5.2.3-linux-x64.tar.xz
+ln -sfn ~/opt/blender-5.2.3-linux-x64/blender ~/.local/bin/blender-5.2
+export PATH="$HOME/.local/bin:$PATH"
+blender-5.2 --version   # Blender 5.2.3 LTS
+```
+
+the rigs come from [aws-samples/amazon-sumerian-hosts](https://github.com/aws-samples/amazon-sumerian-hosts)
+at commit `109baefef53cc18ef3e2e2340170c44078d011b91`, under
+`packages/demos-babylon/src/character-assets/characters/adult_female/fiona/`.
+take the whole folder: the `.gltf`, its `.bin` and `textures/`. a sibling
+`sumerian-hosts` checkout holds the same rigs at `fixtures/hosts/<id>/<id>.glb`
+(fiona, cristine, grace, maya, jay, luke, preston, wes, alien).
+
+every script finds a rig as `RIG_DIR/<id>/<id>.glb` from the `RIG_DIR`
+variable and a `--rig <id>` flag:
+
+```bash
+export RIG_DIR=/path/to/rig-root   # the folder that holds fiona/, cristine/, ...
+```
+
+the upstream repo licenses the rig files cc by-sa 4.0 (amazon web services,
+inc.); attribution is required when you ship.
 
 ## how a sign is built
 
@@ -59,4 +91,4 @@ earlier drafting and review used meta models; see [docs/meta-models.md](docs/met
 
 ## licensing and credits
 
-code and docs are apache-2.0. rig meshes are cc by-sa 4.0, and the rig license requires attribution when you ship. see [docs/asset-licensing.md](docs/asset-licensing.md) for dataset and asset terms and [docs/credits.md](docs/credits.md) for reference attribution. full terms are in [LICENSE](LICENSE).
+code and docs are apache-2.0. rig files follow the upstream license above. see [docs/asset-licensing.md](docs/asset-licensing.md) for dataset and asset terms and [docs/credits.md](docs/credits.md) for reference attribution. full terms are in [LICENSE](LICENSE).

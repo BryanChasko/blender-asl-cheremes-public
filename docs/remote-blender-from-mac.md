@@ -8,11 +8,11 @@ keyboard input.
 
 Placeholders used below:
 
-| placeholder     | meaning                                                 |
-| --------------- | ------------------------------------------------------- |
-| `<render-host>` | the Linux box's SSH host or alias, as used from the Mac |
-| `<repo>`        | this repo's path on the Linux box                       |
-| `<rig-root>`    | the rig folder from the README section "Get a rig"      |
+| placeholder     | meaning                                                         |
+| --------------- | --------------------------------------------------------------- |
+| `<render-host>` | the Linux box's SSH host or alias, as used from the Mac         |
+| `<repo>`        | this repo's path on the Linux box                               |
+| `<rig-root>`    | the rig folder from the README section "requirements and a rig" |
 
 Two ways to get the window onto the Mac:
 
