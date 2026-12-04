@@ -19,21 +19,22 @@ blender-5.2 --version   # Blender 5.2.3 LTS
 ```
 
 the rigs come from [aws-samples/amazon-sumerian-hosts](https://github.com/aws-samples/amazon-sumerian-hosts)
-at commit `109baefef53cc18ef3e2e2340170c44078d011b91`, under
+(branch `mainline2.0`), under
 `packages/demos-babylon/src/character-assets/characters/adult_female/fiona/`.
-take the whole folder: the `.gltf`, its `.bin` and `textures/`. a sibling
+take the whole folder: the `.gltf`, its `.bin` and `textures/`. the scripts
+read `.glb`, so import the `.gltf` in blender and export it as `<id>.glb`. a sibling
 `sumerian-hosts` checkout holds the same rigs at `fixtures/hosts/<id>/<id>.glb`
 (fiona, cristine, grace, maya, jay, luke, preston, wes, alien).
 
-every script finds a rig as `RIG_DIR/<id>/<id>.glb` from the `RIG_DIR`
+the render and export scripts find a rig as `RIG_DIR/<id>/<id>.glb` from the `RIG_DIR`
 variable and a `--rig <id>` flag:
 
 ```bash
 export RIG_DIR=/path/to/rig-root   # the folder that holds fiona/, cristine/, ...
 ```
 
-the upstream repo licenses the rig files cc by-sa 4.0 (amazon web services,
-inc.); attribution is required when you ship.
+rig license terms are not confirmed yet; see
+[docs/asset-licensing.md](docs/asset-licensing.md) before you ship a rig.
 
 ## how a sign is built
 
@@ -91,4 +92,4 @@ earlier drafting and review used meta models; see [docs/meta-models.md](docs/met
 
 ## licensing and credits
 
-code and docs are apache-2.0. rig files follow the upstream license above. see [docs/asset-licensing.md](docs/asset-licensing.md) for dataset and asset terms and [docs/credits.md](docs/credits.md) for reference attribution. full terms are in [LICENSE](LICENSE).
+code and docs are apache-2.0. rig terms are tracked in the same file. see [docs/asset-licensing.md](docs/asset-licensing.md) for dataset and asset terms and [docs/credits.md](docs/credits.md) for reference attribution. full terms are in [LICENSE](LICENSE).

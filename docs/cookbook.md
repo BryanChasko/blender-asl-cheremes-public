@@ -374,7 +374,7 @@ AI-review: `ai-reviewed` 2026-10-24 (checks 1–6 pass; spread
 and thumb lay open). Still re-rendered and re-verified
 2026-10-29 under the cardinal (dorsal) citation. Detector
 reads index+middle on our render (thumb 1.02, correctly
-unextended — tucked alongside per the dict; the archive
+unextended, tucked alongside per the dict; the archive
 reference's splayed thumb is a crop-side quirk, not our defect);
 chirality
 mirrored PASS. (An earlier staging was detector-blind on n2;
