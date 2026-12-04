@@ -1,5 +1,7 @@
 # ai-vs-rig verdicts (Wave 2, 2026-11-04; reference-grounded 2026-11-04)
 
+> owner review, 2026-12-04: every muse image output below fails as asl, including the rows marked pass. the pass labels came from an agentic review and are kept as a record. see [inspiration](../inspiration.md).
+
 SAM 3.1 status: 0 masks. All 20 segmentation calls (10 images x "hands" + 1 retry x "person signing") returned HTTP 429 rate_limit_exceeded ("Service temporarily unavailable"). Rerun 2026-11-04 ~16:50 UTC: 10 images x up to 12 paced attempts each (retry-after honored, 12 s spacing, "hands" + "person signing", stream true and false variants) still all HTTP 429; no masks, no agreement scores. Owner probe after the window: 429. No further attempts today.
 Raw error bodies saved verbatim in sam-\<slug\>-ai.json / sam-\<slug\>-still.json with result NO-MATCH.
 Verdicts below are inspected against the reference spec, not segmented.
