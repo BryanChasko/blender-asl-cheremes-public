@@ -65,15 +65,16 @@ front / 150 profile, 1.4 m (`PALM_DIST`). Hands present in
 signing space, never dangling at the hip; each shape carries an
 in-situ torso render as its location witness.
 
-Reference stills `ref-*.png`: cropped Documentation MP4 frames
-from the Sign-Language-Mocap-Archive (Studio Galt, CC0-1.0,
-license verified via GitHub API 2026-10-24), entries under
-`SG ASL Fingerspelling/Letters` and `/Numbers`. The only
-reference pixels this repo may embed (ASLLVD frames stay
-link-only per dataset terms). Source clips live outside the
-repo (`~/mcap-ref/*.mp4` on rocmaibox); crops re-cut 2026-10-24
-so every still shows the complete hand (the first A/F/1 crops
-cut the fingers out of frame).
+Reference stills: cropped Documentation MP4 frames from the
+Sign-Language-Mocap-Archive (Studio Galt, CC0-1.0, license
+verified via GitHub API 2026-10-24), entries under
+`SG ASL Fingerspelling/Letters` and `/Numbers`. This repo commits no
+images of people other than the project hosts, so the stills
+are not committed. Each section below cites
+the archive as a text link (see docs/credits.md). Source clips
+live outside the repo (`~/mcap-ref/*.mp4` on rocmaibox); the
+crops showed the complete hand (the first A/F/1 crops cut the
+fingers out of frame).
 
 Reference landmark signatures (MediaPipe HandLandmarker,
 `scripts/qa/compare_landmarks.py`; extension ≥ 1.4 counts as
@@ -116,7 +117,7 @@ drifts forward of the face, letters ~8deg look-down).
 
 ![Handshape A](assets/spike-hand-a.png)
 ![Handshape A, profile](assets/spike-hand-a-prof.png)
-![Reference A (Studio Galt CC0 mocap)](assets/ref-a.png)
+reference: sign-language-mocap-archive, see docs/credits.md
 ![In situ](assets/spike-host-torso-a.png)
 
 | Finger | A    | B   | C    |
@@ -138,7 +139,7 @@ Wrist/camera: `letter_or_digit` preset — shoulders (0, -0.8, 0.15), elbows (0,
 Reference: [Lifeprint A](https://www.lifeprint.com/asl101/pages-signs/a/a.htm)
 (alphabet chart: [A handshape](https://www.lifeprint.com/asl101/fingerspelling/abc.htm)).
 Citation formation: closed fist, thumb alongside — matches
-ref-a.png below.
+the archive reference.
 Formation (ADR 0003 draft): fist, thumb alongside.
 
 Compare: front still shows a fully closed fist, no extended
@@ -162,7 +163,7 @@ extended). Open: thumb-lay nuance.
 
 ![Handshape B](assets/spike-hand-b.png)
 ![Handshape B, profile](assets/spike-hand-b-prof.png)
-![Reference B (Studio Galt CC0 mocap)](assets/ref-b.png)
+reference: sign-language-mocap-archive, see docs/credits.md
 ![In situ](assets/spike-host-torso-b.png)
 
 | Finger | A    | B    | C    |
@@ -184,7 +185,7 @@ Wrist/camera: `letter_or_digit` preset — shoulders (0, -0.8, 0.15), elbows (0,
 Reference: [Lifeprint B](https://www.lifeprint.com/asl101/pages-signs/b/b.htm)
 ("Version 1" general form: thumb with a slight bend, alongside).
 Citation formation: flat hand, fingers together, thumb alongside —
-matches ref-b.png below.
+matches the archive reference.
 Formation (ADR 0003 draft): flat hand.
 
 Compare: palm still shows four fingers up, parallel (spread
@@ -201,7 +202,7 @@ extended).
 
 ![Handshape F](assets/spike-hand-f.png)
 ![Handshape F, profile](assets/spike-hand-f-prof.png)
-![Reference F (Studio Galt CC0 mocap)](assets/ref-f.png)
+reference: sign-language-mocap-archive, see docs/credits.md
 ![In situ](assets/spike-host-torso-f.png)
 
 | Finger | A                        | B    | C    |
@@ -223,7 +224,7 @@ Wrist/camera: `letter_or_digit` preset — shoulders (0, -0.8, 0.15), elbows (0,
 
 Reference: [Lifeprint F](https://www.lifeprint.com/asl101/pages-signs/f/f.htm)
 (thumb-index circle, letter form — no tap). Citation formation:
-thumb-index circle, rest extended — matches ref-f.png below.
+thumb-index circle, rest extended — matches the archive reference.
 Formation (ADR 0003 draft): thumb-index circle, others extended.
 
 Circle verdict (2026-10-24): bone-tip measurement drove the
@@ -233,7 +234,7 @@ needs per-joint solving, not more curl); values updated above.
 Confirmed three ways: palm still shows the ring aperture, the
 profile shows a closed loop, and 11.7 mm is within summed finger
 radii (surfaces touching). The idle re-render shows the ring
-face-on. Compare against the CC0 reference still above.
+face-on. Compare against the archive reference above.
 
 AI-review: `ai-reviewed` (shape) 2026-10-24; citation Lifeprint F
 (check 1 PASS), spread open. Still re-verified 2026-10-29 under
@@ -244,7 +245,7 @@ the neutral baseline; detector MATCH on our render (ring gap
 
 ![Number 1](assets/spike-hand-n1.png)
 ![Number 1, profile](assets/spike-hand-n1-prof.png)
-![Reference 1 (Studio Galt CC0 mocap)](assets/ref-n1.png)
+reference: sign-language-mocap-archive, see docs/credits.md
 ![In situ](assets/spike-host-torso-n1.png)
 
 | Finger | A    | B    | C    |
@@ -287,7 +288,7 @@ asserted). Eye-verified index-only correct.
 
 ![Number 5](assets/spike-hand-n5.png)
 ![Number 5, profile](assets/spike-hand-n5-prof.png)
-![Reference 5 (Studio Galt CC0 mocap)](assets/ref-n5.png)
+reference: sign-language-mocap-archive, see docs/credits.md
 ![In situ](assets/spike-host-torso-n5.png)
 
 | Finger | A    | B    | C    |
@@ -327,7 +328,7 @@ eye-verified).
 
 ![Number 2](assets/spike-hand-number-2.png)
 ![Number 2, profile](assets/spike-hand-number-2-prof.png)
-![Reference 2 (Studio Galt CC0 mocap)](assets/ref-n2.png)
+reference: sign-language-mocap-archive, see docs/credits.md
 ![In situ](assets/spike-host-torso-n2.png)
 
 | Finger | A    | B    | C    |
@@ -373,8 +374,9 @@ AI-review: `ai-reviewed` 2026-10-24 (checks 1–6 pass; spread
 and thumb lay open). Still re-rendered and re-verified
 2026-10-29 under the cardinal (dorsal) citation. Detector
 reads index+middle on our render (thumb 1.02, correctly
-unextended — tucked alongside per the dict; the ref's splayed
-thumb is a crop-side quirk, not our defect); chirality
+unextended — tucked alongside per the dict; the archive
+reference's splayed thumb is a crop-side quirk, not our defect);
+chirality
 mirrored PASS. (An earlier staging was detector-blind on n2;
 the check carries blind-tolerant handling for that case.)
 
@@ -382,7 +384,7 @@ the check carries blind-tolerant handling for that case.)
 
 ![Number 3](assets/spike-hand-number-3.png)
 ![Number 3, profile](assets/spike-hand-number-3-prof.png)
-![Reference 3 (Studio Galt CC0 mocap)](assets/ref-n3.png)
+reference: sign-language-mocap-archive, see docs/credits.md
 ![In situ](assets/spike-host-torso-n3.png)
 
 | Finger | A                         | B    | C    |
@@ -433,7 +435,7 @@ SignBank is the lexical reference).
 
 ![Number 4](assets/spike-hand-number-4.png)
 ![Number 4, profile](assets/spike-hand-number-4-prof.png)
-![Reference 4 (Studio Galt CC0 mocap)](assets/ref-n4.png)
+reference: sign-language-mocap-archive, see docs/credits.md
 ![In situ](assets/spike-host-torso-n4.png)
 
 | Finger | A    | B    | C    |
