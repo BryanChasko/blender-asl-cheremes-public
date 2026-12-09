@@ -56,6 +56,7 @@ then push. the next person or agent starts from that report
 
 - documented in the README: `python3 scripts/validate_gloss.py data/examples/gloss-demo.json`
 - documented in the README: `python3 scripts/lint_lexicon.py`
+- unit tests (README, tests/): `python3 -m pytest -q tests`
 - where this repo's README, AGENTS.md or other docs set a stricter rule (a human approval before merge, a release step, a protected file), that rule wins over this file
 
 ## when to stop and ask
