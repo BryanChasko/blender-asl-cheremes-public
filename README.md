@@ -81,6 +81,8 @@ reviewers compare playback sheets next to reference stills. generated images are
 - `assets/` - asset notes; large binaries ship as release files, not in git.
 - `data/` - lexicon json, gloss examples, and pose envelopes.
 - `docs/` - schema, cookbook, review gates, decisions, and committed host renders.
+  host sign motion lives in the [motion gallery](docs/motion-gallery.html);
+  its public-safe index is [data/motion-manifest.public.json](data/motion-manifest.public.json).
 - `scripts/` - blender render and export scripts, gloss validators, and qa tools.
 - `tests/` - unit tests for the pose metrics.
 
