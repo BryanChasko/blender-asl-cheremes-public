@@ -16,9 +16,16 @@ def test_manifest_public_safe():
     assert "candidate-references" not in blob
     assert "reference-still" not in blob.lower()
     assert "composite" not in blob.lower()
+    assert "authoring" not in blob.lower()
+    assert "contact-sheet" not in blob.lower()
+    assert "contact sheet" not in blob.lower()
+    assert "/book/" not in blob and "/water/" not in blob and "/tired/" not in blob
+    for name in ("cristine", "grace", "maya"):
+        assert name not in blob.lower(), name
     for a in m["assets"]:
         assert a["host_only"] is True
-        assert a["sign"] not in ("book", "water")
+        assert a["sign"] not in ("book", "water", "tired")
+        assert a["host"] == "fiona"
         assert not a["sign"].startswith("fs-") or a["sign"] in ("fs-a", "fs-h")
         assert a["review_label"]
         if a["sign"].startswith("fs-"):
@@ -50,5 +57,11 @@ def test_gallery_links_and_attrs():
     for a in m["assets"]:
         for meta in a["assets"].values():
             assert "../" + meta["path"] in html
-    for bad in ["/home/", "/tmp/", "candidate-references", "composite", "contact sheet"]:
+    for bad in ["/home/", "/tmp/", "candidate-references", "composite", "contact sheet",
+                "authoring", "contact-sheet", "reference-still", "asl-reference-audit"]:
         assert bad not in html.lower()
+    for name in ("cristine", "grace", "maya"):
+        assert name not in html.lower(), name
+    for gone in ("sign-tired", "../assets/motion/tired/", "../assets/motion/book/",
+                 "../assets/motion/water/"):
+        assert gone not in html
