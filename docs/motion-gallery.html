@@ -16,6 +16,11 @@
         padding: 1rem;
         margin: 1rem 0;
       }
+      .hand-badge, .hand-label {
+        display: inline-block;
+        border: 1px solid #333;
+        padding: 0.1rem 0.5rem;
+      }
       picture img {
         max-width: 100%;
         height: auto;
@@ -53,46 +58,39 @@
       </p>
       <nav aria-label="Signs">
         <ul>
-          <li><a href="#sign-build">build</a></li>
-          <li><a href="#sign-dependency">dependency</a></li>
-          <li><a href="#sign-false">false</a></li>
-          <li><a href="#sign-five">five</a></li>
-          <li><a href="#sign-how-many">how-many</a></li>
-          <li><a href="#sign-stop">stop</a></li>
-          <li><a href="#sign-three">three</a></li>
-          <li><a href="#sign-understand">understand</a></li>
           <li><a href="#sign-what">what</a></li>
+          <li><a href="#sign-false">false</a></li>
+          <li><a href="#sign-fs-r">fs-r</a></li>
+          <li><a href="#sign-how-many">how-many</a></li>
         </ul>
       </nav>
     </header>
     <main id="gallery">
-      <article id="sign-build" class="sign-card">
-        <h2>build</h2>
-        <p class="review-label">Review: ai visual match, human review pending</p>
-        <section class="view-block" data-view="side">
-          <h3>side view</h3>
+      <article id="sign-what" class="sign-card">
+        <h2>what</h2>
+        <p class="hand-badge">two-handed</p>
+        <p class="review-label">Review: ai visual match vs supplied reference</p>
+        <section class="view-block" data-view="front-close">
+          <h3>front-close view</h3>
           <figure>
             <picture data-animation
               ><img
                 class="poster-img"
-                src="../assets/motion/build/fiona/side/poster.webp"
+                src="../assets/motion/what/fiona/front-close/poster.webp"
                 width="960"
                 height="540"
                 loading="lazy"
                 decoding="async"
-                alt="Still frame: Host signing build from side view"
+                alt="Still frame: Host signing what from front-close view"
             /></picture>
             <figcaption>
-              build (side), 960x540, 2 frames. Review: ai visual match, human review pending. Poster:
-              <a href="../assets/motion/build/fiona/side/poster.webp"
-                >poster.webp</a
+              what (front-close), 960x540, 2 frames. Review: ai visual match vs supplied reference. Poster:
+              <a href="../assets/motion/what/fiona/front-close/poster.webp">poster.webp</a
               >. Animation:
-              <a href="../assets/motion/build/fiona/side/motion.webp"
-                >motion.webp</a
+              <a href="../assets/motion/what/fiona/front-close/motion.webp">motion.webp</a
               >
               /
-              <a href="../assets/motion/build/fiona/side/motion.gif"
-                >motion.gif</a
+              <a href="../assets/motion/what/fiona/front-close/motion.gif">motion.gif</a
               >.
             </figcaption>
           </figure>
@@ -101,46 +99,38 @@
               type="button"
               class="play-btn"
               aria-pressed="false"
-              data-webp="../assets/motion/build/fiona/side/motion.webp"
-              data-gif="../assets/motion/build/fiona/side/motion.gif"
-              data-poster="../assets/motion/build/fiona/side/poster.webp"
+              data-webp="../assets/motion/what/fiona/front-close/motion.webp"
+              data-gif="../assets/motion/what/fiona/front-close/motion.gif"
+              data-poster="../assets/motion/what/fiona/front-close/poster.webp"
               data-width="960"
               data-height="540"
-              data-alt="Host signing build from side view"
+              data-alt="Host signing what from front-close view"
             >
-              Play side animation
+              Play front-close animation
             </button>
           </p>
         </section>
-      </article>
-
-      <article id="sign-dependency" class="sign-card">
-        <h2>dependency</h2>
-        <p class="review-label">Review: ai visual match, human review pending</p>
-        <section class="view-block" data-view="side">
-          <h3>side view</h3>
+        <section class="view-block" data-view="front">
+          <h3>front view</h3>
           <figure>
             <picture data-animation
               ><img
                 class="poster-img"
-                src="../assets/motion/dependency/fiona/side/poster.webp"
+                src="../assets/motion/what/fiona/front/poster.webp"
                 width="960"
                 height="540"
                 loading="lazy"
                 decoding="async"
-                alt="Still frame: Host signing dependency from side view"
+                alt="Still frame: Host signing what from front view"
             /></picture>
             <figcaption>
-              dependency (side), 960x540, 2 frames. Review: ai visual match, human review pending. Poster:
-              <a href="../assets/motion/dependency/fiona/side/poster.webp"
-                >poster.webp</a
+              what (front), 960x540, 2 frames. Review: ai visual match vs supplied reference. Poster:
+              <a href="../assets/motion/what/fiona/front/poster.webp">poster.webp</a
               >. Animation:
-              <a href="../assets/motion/dependency/fiona/side/motion.webp"
-                >motion.webp</a
+              <a href="../assets/motion/what/fiona/front/motion.webp">motion.webp</a
               >
               /
-              <a href="../assets/motion/dependency/fiona/side/motion.gif"
-                >motion.gif</a
+              <a href="../assets/motion/what/fiona/front/motion.gif">motion.gif</a
               >.
             </figcaption>
           </figure>
@@ -149,12 +139,52 @@
               type="button"
               class="play-btn"
               aria-pressed="false"
-              data-webp="../assets/motion/dependency/fiona/side/motion.webp"
-              data-gif="../assets/motion/dependency/fiona/side/motion.gif"
-              data-poster="../assets/motion/dependency/fiona/side/poster.webp"
+              data-webp="../assets/motion/what/fiona/front/motion.webp"
+              data-gif="../assets/motion/what/fiona/front/motion.gif"
+              data-poster="../assets/motion/what/fiona/front/poster.webp"
               data-width="960"
               data-height="540"
-              data-alt="Host signing dependency from side view"
+              data-alt="Host signing what from front view"
+            >
+              Play front animation
+            </button>
+          </p>
+        </section>
+        <section class="view-block" data-view="side">
+          <h3>side view</h3>
+          <figure>
+            <picture data-animation
+              ><img
+                class="poster-img"
+                src="../assets/motion/what/fiona/side/poster.webp"
+                width="960"
+                height="540"
+                loading="lazy"
+                decoding="async"
+                alt="Still frame: Host signing what from side view"
+            /></picture>
+            <figcaption>
+              what (side), 960x540, 2 frames. Review: ai visual match vs supplied reference. Poster:
+              <a href="../assets/motion/what/fiona/side/poster.webp">poster.webp</a
+              >. Animation:
+              <a href="../assets/motion/what/fiona/side/motion.webp">motion.webp</a
+              >
+              /
+              <a href="../assets/motion/what/fiona/side/motion.gif">motion.gif</a
+              >.
+            </figcaption>
+          </figure>
+          <p>
+            <button
+              type="button"
+              class="play-btn"
+              aria-pressed="false"
+              data-webp="../assets/motion/what/fiona/side/motion.webp"
+              data-gif="../assets/motion/what/fiona/side/motion.gif"
+              data-poster="../assets/motion/what/fiona/side/poster.webp"
+              data-width="960"
+              data-height="540"
+              data-alt="Host signing what from side view"
             >
               Play side animation
             </button>
@@ -164,7 +194,88 @@
 
       <article id="sign-false" class="sign-card">
         <h2>false</h2>
-        <p class="review-label">Review: ai visual match, human review pending</p>
+        <p class="hand-label">one-handed</p>
+        <p class="review-label">Review: ai visual match vs supplied reference</p>
+        <section class="view-block" data-view="front-close">
+          <h3>front-close view</h3>
+          <figure>
+            <picture data-animation
+              ><img
+                class="poster-img"
+                src="../assets/motion/false/fiona/front-close/poster.webp"
+                width="960"
+                height="540"
+                loading="lazy"
+                decoding="async"
+                alt="Still frame: Host signing false from front-close view"
+            /></picture>
+            <figcaption>
+              false (front-close), 960x540, 2 frames. Review: ai visual match vs supplied reference. Poster:
+              <a href="../assets/motion/false/fiona/front-close/poster.webp">poster.webp</a
+              >. Animation:
+              <a href="../assets/motion/false/fiona/front-close/motion.webp">motion.webp</a
+              >
+              /
+              <a href="../assets/motion/false/fiona/front-close/motion.gif">motion.gif</a
+              >.
+            </figcaption>
+          </figure>
+          <p>
+            <button
+              type="button"
+              class="play-btn"
+              aria-pressed="false"
+              data-webp="../assets/motion/false/fiona/front-close/motion.webp"
+              data-gif="../assets/motion/false/fiona/front-close/motion.gif"
+              data-poster="../assets/motion/false/fiona/front-close/poster.webp"
+              data-width="960"
+              data-height="540"
+              data-alt="Host signing false from front-close view"
+            >
+              Play front-close animation
+            </button>
+          </p>
+        </section>
+        <section class="view-block" data-view="front">
+          <h3>front view</h3>
+          <figure>
+            <picture data-animation
+              ><img
+                class="poster-img"
+                src="../assets/motion/false/fiona/front/poster.webp"
+                width="960"
+                height="540"
+                loading="lazy"
+                decoding="async"
+                alt="Still frame: Host signing false from front view"
+            /></picture>
+            <figcaption>
+              false (front), 960x540, 2 frames. Review: ai visual match vs supplied reference. Poster:
+              <a href="../assets/motion/false/fiona/front/poster.webp">poster.webp</a
+              >. Animation:
+              <a href="../assets/motion/false/fiona/front/motion.webp">motion.webp</a
+              >
+              /
+              <a href="../assets/motion/false/fiona/front/motion.gif">motion.gif</a
+              >.
+            </figcaption>
+          </figure>
+          <p>
+            <button
+              type="button"
+              class="play-btn"
+              aria-pressed="false"
+              data-webp="../assets/motion/false/fiona/front/motion.webp"
+              data-gif="../assets/motion/false/fiona/front/motion.gif"
+              data-poster="../assets/motion/false/fiona/front/poster.webp"
+              data-width="960"
+              data-height="540"
+              data-alt="Host signing false from front view"
+            >
+              Play front animation
+            </button>
+          </p>
+        </section>
         <section class="view-block" data-view="side">
           <h3>side view</h3>
           <figure>
@@ -179,16 +290,13 @@
                 alt="Still frame: Host signing false from side view"
             /></picture>
             <figcaption>
-              false (side), 960x540, 2 frames. Review: ai visual match, human review pending. Poster:
-              <a href="../assets/motion/false/fiona/side/poster.webp"
-                >poster.webp</a
+              false (side), 960x540, 2 frames. Review: ai visual match vs supplied reference. Poster:
+              <a href="../assets/motion/false/fiona/side/poster.webp">poster.webp</a
               >. Animation:
-              <a href="../assets/motion/false/fiona/side/motion.webp"
-                >motion.webp</a
+              <a href="../assets/motion/false/fiona/side/motion.webp">motion.webp</a
               >
               /
-              <a href="../assets/motion/false/fiona/side/motion.gif"
-                >motion.gif</a
+              <a href="../assets/motion/false/fiona/side/motion.gif">motion.gif</a
               >.
             </figcaption>
           </figure>
@@ -210,33 +318,31 @@
         </section>
       </article>
 
-      <article id="sign-five" class="sign-card">
-        <h2>five</h2>
-        <p class="review-label">Review: ai visual match, human review pending</p>
-        <section class="view-block" data-view="side">
-          <h3>side view</h3>
+      <article id="sign-fs-r" class="sign-card">
+        <h2>fs-r</h2>
+        <p class="hand-label">letter</p>
+        <p class="review-label">Review: ai visual match vs supplied reference</p>
+        <section class="view-block" data-view="front-close">
+          <h3>front-close view</h3>
           <figure>
             <picture data-animation
               ><img
                 class="poster-img"
-                src="../assets/motion/five/fiona/side/poster.webp"
+                src="../assets/motion/fs-r/fiona/front-close/poster.webp"
                 width="960"
                 height="540"
                 loading="lazy"
                 decoding="async"
-                alt="Still frame: Host signing five from side view"
+                alt="Still frame: Host signing fs-r from front-close view"
             /></picture>
             <figcaption>
-              five (side), 960x540, 2 frames. Review: ai visual match, human review pending. Poster:
-              <a href="../assets/motion/five/fiona/side/poster.webp"
-                >poster.webp</a
+              fs-r (front-close), 960x540, 2 frames. Review: ai visual match vs supplied reference. Poster:
+              <a href="../assets/motion/fs-r/fiona/front-close/poster.webp">poster.webp</a
               >. Animation:
-              <a href="../assets/motion/five/fiona/side/motion.webp"
-                >motion.webp</a
+              <a href="../assets/motion/fs-r/fiona/front-close/motion.webp">motion.webp</a
               >
               /
-              <a href="../assets/motion/five/fiona/side/motion.gif"
-                >motion.gif</a
+              <a href="../assets/motion/fs-r/fiona/front-close/motion.gif">motion.gif</a
               >.
             </figcaption>
           </figure>
@@ -245,22 +351,182 @@
               type="button"
               class="play-btn"
               aria-pressed="false"
-              data-webp="../assets/motion/five/fiona/side/motion.webp"
-              data-gif="../assets/motion/five/fiona/side/motion.gif"
-              data-poster="../assets/motion/five/fiona/side/poster.webp"
+              data-webp="../assets/motion/fs-r/fiona/front-close/motion.webp"
+              data-gif="../assets/motion/fs-r/fiona/front-close/motion.gif"
+              data-poster="../assets/motion/fs-r/fiona/front-close/poster.webp"
               data-width="960"
               data-height="540"
-              data-alt="Host signing five from side view"
+              data-alt="Host signing fs-r from front-close view"
+            >
+              Play front-close animation
+            </button>
+          </p>
+        </section>
+        <section class="view-block" data-view="front">
+          <h3>front view</h3>
+          <figure>
+            <picture data-animation
+              ><img
+                class="poster-img"
+                src="../assets/motion/fs-r/fiona/front/poster.webp"
+                width="960"
+                height="540"
+                loading="lazy"
+                decoding="async"
+                alt="Still frame: Host signing fs-r from front view"
+            /></picture>
+            <figcaption>
+              fs-r (front), 960x540, 2 frames. Review: ai visual match vs supplied reference. Poster:
+              <a href="../assets/motion/fs-r/fiona/front/poster.webp">poster.webp</a
+              >. Animation:
+              <a href="../assets/motion/fs-r/fiona/front/motion.webp">motion.webp</a
+              >
+              /
+              <a href="../assets/motion/fs-r/fiona/front/motion.gif">motion.gif</a
+              >.
+            </figcaption>
+          </figure>
+          <p>
+            <button
+              type="button"
+              class="play-btn"
+              aria-pressed="false"
+              data-webp="../assets/motion/fs-r/fiona/front/motion.webp"
+              data-gif="../assets/motion/fs-r/fiona/front/motion.gif"
+              data-poster="../assets/motion/fs-r/fiona/front/poster.webp"
+              data-width="960"
+              data-height="540"
+              data-alt="Host signing fs-r from front view"
+            >
+              Play front animation
+            </button>
+          </p>
+        </section>
+        <section class="view-block" data-view="side">
+          <h3>side view</h3>
+          <figure>
+            <picture data-animation
+              ><img
+                class="poster-img"
+                src="../assets/motion/fs-r/fiona/side/poster.webp"
+                width="960"
+                height="540"
+                loading="lazy"
+                decoding="async"
+                alt="Still frame: Host signing fs-r from side view"
+            /></picture>
+            <figcaption>
+              fs-r (side), 960x540, 2 frames. Review: ai visual match vs supplied reference. Poster:
+              <a href="../assets/motion/fs-r/fiona/side/poster.webp">poster.webp</a
+              >. Animation:
+              <a href="../assets/motion/fs-r/fiona/side/motion.webp">motion.webp</a
+              >
+              /
+              <a href="../assets/motion/fs-r/fiona/side/motion.gif">motion.gif</a
+              >.
+            </figcaption>
+          </figure>
+          <p>
+            <button
+              type="button"
+              class="play-btn"
+              aria-pressed="false"
+              data-webp="../assets/motion/fs-r/fiona/side/motion.webp"
+              data-gif="../assets/motion/fs-r/fiona/side/motion.gif"
+              data-poster="../assets/motion/fs-r/fiona/side/poster.webp"
+              data-width="960"
+              data-height="540"
+              data-alt="Host signing fs-r from side view"
             >
               Play side animation
             </button>
           </p>
         </section>
       </article>
-
       <article id="sign-how-many" class="sign-card">
         <h2>how-many</h2>
-        <p class="review-label">Review: ai visual match, human review pending</p>
+        <p class="hand-badge">two-handed</p>
+        <p class="review-label">Review: ai visual match vs supplied reference</p>
+        <section class="view-block" data-view="front-close">
+          <h3>front-close view</h3>
+          <figure>
+            <picture data-animation
+              ><img
+                class="poster-img"
+                src="../assets/motion/how-many/fiona/front-close/poster.webp"
+                width="960"
+                height="540"
+                loading="lazy"
+                decoding="async"
+                alt="Still frame: Host signing how-many from front-close view"
+            /></picture>
+            <figcaption>
+              how-many (front-close), 960x540, 2 frames. Review: ai visual match vs supplied reference. Poster:
+              <a href="../assets/motion/how-many/fiona/front-close/poster.webp">poster.webp</a
+              >. Animation:
+              <a href="../assets/motion/how-many/fiona/front-close/motion.webp">motion.webp</a
+              >
+              /
+              <a href="../assets/motion/how-many/fiona/front-close/motion.gif">motion.gif</a
+              >.
+            </figcaption>
+          </figure>
+          <p>
+            <button
+              type="button"
+              class="play-btn"
+              aria-pressed="false"
+              data-webp="../assets/motion/how-many/fiona/front-close/motion.webp"
+              data-gif="../assets/motion/how-many/fiona/front-close/motion.gif"
+              data-poster="../assets/motion/how-many/fiona/front-close/poster.webp"
+              data-width="960"
+              data-height="540"
+              data-alt="Host signing how-many from front-close view"
+            >
+              Play front-close animation
+            </button>
+          </p>
+        </section>
+        <section class="view-block" data-view="front">
+          <h3>front view</h3>
+          <figure>
+            <picture data-animation
+              ><img
+                class="poster-img"
+                src="../assets/motion/how-many/fiona/front/poster.webp"
+                width="960"
+                height="540"
+                loading="lazy"
+                decoding="async"
+                alt="Still frame: Host signing how-many from front view"
+            /></picture>
+            <figcaption>
+              how-many (front), 960x540, 2 frames. Review: ai visual match vs supplied reference. Poster:
+              <a href="../assets/motion/how-many/fiona/front/poster.webp">poster.webp</a
+              >. Animation:
+              <a href="../assets/motion/how-many/fiona/front/motion.webp">motion.webp</a
+              >
+              /
+              <a href="../assets/motion/how-many/fiona/front/motion.gif">motion.gif</a
+              >.
+            </figcaption>
+          </figure>
+          <p>
+            <button
+              type="button"
+              class="play-btn"
+              aria-pressed="false"
+              data-webp="../assets/motion/how-many/fiona/front/motion.webp"
+              data-gif="../assets/motion/how-many/fiona/front/motion.gif"
+              data-poster="../assets/motion/how-many/fiona/front/poster.webp"
+              data-width="960"
+              data-height="540"
+              data-alt="Host signing how-many from front view"
+            >
+              Play front animation
+            </button>
+          </p>
+        </section>
         <section class="view-block" data-view="side">
           <h3>side view</h3>
           <figure>
@@ -275,16 +541,13 @@
                 alt="Still frame: Host signing how-many from side view"
             /></picture>
             <figcaption>
-              how-many (side), 960x540, 2 frames. Review: ai visual match, human review pending. Poster:
-              <a href="../assets/motion/how-many/fiona/side/poster.webp"
-                >poster.webp</a
+              how-many (side), 960x540, 2 frames. Review: ai visual match vs supplied reference. Poster:
+              <a href="../assets/motion/how-many/fiona/side/poster.webp">poster.webp</a
               >. Animation:
-              <a href="../assets/motion/how-many/fiona/side/motion.webp"
-                >motion.webp</a
+              <a href="../assets/motion/how-many/fiona/side/motion.webp">motion.webp</a
               >
               /
-              <a href="../assets/motion/how-many/fiona/side/motion.gif"
-                >motion.gif</a
+              <a href="../assets/motion/how-many/fiona/side/motion.gif">motion.gif</a
               >.
             </figcaption>
           </figure>
@@ -299,198 +562,6 @@
               data-width="960"
               data-height="540"
               data-alt="Host signing how-many from side view"
-            >
-              Play side animation
-            </button>
-          </p>
-        </section>
-      </article>
-
-      <article id="sign-stop" class="sign-card">
-        <h2>stop</h2>
-        <p class="review-label">Review: ai visual match, human review pending</p>
-        <section class="view-block" data-view="side">
-          <h3>side view</h3>
-          <figure>
-            <picture data-animation
-              ><img
-                class="poster-img"
-                src="../assets/motion/stop/fiona/side/poster.webp"
-                width="960"
-                height="540"
-                loading="lazy"
-                decoding="async"
-                alt="Still frame: Host signing stop from side view"
-            /></picture>
-            <figcaption>
-              stop (side), 960x540, 2 frames. Review: ai visual match, human review pending. Poster:
-              <a href="../assets/motion/stop/fiona/side/poster.webp"
-                >poster.webp</a
-              >. Animation:
-              <a href="../assets/motion/stop/fiona/side/motion.webp"
-                >motion.webp</a
-              >
-              /
-              <a href="../assets/motion/stop/fiona/side/motion.gif"
-                >motion.gif</a
-              >.
-            </figcaption>
-          </figure>
-          <p>
-            <button
-              type="button"
-              class="play-btn"
-              aria-pressed="false"
-              data-webp="../assets/motion/stop/fiona/side/motion.webp"
-              data-gif="../assets/motion/stop/fiona/side/motion.gif"
-              data-poster="../assets/motion/stop/fiona/side/poster.webp"
-              data-width="960"
-              data-height="540"
-              data-alt="Host signing stop from side view"
-            >
-              Play side animation
-            </button>
-          </p>
-        </section>
-      </article>
-
-      <article id="sign-three" class="sign-card">
-        <h2>three</h2>
-        <p class="review-label">Review: ai visual match, human review pending</p>
-        <section class="view-block" data-view="side">
-          <h3>side view</h3>
-          <figure>
-            <picture data-animation
-              ><img
-                class="poster-img"
-                src="../assets/motion/three/fiona/side/poster.webp"
-                width="640"
-                height="480"
-                loading="lazy"
-                decoding="async"
-                alt="Still frame: Host signing three from side view"
-            /></picture>
-            <figcaption>
-              three (side), 640x480, 2 frames. Review: ai visual match, human review pending. Poster:
-              <a href="../assets/motion/three/fiona/side/poster.webp"
-                >poster.webp</a
-              >. Animation:
-              <a href="../assets/motion/three/fiona/side/motion.webp"
-                >motion.webp</a
-              >
-              /
-              <a href="../assets/motion/three/fiona/side/motion.gif"
-                >motion.gif</a
-              >.
-            </figcaption>
-          </figure>
-          <p>
-            <button
-              type="button"
-              class="play-btn"
-              aria-pressed="false"
-              data-webp="../assets/motion/three/fiona/side/motion.webp"
-              data-gif="../assets/motion/three/fiona/side/motion.gif"
-              data-poster="../assets/motion/three/fiona/side/poster.webp"
-              data-width="640"
-              data-height="480"
-              data-alt="Host signing three from side view"
-            >
-              Play side animation
-            </button>
-          </p>
-        </section>
-      </article>
-
-      <article id="sign-understand" class="sign-card">
-        <h2>understand</h2>
-        <p class="review-label">Review: ai visual match, human review pending</p>
-        <section class="view-block" data-view="side">
-          <h3>side view</h3>
-          <figure>
-            <picture data-animation
-              ><img
-                class="poster-img"
-                src="../assets/motion/understand/fiona/side/poster.webp"
-                width="960"
-                height="540"
-                loading="lazy"
-                decoding="async"
-                alt="Still frame: Host signing understand from side view"
-            /></picture>
-            <figcaption>
-              understand (side), 960x540, 2 frames. Review: ai visual match, human review pending. Poster:
-              <a href="../assets/motion/understand/fiona/side/poster.webp"
-                >poster.webp</a
-              >. Animation:
-              <a href="../assets/motion/understand/fiona/side/motion.webp"
-                >motion.webp</a
-              >
-              /
-              <a href="../assets/motion/understand/fiona/side/motion.gif"
-                >motion.gif</a
-              >.
-            </figcaption>
-          </figure>
-          <p>
-            <button
-              type="button"
-              class="play-btn"
-              aria-pressed="false"
-              data-webp="../assets/motion/understand/fiona/side/motion.webp"
-              data-gif="../assets/motion/understand/fiona/side/motion.gif"
-              data-poster="../assets/motion/understand/fiona/side/poster.webp"
-              data-width="960"
-              data-height="540"
-              data-alt="Host signing understand from side view"
-            >
-              Play side animation
-            </button>
-          </p>
-        </section>
-      </article>
-
-      <article id="sign-what" class="sign-card">
-        <h2>what</h2>
-        <p class="review-label">Review: ai visual match, human review pending</p>
-        <section class="view-block" data-view="side">
-          <h3>side view</h3>
-          <figure>
-            <picture data-animation
-              ><img
-                class="poster-img"
-                src="../assets/motion/what/fiona/side/poster.webp"
-                width="960"
-                height="540"
-                loading="lazy"
-                decoding="async"
-                alt="Still frame: Host signing what from side view"
-            /></picture>
-            <figcaption>
-              what (side), 960x540, 2 frames. Review: ai visual match, human review pending. Poster:
-              <a href="../assets/motion/what/fiona/side/poster.webp"
-                >poster.webp</a
-              >. Animation:
-              <a href="../assets/motion/what/fiona/side/motion.webp"
-                >motion.webp</a
-              >
-              /
-              <a href="../assets/motion/what/fiona/side/motion.gif"
-                >motion.gif</a
-              >.
-            </figcaption>
-          </figure>
-          <p>
-            <button
-              type="button"
-              class="play-btn"
-              aria-pressed="false"
-              data-webp="../assets/motion/what/fiona/side/motion.webp"
-              data-gif="../assets/motion/what/fiona/side/motion.gif"
-              data-poster="../assets/motion/what/fiona/side/poster.webp"
-              data-width="960"
-              data-height="540"
-              data-alt="Host signing what from side view"
             >
               Play side animation
             </button>
@@ -543,25 +614,6 @@
         document.querySelectorAll(".play-btn").forEach(function (b) {
           b.addEventListener("click", function () {
             setPlaying(b, b.getAttribute("aria-pressed") !== "true");
-          });
-        });
-        document.querySelectorAll(".view-tabs").forEach(function (tabs) {
-          tabs.querySelectorAll(".view-tab").forEach(function (tab) {
-            tab.addEventListener("click", function () {
-              tabs.querySelectorAll(".view-tab").forEach(function (t) {
-                t.setAttribute("aria-pressed", "false");
-              });
-              tab.setAttribute("aria-pressed", "true");
-              var card = tabs.closest(".sign-card");
-              card.querySelectorAll(".view-block").forEach(function (v) {
-                v.hidden = v.dataset.view !== tab.dataset.target;
-              });
-            });
-          });
-          var card = tabs.closest(".sign-card");
-          var first = tabs.querySelector(".view-tab").dataset.target;
-          card.querySelectorAll(".view-block").forEach(function (v) {
-            v.hidden = v.dataset.view !== first;
           });
         });
       })();

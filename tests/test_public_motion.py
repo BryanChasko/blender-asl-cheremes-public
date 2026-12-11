@@ -5,6 +5,11 @@ GALLERY = os.path.join(ROOT, "docs", "motion-gallery.html")
 
 # Non-passing review outcomes must never be published.
 BANNED_LABEL_WORDS = ("mismatch", "failed", "inconclusive", "candidate")
+ALLOWED_SIGNS = {"what", "false", "fs-r", "how-many"}
+ALLOWED_FS = {"fs-r"}
+EXPECTED_LABEL = "ai visual match vs supplied reference"
+EXPECTED_KIND = {"what": "two-handed sign", "how-many": "two-handed sign",
+                 "false": "one-handed sign", "fs-r": "letter"}
 
 
 def load():
@@ -29,13 +34,16 @@ def test_manifest_public_safe():
         assert name not in blob.lower(), name
     for a in m["assets"]:
         assert a["host_only"] is True
+        assert a["sign"] in ALLOWED_SIGNS, a["sign"]
         assert a["sign"] not in ("book", "water", "tired")
         assert a["host"] == "fiona"
-        # Fingerspelled letters are new publications, not pre-existing alphabet
-        # evidence; this PR must not publish any fs-* sign at all.
-        assert not a["sign"].startswith("fs-"), a["sign"]
+        # Only fs-r may be published as a fingerspelled letter.
+        if a["sign"].startswith("fs-"):
+            assert a["sign"] in ALLOWED_FS, a["sign"]
+        assert a["sign"] not in ("fs-a", "fs-h", "fs-j", "fs-o", "fs-q")
         assert a["sign"] not in ("thank-you", "please", "you", "sleep"), a["sign"]
-        assert a["review_label"]
+        assert a["review_label"] == EXPECTED_LABEL, (a["sign"], a["review_label"])
+        assert a["kind"] == EXPECTED_KIND[a["sign"]], (a["sign"], a["kind"])
         label = a["review_label"].lower()
         for word in BANNED_LABEL_WORDS:
             assert word not in label, (a["sign"], a["review_label"])
@@ -46,6 +54,17 @@ def test_manifest_public_safe():
             data = open(os.path.join(ROOT, meta["path"]), "rb").read()
             assert len(data) == meta["bytes"]
             assert hashlib.sha256(data).hexdigest() == meta["sha256"]
+    assert {a["sign"] for a in m["assets"]} == ALLOWED_SIGNS
+    views = {(a["sign"], a["view"]) for a in m["assets"]}
+    expected_views = {(s, v) for s in ALLOWED_SIGNS for v in ("front", "front-close", "side")}
+    assert views == expected_views
+    for sign in ALLOWED_SIGNS:
+        assert {(a["sign"], a["view"]) for a in m["assets"] if a["sign"] == sign} == {
+            (sign, "front"), (sign, "front-close"), (sign, "side")}
+    assert "human review pending" not in blob.lower()
+    assert "human review" not in blob.lower()
+    for match in re.findall(r"sign-(fs-[a-z])", open(GALLERY).read()):
+        assert match in ALLOWED_FS, match
 
 
 def test_gallery_links_and_attrs():
@@ -60,16 +79,51 @@ def test_gallery_links_and_attrs():
     for gone in ("sign-book", "sign-water", "../assets/motion/book/", "../assets/motion/water/"):
         assert gone not in html
     assert "../assets/motion" in html
-    # Gallery must not publish fingerspelled letters, the mismatch
+    assert "human review pending" not in html.lower()
+    assert "human review" not in html.lower()
+    # Gallery must not publish non-accepted fingerspelled letters, the mismatch
     # thank-you clip, or any non-passing review label.
-    for gone in ("sign-fs-", "fs-a", "fs-h", "assets/motion/fs-",
+    for gone in ("fs-a", "fs-h", "fs-j", "fs-o", "fs-q",
+                 "sign-fs-a", "sign-fs-h", "sign-fs-j", "sign-fs-o", "sign-fs-q",
+                 "assets/motion/fs-a", "assets/motion/fs-h",
+                 "assets/motion/fs-j", "assets/motion/fs-o", "assets/motion/fs-q",
                  "sign-thank-you", "assets/motion/thank-you/",
                  "sign-please", "assets/motion/please/",
                  "sign-sleep", "assets/motion/sleep/",
-                 "sign-you", "assets/motion/you/"):
-        assert gone not in html
+                 "sign-you", "assets/motion/you/",
+                 "sign-build", "sign-dependency", "sign-stop", "sign-five",
+                 "sign-three", "sign-understand",
+                 "assets/motion/build/", "assets/motion/dependency/",
+                 "assets/motion/stop/", "assets/motion/five/",
+                 "assets/motion/three/", "assets/motion/understand/"):
+        assert gone not in html, gone
     for word in BANNED_LABEL_WORDS:
         assert word not in html.lower(), word
+    for match in re.findall(r"sign-(fs-[a-z])", html):
+        assert match in ALLOWED_FS, match
+    for match in re.findall(r"assets/motion/(fs-[a-z])/", html):
+        assert match in ALLOWED_FS, match
+    assert "sign-fs-r" in html
+    assert "two-handed" in html
+    card = re.search(r'<article id="sign-what".*?</article>', html, re.S).group(0)
+    assert "two-handed" in card
+    assert "front" in card and "side" in card
+    assert "front-close" in card
+    # front-close must be first view block per sign
+    for sign in ALLOWED_SIGNS:
+        art = re.search(r'<article id="sign-' + re.escape(sign) + r'".*?</article>', html, re.S).group(0)
+        assert 'data-view="front-close"' in art, sign
+        assert 'data-view="front"' in art, sign
+        assert 'data-view="side"' in art, sign
+        assert art.index('data-view="front-close"') < art.index('data-view="front"'), sign
+        assert art.count('data-view=') == 3, sign
+    for sign in ("what", "how-many"):
+        art = re.search(r'<article id="sign-' + re.escape(sign) + r'".*?</article>', html, re.S).group(0)
+        assert "two-handed" in art, sign
+    art_false = re.search(r'<article id="sign-false".*?</article>', html, re.S).group(0)
+    assert "one-handed" in art_false
+    art_fsr = re.search(r'<article id="sign-fs-r".*?</article>', html, re.S).group(0)
+    assert "letter" in art_fsr
     m = load()
     for a in m["assets"]:
         for meta in a["assets"].values():
