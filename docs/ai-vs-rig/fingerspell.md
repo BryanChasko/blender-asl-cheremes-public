@@ -1,5 +1,7 @@
 # Fingerspelling stress test: nine words, one frame each
 
+2026-12-11 public hygiene: the ai image files named below were removed from this repo (ai_non_host). this text is kept as a record; rig stills (host_rig) were kept.
+
 Nine `POST /v1/images/generations` calls, `muse-image-1.0`, all
 HTTP 200 first attempt. One prompt shape, word swapped in:
 

@@ -1,3 +1,5 @@
+<!-- 2026-12-11 public hygiene: non-host ai images removed from this repo (see docs/inspiration.md). Rig stills kept. -->
+
 # ai-vs-rig prompts
 
 model: muse-image-1.0
@@ -14,13 +16,7 @@ selection: fixed slugs thank-you, hello, yes plus first two alphabetically by gl
 among lexicon.v1.json entries with status ai-reviewed, non-null clip, and existing
 docs/assets/spike-sign-<slug>.png: EIGHT (eight), FIRST (first).
 
-hosted (public-read via bucket-policy Sid PublicReadAiVsRig on ai-vs-rig/*):
-
-- https://bryanchasko-amazon-sumerian-hosts-asl-webp.s3.us-east-2.amazonaws.com/ai-vs-rig/ai-thank-you.webp
-- https://bryanchasko-amazon-sumerian-hosts-asl-webp.s3.us-east-2.amazonaws.com/ai-vs-rig/ai-hello.webp
-- https://bryanchasko-amazon-sumerian-hosts-asl-webp.s3.us-east-2.amazonaws.com/ai-vs-rig/ai-yes.webp
-- https://bryanchasko-amazon-sumerian-hosts-asl-webp.s3.us-east-2.amazonaws.com/ai-vs-rig/ai-eight.webp
-- https://bryanchasko-amazon-sumerian-hosts-asl-webp.s3.us-east-2.amazonaws.com/ai-vs-rig/ai-first.webp
+hosted copies removed 2026-12-11 (public hygiene: ai non-host imagery stays out of the public repo). this log is kept as a reproducibility record only.
 
 ## request log (reproducibility)
 
@@ -50,7 +46,7 @@ POST https://api.meta.ai/v1/images/generations
 ```
 
 response: `{"data": [{"b64_json": "..."}]}`, saved to
-docs/assets/demo-poster.webp (RIFF webp). one call, first attempt ok.
+docs/assets/demo-poster.webp (RIFF webp, since removed: ai_non_host). one call, first attempt ok.
 
 ## round 2: edits endpoint (same session)
 
@@ -63,17 +59,17 @@ instruction. 2 calls, both HTTP 200 first attempt:
 ```
 POST https://api.meta.ai/v1/images/edits  (multipart/form-data)
 - model=muse-image-1.0
-- image=@edit-ai-input.png   (ai-thank-you.webp converted to PNG)
+- image=@edit-ai-input.png   (removed ai-thank-you.webp converted to PNG)
 - prompt="Keep the same woman, framing and neutral background. Fix
   only her signing hand: flat hand at the chin, fingertips touching
   the chin, palm facing toward her, the ASL sign for thank-you."
--> docs/ai-vs-rig/edit-thank-you-fix-ai.webp (RIFF webp)
+-> docs/ai-vs-rig/edit-thank-you-fix-ai.webp (RIFF webp, since removed: ai_non_host)
 
 - image=@edit-rig-input.png  (spike-sign-thank-you.png)
 - prompt="Photorealistic adult woman signing ASL thank-you, same pose
   as the reference: flat hand at the chin, fingertips at the lips,
   palm facing toward her, neutral background."
--> docs/ai-vs-rig/edit-thank-you-from-rig.webp (RIFF webp)
+-> docs/ai-vs-rig/edit-thank-you-from-rig.webp (RIFF webp, since removed: ai_non_host)
 ```
 
 both PASS the reference rubric on inspection (palm toward signer,
@@ -87,29 +83,29 @@ first attempt:
 ```
 POST https://api.meta.ai/v1/images/edits  (multipart/form-data)
 - model=muse-image-1.0
-- image=@edit-hello-input.png  (ai-hello.webp converted to PNG)
+- image=@edit-hello-input.png  (removed ai-hello.webp converted to PNG)
 - prompt="Keep the same woman, framing and neutral background. Fix
   only her signing hand: B hand, flat hand with fingers together,
   held at the forehead, palm facing forward, the ASL citation
   salute for hello."
--> docs/ai-vs-rig/edit-hello-fix-ai.webp (1280x1920 webp, 283120 B)
+-> docs/ai-vs-rig/edit-hello-fix-ai.webp (1280x1920 webp, since removed: ai_non_host)
    PASS: B hand at forehead, palm forward.
 
-- image=@edit-eight-input.png  (ai-eight.webp converted to PNG)
+- image=@edit-eight-input.png  (removed ai-eight.webp converted to PNG)
 - prompt="Keep the same woman, framing and neutral background. Fix
   only her signing hand: index finger up, middle finger bent to
   touch the thumb, ring finger and pinky extended, the ASL number
   eight. Not a V shape."
--> docs/ai-vs-rig/edit-eight-fix-ai.webp (1280x1920 webp, 307640 B)
+-> docs/ai-vs-rig/edit-eight-fix-ai.webp (1280x1920 webp, since removed: ai_non_host)
    FAIL: three fingers up, no middle-to-thumb contact.
 
-- image=@edit-eight-input.png  (same source, sharper instruction)
+- image=@edit-eight-input.png  (removed same source, sharper instruction)
 - prompt="Keep the same woman, framing and neutral background. Fix
   only her signing hand, ASL number eight: index finger pointing
   straight up, ring finger and pinky pointing straight up, middle
   finger bent down so its tip touches the tip of the thumb forming
   a closed circle. Three fingers up plus a middle-to-thumb circle."
--> docs/ai-vs-rig/edit-eight-fix-ai2.webp (1280x1920 webp, 308836 B)
+-> docs/ai-vs-rig/edit-eight-fix-ai2.webp (1280x1920 webp, since removed: ai_non_host)
    FAIL: still three up, thumb misses the middle finger. the model
    cannot close a finger-contact circle. stop here; two attempts
    is the finding.
@@ -120,7 +116,7 @@ POST https://api.meta.ai/v1/images/generations
   a visible bone skeleton inside, one hand raised mid-sign, dark
   studio background, teal rim light, digital illustration, no text,
   no words, no letters"
--> docs/assets/concepts-illustration.webp (1280x1920 webp, 253348 B)
+-> docs/assets/concepts-illustration.webp (1280x1920 webp, since removed: ai_non_host)
    illustration for the Concepts section, captioned as such.
 ```
 

@@ -1,10 +1,10 @@
 # transcribe-audit: banked thank-you spoken audio
 
-- source clip: /home/bryanchasko/code/chasko-labs/work-demo-audio/fixtures/audio/adult_female/thank-you.mp3 (read-only, unmodified).
+- source clip: <private-repo source, read-only, unmodified; path redacted for public hygiene>.
 - source format: mp3, 24000 Hz, mono, duration 0.840 s, size 5084 bytes.
 - manifest text for sign thank-you: "thank you" (fixtures/audio/manifest.json, engine neural, voice Kendra).
 - banked viseme marks span 0.012 s to 0.562 s (thank-you.marks.json, 7 entries T..sil).
-- evidence copy: docs/meta-evidence/thank-you.wav (pcm_s16le, 16000 Hz, mono, duration 0.840 s, size 26958 bytes).
+- evidence copy: docs/meta-evidence/thank-you.wav (pcm_s16le, 16000 Hz, mono, duration 0.840 s, size 26958 bytes) — removed 2026-12-11 (public hygiene: synthetic TTS, ai_non_host).
 - evidence copy is under 10 min / 32 MB (0.84 s, 26958 bytes).
 - clip envelope reference: scripts/blender/export_sign_clip.py, 72f @ 24fps.
 - frame/time mapping assumption: blender frame f plays at t = (f-1)/24 s, so f1 = 0.000 s, f12 = 0.458 s, f20 = 0.792 s, f44 = 1.792 s, f52 = 2.125 s, f72 = 2.958 s (clip length 3.0 s).

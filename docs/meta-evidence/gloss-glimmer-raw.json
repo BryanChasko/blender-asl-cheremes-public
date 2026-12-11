@@ -8,7 +8,7 @@
     }
   ],
   "created": 1793809724,
-  "model": "/home/bryanchasko/models/muse-glimmer-30b/Muse-Glimmer-30B-Q4_K_M.gguf",
+  "model": "Muse-Glimmer-30B-Q4_K_M.gguf",
   "system_fingerprint": "b1-62acc89",
   "object": "text_completion",
   "usage": {

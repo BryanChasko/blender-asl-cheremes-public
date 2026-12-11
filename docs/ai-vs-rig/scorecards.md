@@ -1,5 +1,7 @@
 # Scorecards: all 23 glosses
 
+2026-12-11 public hygiene: the ai image files named below were removed from this repo (ai_non_host). this text is kept as a record; rig stills (host_rig) were kept.
+
 One card per sign. Judged against the reference first, both sides.
 Evidence levels, stated per card: `photo-inspected` (reference
 photo viewed, both sides checked pixel-by-pixel) vs `spec-match`
