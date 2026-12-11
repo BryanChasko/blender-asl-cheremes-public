@@ -15,6 +15,8 @@ track the rest.
 
 ## Replicated: category icon (proof)
 
+Note (2026-12-11 public hygiene): the generated icon/backdrop/caption files named in this doc (`docs/assets/icon-*.webp`, `docs/assets/backdrop-*.webp`, `docs/assets/caption-skin.webp`) are ai_non_host and were removed from the public repo. this doc stays as a pipeline record; host rig stills were kept.
+
 `docs/assets/icon-say-hi.webp` — generated 2026-11-06, one
 call, first attempt, 105 KB webp:
 

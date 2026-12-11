@@ -1,4 +1,6 @@
-# ai-vs-rig verdicts (Wave 2, 2026-11-04; reference-grounded 2026-11-04)
+# ai-vs-rig verdicts
+
+2026-12-11 public hygiene: the ai image files named below were removed from this repo (ai_non_host). this text is kept as a record; rig stills (host_rig) were kept. (Wave 2, 2026-11-04; reference-grounded 2026-11-04)
 
 > owner review, 2026-12-04: every muse image output below fails as asl, including the rows marked pass. the pass labels came from an agentic review and are kept as a record. see [inspiration](../inspiration.md).
 
