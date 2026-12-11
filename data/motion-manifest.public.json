@@ -14,20 +14,20 @@
       "assets": {
         "webp": {
           "path": "assets/motion/what/fiona/front/motion.webp",
-          "bytes": 39910,
-          "sha256": "6c214bb672b177522125637a7bc774effae3a80a4b62505cddc777b27b33dd27",
+          "bytes": 36646,
+          "sha256": "3b19d9f9453fd4645022b64dc9d8a80f1a17b946723d7f62600d2dd1b317d739",
           "frames": 2
         },
         "gif": {
           "path": "assets/motion/what/fiona/front/motion.gif",
-          "bytes": 212223,
-          "sha256": "c4ddbba59f70ff0dcae889fd35bbb2a592358578f41e20c4db9a28a306124919",
+          "bytes": 336447,
+          "sha256": "635df19d6f04caf8a6ca552d5b4a6ffb8f2b40956b8ce7eb40c6e5c146f91578",
           "frames": 2
         },
         "poster": {
           "path": "assets/motion/what/fiona/front/poster.webp",
-          "bytes": 14696,
-          "sha256": "1a479544a3732d3eb2df170db03e04269fd330f484dfc5356e4da0968631857d",
+          "bytes": 21038,
+          "sha256": "aeb7423f1fcf995c262da2c26abafc6aba8a554656b4eb2ed5447c34c8726e1c",
           "frames": 1
         }
       },
