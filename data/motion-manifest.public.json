@@ -4,252 +4,35 @@
   "interpolation": false,
   "assets": [
     {
-      "sign": "build",
+      "sign": "what",
       "host": "fiona",
-      "view": "side",
+      "view": "front",
       "host_only": true,
       "width": 960,
       "height": 540,
       "frames": 2,
       "assets": {
         "webp": {
-          "path": "assets/motion/build/fiona/side/motion.webp",
-          "bytes": 9532,
-          "sha256": "ff0b73e5166d22cd921ccac35dc5dcde5246ecf04ee8a5f1a0eefe0e96b78f3d",
+          "path": "assets/motion/what/fiona/front/motion.webp",
+          "bytes": 39910,
+          "sha256": "6c214bb672b177522125637a7bc774effae3a80a4b62505cddc777b27b33dd27",
           "frames": 2
         },
         "gif": {
-          "path": "assets/motion/build/fiona/side/motion.gif",
-          "bytes": 259168,
-          "sha256": "1bcc78fc0d95f80824616fa39232dd1ada106696d57e321bf7f5087a4f68f5aa",
+          "path": "assets/motion/what/fiona/front/motion.gif",
+          "bytes": 212223,
+          "sha256": "c4ddbba59f70ff0dcae889fd35bbb2a592358578f41e20c4db9a28a306124919",
           "frames": 2
         },
         "poster": {
-          "path": "assets/motion/build/fiona/side/poster.webp",
-          "bytes": 6878,
-          "sha256": "01428706324c5e47c1bb740775f095e658dabfe82a31cce8b42e3aebb1826639",
+          "path": "assets/motion/what/fiona/front/poster.webp",
+          "bytes": 14696,
+          "sha256": "1a479544a3732d3eb2df170db03e04269fd330f484dfc5356e4da0968631857d",
           "frames": 1
         }
       },
-      "kind": "sign",
-      "review_label": "ai visual match, human review pending"
-    },
-    {
-      "sign": "dependency",
-      "host": "fiona",
-      "view": "side",
-      "host_only": true,
-      "width": 960,
-      "height": 540,
-      "frames": 2,
-      "assets": {
-        "webp": {
-          "path": "assets/motion/dependency/fiona/side/motion.webp",
-          "bytes": 6716,
-          "sha256": "3aed36274f6a242708b7edf60e5ec3605bd3edbe2ef561c0d689afa34b31d2ce",
-          "frames": 2
-        },
-        "gif": {
-          "path": "assets/motion/dependency/fiona/side/motion.gif",
-          "bytes": 63020,
-          "sha256": "a98319cab0b813b3c2572ab43acc183095fcf8c2c1c88405bd1841b07ffec263",
-          "frames": 2
-        },
-        "poster": {
-          "path": "assets/motion/dependency/fiona/side/poster.webp",
-          "bytes": 4776,
-          "sha256": "a967d5465e51b8009fc93a587c8da2ffddf63e377109aeb2bf792c90cbd99d6f",
-          "frames": 1
-        }
-      },
-      "kind": "sign",
-      "review_label": "ai visual match, human review pending"
-    },
-    {
-      "sign": "false",
-      "host": "fiona",
-      "view": "side",
-      "host_only": true,
-      "width": 960,
-      "height": 540,
-      "frames": 2,
-      "assets": {
-        "webp": {
-          "path": "assets/motion/false/fiona/side/motion.webp",
-          "bytes": 36602,
-          "sha256": "75876b1d04546aaee93dccd2838b662ee98bdc2bf518e7cabdb746e1d8ad5ad3",
-          "frames": 2
-        },
-        "gif": {
-          "path": "assets/motion/false/fiona/side/motion.gif",
-          "bytes": 161638,
-          "sha256": "3017b5877bf210ea8e45331350ec6528e91f4fa072cc31b62b4f48415efa057d",
-          "frames": 2
-        },
-        "poster": {
-          "path": "assets/motion/false/fiona/side/poster.webp",
-          "bytes": 19542,
-          "sha256": "b477b6e81328b1fe243d6bd61632dac758e2287fd2da7a86f40a94825ad57a29",
-          "frames": 1
-        }
-      },
-      "kind": "sign",
-      "review_label": "ai visual match, human review pending"
-    },
-    {
-      "sign": "five",
-      "host": "fiona",
-      "view": "side",
-      "host_only": true,
-      "width": 960,
-      "height": 540,
-      "frames": 2,
-      "assets": {
-        "webp": {
-          "path": "assets/motion/five/fiona/side/motion.webp",
-          "bytes": 22302,
-          "sha256": "f662c090be13d583f5197f691759e86dcf7afbb5c30cea874638881f48e40b6b",
-          "frames": 2
-        },
-        "gif": {
-          "path": "assets/motion/five/fiona/side/motion.gif",
-          "bytes": 167473,
-          "sha256": "e73b709831ff5d6c9fabbfdb757850960233c9f415e3a7b94fa8146b997fbb1d",
-          "frames": 2
-        },
-        "poster": {
-          "path": "assets/motion/five/fiona/side/poster.webp",
-          "bytes": 23466,
-          "sha256": "9af58c312d01b807c7c8de33418e89bac407043dbe4ef7354cee5269fbcec377",
-          "frames": 1
-        }
-      },
-      "kind": "sign",
-      "review_label": "ai visual match, human review pending"
-    },
-    {
-      "sign": "how-many",
-      "host": "fiona",
-      "view": "side",
-      "host_only": true,
-      "width": 960,
-      "height": 540,
-      "frames": 2,
-      "assets": {
-        "webp": {
-          "path": "assets/motion/how-many/fiona/side/motion.webp",
-          "bytes": 45614,
-          "sha256": "6eb00ab1246bb9dc007d9b160bd89f4c1daef2e31bce8cf609b3cca76e6b044c",
-          "frames": 2
-        },
-        "gif": {
-          "path": "assets/motion/how-many/fiona/side/motion.gif",
-          "bytes": 196053,
-          "sha256": "44205c1eac0ec21378db8e54a76117d3f35214016078fa55a37452400fa22b09",
-          "frames": 2
-        },
-        "poster": {
-          "path": "assets/motion/how-many/fiona/side/poster.webp",
-          "bytes": 25416,
-          "sha256": "1634d9fcd8465332e4a0acb79db39a72ff87539c08e1e54d14264dd6f1d90f85",
-          "frames": 1
-        }
-      },
-      "kind": "sign",
-      "review_label": "ai visual match, human review pending"
-    },
-    {
-      "sign": "stop",
-      "host": "fiona",
-      "view": "side",
-      "host_only": true,
-      "width": 960,
-      "height": 540,
-      "frames": 2,
-      "assets": {
-        "webp": {
-          "path": "assets/motion/stop/fiona/side/motion.webp",
-          "bytes": 37854,
-          "sha256": "60142d9d89b59491c436ed11ea5d5d229e36243413d388858903b16461b60f63",
-          "frames": 2
-        },
-        "gif": {
-          "path": "assets/motion/stop/fiona/side/motion.gif",
-          "bytes": 172955,
-          "sha256": "29852e5c5bf0a313764c17905418703a7415cf9d320fb6f5730818dfc59de030",
-          "frames": 2
-        },
-        "poster": {
-          "path": "assets/motion/stop/fiona/side/poster.webp",
-          "bytes": 20870,
-          "sha256": "5e71cb5ba3ad86166c4fe9cf06ca46e9cd73a37a5281529044befeb48cdd2f54",
-          "frames": 1
-        }
-      },
-      "kind": "sign",
-      "review_label": "ai visual match, human review pending"
-    },
-    {
-      "sign": "three",
-      "host": "fiona",
-      "view": "side",
-      "host_only": true,
-      "width": 640,
-      "height": 480,
-      "frames": 2,
-      "assets": {
-        "webp": {
-          "path": "assets/motion/three/fiona/side/motion.webp",
-          "bytes": 7408,
-          "sha256": "3793fde682042011af0bf9718e2c1649c19342f2377095610f982a26960beef9",
-          "frames": 2
-        },
-        "gif": {
-          "path": "assets/motion/three/fiona/side/motion.gif",
-          "bytes": 75788,
-          "sha256": "bda7657ed86af8f29ef5e27a3ce5a8781be6c603776a13634c008874fd17b514",
-          "frames": 2
-        },
-        "poster": {
-          "path": "assets/motion/three/fiona/side/poster.webp",
-          "bytes": 5238,
-          "sha256": "c0f1065937f2550949d44670c2328d554b7b004e75ddbdadc9aa612190862dbc",
-          "frames": 1
-        }
-      },
-      "kind": "sign",
-      "review_label": "ai visual match, human review pending"
-    },
-    {
-      "sign": "understand",
-      "host": "fiona",
-      "view": "side",
-      "host_only": true,
-      "width": 960,
-      "height": 540,
-      "frames": 2,
-      "assets": {
-        "webp": {
-          "path": "assets/motion/understand/fiona/side/motion.webp",
-          "bytes": 31428,
-          "sha256": "2700cef22076d11f7c70683f4c1f3031185ebf8a4254fba8fb5977ada8fdd206",
-          "frames": 2
-        },
-        "gif": {
-          "path": "assets/motion/understand/fiona/side/motion.gif",
-          "bytes": 140029,
-          "sha256": "95fa518844f77c40562810b3d3eb24e801ae37f9d394cedca16d67deec8592be",
-          "frames": 2
-        },
-        "poster": {
-          "path": "assets/motion/understand/fiona/side/poster.webp",
-          "bytes": 16730,
-          "sha256": "d5af1212b21cd66348939ed35f6871aa6ffb8a33abe275f2803c9fd4173d7a2f",
-          "frames": 1
-        }
-      },
-      "kind": "sign",
-      "review_label": "ai visual match, human review pending"
+      "kind": "two-handed sign",
+      "review_label": "ai visual match vs supplied reference"
     },
     {
       "sign": "what",
@@ -279,8 +62,132 @@
           "frames": 1
         }
       },
-      "kind": "sign",
-      "review_label": "ai visual match, human review pending"
+      "kind": "two-handed sign",
+      "review_label": "ai visual match vs supplied reference"
+    },
+    {
+      "sign": "false",
+      "host": "fiona",
+      "view": "front",
+      "host_only": true,
+      "width": 960,
+      "height": 540,
+      "frames": 2,
+      "assets": {
+        "webp": {
+          "path": "assets/motion/false/fiona/front/motion.webp",
+          "bytes": 35284,
+          "sha256": "96d41d3ac8e737ed17b2d280098444e6116124e76b7b50563597f5c2a045f2bd",
+          "frames": 2
+        },
+        "gif": {
+          "path": "assets/motion/false/fiona/front/motion.gif",
+          "bytes": 181654,
+          "sha256": "1d3d9d6c450130c2487e7098f57ba964da59dabac63360d8290136f7a59a6303",
+          "frames": 2
+        },
+        "poster": {
+          "path": "assets/motion/false/fiona/front/poster.webp",
+          "bytes": 12636,
+          "sha256": "c09fd243634316fce44d1467e4c51c432faa0998ed6be05a0cdc7fc45116c463",
+          "frames": 1
+        }
+      },
+      "kind": "one-handed sign",
+      "review_label": "ai visual match vs supplied reference"
+    },
+    {
+      "sign": "false",
+      "host": "fiona",
+      "view": "side",
+      "host_only": true,
+      "width": 960,
+      "height": 540,
+      "frames": 2,
+      "assets": {
+        "webp": {
+          "path": "assets/motion/false/fiona/side/motion.webp",
+          "bytes": 36602,
+          "sha256": "75876b1d04546aaee93dccd2838b662ee98bdc2bf518e7cabdb746e1d8ad5ad3",
+          "frames": 2
+        },
+        "gif": {
+          "path": "assets/motion/false/fiona/side/motion.gif",
+          "bytes": 161638,
+          "sha256": "3017b5877bf210ea8e45331350ec6528e91f4fa072cc31b62b4f48415efa057d",
+          "frames": 2
+        },
+        "poster": {
+          "path": "assets/motion/false/fiona/side/poster.webp",
+          "bytes": 19542,
+          "sha256": "b477b6e81328b1fe243d6bd61632dac758e2287fd2da7a86f40a94825ad57a29",
+          "frames": 1
+        }
+      },
+      "kind": "one-handed sign",
+      "review_label": "ai visual match vs supplied reference"
+    },
+    {
+      "sign": "fs-r",
+      "host": "fiona",
+      "view": "front",
+      "host_only": true,
+      "width": 960,
+      "height": 540,
+      "frames": 2,
+      "assets": {
+        "webp": {
+          "path": "assets/motion/fs-r/fiona/front/motion.webp",
+          "bytes": 39090,
+          "sha256": "245ce1391ae1e1e5698262b939a1b027ef5d4504da645cab5b99528aeff0b108",
+          "frames": 2
+        },
+        "gif": {
+          "path": "assets/motion/fs-r/fiona/front/motion.gif",
+          "bytes": 196632,
+          "sha256": "df8a579e060b8c924114d545cc2ee79ad03406c3b4d233ddf1c542a8eaada4c1",
+          "frames": 2
+        },
+        "poster": {
+          "path": "assets/motion/fs-r/fiona/front/poster.webp",
+          "bytes": 13884,
+          "sha256": "33ac3fdccf5cc9b075598445442878c842e5cb54fa8bdba81d27d8e4078d17a3",
+          "frames": 1
+        }
+      },
+      "kind": "letter",
+      "review_label": "ai visual match vs supplied reference"
+    },
+    {
+      "sign": "fs-r",
+      "host": "fiona",
+      "view": "side",
+      "host_only": true,
+      "width": 960,
+      "height": 540,
+      "frames": 2,
+      "assets": {
+        "webp": {
+          "path": "assets/motion/fs-r/fiona/side/motion.webp",
+          "bytes": 38000,
+          "sha256": "d0f5d013e219b670594c9b50cc6ab3c51a60ebc2c120890a257680ad7d5b3ebb",
+          "frames": 2
+        },
+        "gif": {
+          "path": "assets/motion/fs-r/fiona/side/motion.gif",
+          "bytes": 177897,
+          "sha256": "fcebb4305752792e5dc770c73ddf87657601a44a6ccd10bb3441ef9e78de39de",
+          "frames": 2
+        },
+        "poster": {
+          "path": "assets/motion/fs-r/fiona/side/poster.webp",
+          "bytes": 13574,
+          "sha256": "81ade8efe999d27cf91f46477f73135e71ac754a0afa42c0ec182a967b25efef",
+          "frames": 1
+        }
+      },
+      "kind": "letter",
+      "review_label": "ai visual match vs supplied reference"
     }
   ],
   "skipped": [],
