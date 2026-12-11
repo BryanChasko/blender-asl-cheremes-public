@@ -5,10 +5,10 @@ GALLERY = os.path.join(ROOT, "docs", "motion-gallery.html")
 
 # Non-passing review outcomes must never be published.
 BANNED_LABEL_WORDS = ("mismatch", "failed", "inconclusive", "candidate")
-ALLOWED_SIGNS = {"what", "false", "fs-r"}
+ALLOWED_SIGNS = {"what", "false", "fs-r", "how-many"}
 ALLOWED_FS = {"fs-r"}
 EXPECTED_LABEL = "ai visual match vs supplied reference"
-EXPECTED_KIND = {"what": "two-handed sign",
+EXPECTED_KIND = {"what": "two-handed sign", "how-many": "two-handed sign",
                  "false": "one-handed sign", "fs-r": "letter"}
 
 
@@ -58,6 +58,8 @@ def test_manifest_public_safe():
     views = {(a["sign"], a["view"]) for a in m["assets"]}
     assert ("what", "front") in views
     assert ("what", "side") in views
+    assert ("how-many", "front") in views
+    assert ("how-many", "side") in views
     assert "human review pending" not in blob.lower()
     assert "human review" not in blob.lower()
     for match in re.findall(r"sign-(fs-[a-z])", open(GALLERY).read()):
