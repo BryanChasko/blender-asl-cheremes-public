@@ -17,6 +17,8 @@ renders/
 node_modules/
 dist/
 build/
+!assets/motion/build/
+!assets/motion/build/**
 .venv/
 __pycache__/
 *.pyc
