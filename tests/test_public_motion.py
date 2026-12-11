@@ -56,10 +56,11 @@ def test_manifest_public_safe():
             assert hashlib.sha256(data).hexdigest() == meta["sha256"]
     assert {a["sign"] for a in m["assets"]} == ALLOWED_SIGNS
     views = {(a["sign"], a["view"]) for a in m["assets"]}
-    assert ("what", "front") in views
-    assert ("what", "side") in views
-    assert ("how-many", "front") in views
-    assert ("how-many", "side") in views
+    expected_views = {(s, v) for s in ALLOWED_SIGNS for v in ("front", "front-close", "side")}
+    assert views == expected_views
+    for sign in ALLOWED_SIGNS:
+        assert {(a["sign"], a["view"]) for a in m["assets"] if a["sign"] == sign} == {
+            (sign, "front"), (sign, "front-close"), (sign, "side")}
     assert "human review pending" not in blob.lower()
     assert "human review" not in blob.lower()
     for match in re.findall(r"sign-(fs-[a-z])", open(GALLERY).read()):
@@ -107,6 +108,22 @@ def test_gallery_links_and_attrs():
     card = re.search(r'<article id="sign-what".*?</article>', html, re.S).group(0)
     assert "two-handed" in card
     assert "front" in card and "side" in card
+    assert "front-close" in card
+    # front-close must be first view block per sign
+    for sign in ALLOWED_SIGNS:
+        art = re.search(r'<article id="sign-' + re.escape(sign) + r'".*?</article>', html, re.S).group(0)
+        assert 'data-view="front-close"' in art, sign
+        assert 'data-view="front"' in art, sign
+        assert 'data-view="side"' in art, sign
+        assert art.index('data-view="front-close"') < art.index('data-view="front"'), sign
+        assert art.count('data-view=') == 3, sign
+    for sign in ("what", "how-many"):
+        art = re.search(r'<article id="sign-' + re.escape(sign) + r'".*?</article>', html, re.S).group(0)
+        assert "two-handed" in art, sign
+    art_false = re.search(r'<article id="sign-false".*?</article>', html, re.S).group(0)
+    assert "one-handed" in art_false
+    art_fsr = re.search(r'<article id="sign-fs-r".*?</article>', html, re.S).group(0)
+    assert "letter" in art_fsr
     m = load()
     for a in m["assets"]:
         for meta in a["assets"].values():
