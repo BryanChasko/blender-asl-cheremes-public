@@ -4,7 +4,9 @@
 
 Signing mirrors speech: one host line, spoken, captioned, and signed.
 
-![Signing pipeline: one host line performed three ways at once — spoken, captioned, and signed — on the same clock](assets/pipeline.svg)
+Signing pipeline: one host line is performed three ways at once — spoken,
+captioned, and signed — on the same clock. The speech, gloss, signing, and
+quality assurance branches below describe that flow.
 
 ```
 line (text, host, voice)

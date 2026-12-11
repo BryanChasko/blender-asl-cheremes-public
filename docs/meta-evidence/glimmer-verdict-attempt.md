@@ -2,7 +2,7 @@
 
 Endpoint: `http://127.0.0.1:8181/v1` (supervisor, OpenAI-compat
 `POST /v1/chat/completions`, cold-start spawns llama-server).
-Model: `/home/bryanchasko/models/muse-glimmer-30b/Muse-Glimmer-30B-Q4_K_M.gguf`.
+Model: Muse-Glimmer-30B-Q4_K_M.gguf (private model path redacted).
 Same requests as the API. Box was under GPU contention throughout.
 
 1. Liveness: `{"messages":[{"role":"user","content":"Reply with
