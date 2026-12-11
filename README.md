@@ -4,7 +4,7 @@ this repo is an asl sign dictionary and the pipeline that builds signing hosts: 
 
 <picture>
   <source srcset="docs/assets/friend-playback-index.webp" type="image/webp">
-  <img src="docs/assets/friend-playback-index.png" width="2052" height="4204" alt="Playback frames of the sign friend performed by the Fiona, Cristine, Maya and Grace hosts, shown as a contact sheet with front view and mid-hold and mid-out phases">
+  <img src="docs/assets/friend-playback-index.png" width="2052" height="4364" alt="Playback frames of the sign friend performed by the Fiona, Cristine, Maya and Grace hosts, shown as a contact sheet with front view and mid-hold and mid-out phases">
 </picture>
 _playback frames of the sign friend on the four hosts, captured from the babylon.js demo._
 

@@ -1,0 +1,243 @@
+{
+  "png": {
+    "sha256": "cc0470457157abfd7691b91dd17e1b24488b936907158a59530255285a84d7c7",
+    "size": [2052, 4364]
+  },
+  "webp": {
+    "sha256": "42d60bf51f89a53719f8bff9f680f7530b0135da174df53ca99681fbe55baf3f",
+    "size": [2052, 4364]
+  },
+  "dimensions": [2052, 4364],
+  "palette": {
+    "page": "#17102a",
+    "aubergine": "#2b1745",
+    "teal": "#0d3b3a",
+    "cream": "#fff3d6",
+    "cream_dim": "#e8d6b2",
+    "amber": "#f2b544",
+    "coral": "#ff7a5c",
+    "teal_bright": "#5fd0c5"
+  },
+  "contrast": [
+    {
+      "pair": "coral kicker on header card",
+      "foreground": "#ff7a5c",
+      "background": "#222141",
+      "ratio": 6.01,
+      "kind": "normal",
+      "required": 4.5,
+      "pass": true,
+      "bg_alpha_min": 255,
+      "bg_alpha_ok": true
+    },
+    {
+      "pair": "cream title on header card",
+      "foreground": "#fff3d6",
+      "background": "#202341",
+      "ratio": 13.82,
+      "kind": "large",
+      "required": 3.0,
+      "pass": true,
+      "bg_alpha_min": 255,
+      "bg_alpha_ok": true
+    },
+    {
+      "pair": "cream-dim subtitle on header card",
+      "foreground": "#e8d6b2",
+      "background": "#172e3d",
+      "ratio": 9.83,
+      "kind": "normal",
+      "required": 4.5,
+      "pass": true,
+      "bg_alpha_min": 255,
+      "bg_alpha_ok": true
+    },
+    {
+      "pair": "amber row number on strip",
+      "foreground": "#f2b544",
+      "background": "#212241",
+      "ratio": 8.37,
+      "kind": "normal",
+      "required": 4.5,
+      "pass": true,
+      "bg_alpha_min": 255,
+      "bg_alpha_ok": true
+    },
+    {
+      "pair": "cream host name on strip",
+      "foreground": "#fff3d6",
+      "background": "#261c43",
+      "ratio": 14.32,
+      "kind": "large",
+      "required": 3.0,
+      "pass": true,
+      "bg_alpha_min": 255,
+      "bg_alpha_ok": true
+    },
+    {
+      "pair": "teal-bright tag on strip",
+      "foreground": "#5fd0c5",
+      "background": "#172e3d",
+      "ratio": 7.57,
+      "kind": "normal",
+      "required": 4.5,
+      "pass": true,
+      "bg_alpha_min": 255,
+      "bg_alpha_ok": true
+    },
+    {
+      "pair": "cream-dim footer on pill",
+      "foreground": "#e8d6b2",
+      "background": "#1c283f",
+      "ratio": 10.31,
+      "kind": "normal",
+      "required": 4.5,
+      "pass": true,
+      "bg_alpha_min": 255,
+      "bg_alpha_ok": true
+    },
+    {
+      "pair": "cream caption on card gradient (teal end)",
+      "foreground": "#fff3d6",
+      "background": "#0d3b3a",
+      "ratio": 11.18,
+      "kind": "normal",
+      "required": 4.5,
+      "pass": true,
+      "bg_alpha_min": 255,
+      "bg_alpha_ok": true
+    },
+    {
+      "pair": "ink on amber pill",
+      "foreground": "#2b1745",
+      "background": "#f2b544",
+      "ratio": 8.75,
+      "kind": "normal",
+      "required": 4.5,
+      "pass": true,
+      "bg_alpha_min": 255,
+      "bg_alpha_ok": true
+    }
+  ],
+  "alpha_checks": {
+    "png": {
+      "mode": "RGBA",
+      "size": [2052, 4364],
+      "has_alpha": true,
+      "alpha_extrema": [0, 255],
+      "corners_alpha": [0, 0, 0, 0]
+    },
+    "webp": {
+      "mode": "RGBA",
+      "size": [2052, 4364],
+      "has_alpha": true,
+      "alpha_extrema": [0, 255],
+      "corners_alpha": [0, 0, 0, 0]
+    },
+    "dimensions": [2052, 4364],
+    "contrast": [
+      {
+        "pair": "coral kicker on header card",
+        "foreground": "#ff7a5c",
+        "background": "#222141",
+        "ratio": 6.01,
+        "kind": "normal",
+        "required": 4.5,
+        "pass": true,
+        "bg_alpha_min": 255,
+        "bg_alpha_ok": true
+      },
+      {
+        "pair": "cream title on header card",
+        "foreground": "#fff3d6",
+        "background": "#202341",
+        "ratio": 13.82,
+        "kind": "large",
+        "required": 3.0,
+        "pass": true,
+        "bg_alpha_min": 255,
+        "bg_alpha_ok": true
+      },
+      {
+        "pair": "cream-dim subtitle on header card",
+        "foreground": "#e8d6b2",
+        "background": "#172e3d",
+        "ratio": 9.83,
+        "kind": "normal",
+        "required": 4.5,
+        "pass": true,
+        "bg_alpha_min": 255,
+        "bg_alpha_ok": true
+      },
+      {
+        "pair": "amber row number on strip",
+        "foreground": "#f2b544",
+        "background": "#212241",
+        "ratio": 8.37,
+        "kind": "normal",
+        "required": 4.5,
+        "pass": true,
+        "bg_alpha_min": 255,
+        "bg_alpha_ok": true
+      },
+      {
+        "pair": "cream host name on strip",
+        "foreground": "#fff3d6",
+        "background": "#261c43",
+        "ratio": 14.32,
+        "kind": "large",
+        "required": 3.0,
+        "pass": true,
+        "bg_alpha_min": 255,
+        "bg_alpha_ok": true
+      },
+      {
+        "pair": "teal-bright tag on strip",
+        "foreground": "#5fd0c5",
+        "background": "#172e3d",
+        "ratio": 7.57,
+        "kind": "normal",
+        "required": 4.5,
+        "pass": true,
+        "bg_alpha_min": 255,
+        "bg_alpha_ok": true
+      },
+      {
+        "pair": "cream-dim footer on pill",
+        "foreground": "#e8d6b2",
+        "background": "#1c283f",
+        "ratio": 10.31,
+        "kind": "normal",
+        "required": 4.5,
+        "pass": true,
+        "bg_alpha_min": 255,
+        "bg_alpha_ok": true
+      },
+      {
+        "pair": "cream caption on card gradient (teal end)",
+        "foreground": "#fff3d6",
+        "background": "#0d3b3a",
+        "ratio": 11.18,
+        "kind": "normal",
+        "required": 4.5,
+        "pass": true,
+        "bg_alpha_min": 255,
+        "bg_alpha_ok": true
+      },
+      {
+        "pair": "ink on amber pill",
+        "foreground": "#2b1745",
+        "background": "#f2b544",
+        "ratio": 8.75,
+        "kind": "normal",
+        "required": 4.5,
+        "pass": true,
+        "bg_alpha_min": 255,
+        "bg_alpha_ok": true
+      }
+    ],
+    "all_contrast_pass": true
+  },
+  "text_bg_alpha_ok": true,
+  "all_contrast_pass": true
+}
