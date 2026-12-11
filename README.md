@@ -2,7 +2,10 @@
 
 this repo is an asl sign dictionary and the pipeline that builds signing hosts: author a sign in blender, export it as a glb action, and play it on a host in babylon.js. it targets game characters, tutors, and vtubers on the amazon sumerian hosts sdk. the two lexicons hold 158 glosses, 58 v1 and 100 v2. 23 v1 signs have reviewed engine clips and the other 35 v1 signs are unscored drafts, tracked in [docs/reviewed-signs.md](docs/reviewed-signs.md). the clips are starting references, not final asl, and need review before use.
 
-![friend playback contact sheet on fiona, cristine, maya and grace](docs/assets/friend-playback-index.png)
+<picture>
+  <source srcset="docs/assets/friend-playback-index.webp" type="image/webp">
+  <img src="docs/assets/friend-playback-index.png" width="2052" height="4204" alt="Playback frames of the sign friend performed by the Fiona, Cristine, Maya and Grace hosts, shown as a contact sheet with front view and mid-hold and mid-out phases">
+</picture>
 _playback frames of the sign friend on the four hosts, captured from the babylon.js demo._
 
 ## requirements and a rig
