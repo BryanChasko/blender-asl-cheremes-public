@@ -14,7 +14,8 @@ import json
 import sys
 
 CATEGORIES = {"greetings", "dialogue-flow", "truth-response", "numbers",
-              "reference", "subjects", "emotion", "cloud-ai"}
+              "reference", "subjects", "emotion", "cloud-ai",
+              "relationships"}
 STATUS = {"proposed", "authored", "qa-passed", "ai-reviewed"}
 FACE = {"brow-raise", "headshake"}
 
