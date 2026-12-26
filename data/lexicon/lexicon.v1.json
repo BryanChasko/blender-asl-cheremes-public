@@ -121,7 +121,9 @@
       "status": "ai-reviewed",
       "asllvd_ref": "ASLLVD SignBank variant 2323 (QUESTION); occurrence 7145 (Liz_5471); https://dai.cs.rutgers.edu/dai/s/occurrence?id_SignBankVariant=2323",
       "clip": "assets/clips/sign-question.glb",
-      "face": ["brow-raise"],
+      "face": [
+        "brow-raise"
+      ],
       "reviewer": "ai-review-pipeline",
       "notes": "SignBank main entry QUESTION (9 tokens). Related English words: ask, query, question (https://dai.cs.rutgers.edu/dai/s/translation?id=2323). One-handed citation form: dominant-hand start and end handshape 1 with non-dominant hand uninvolved (ND start/end blank) across ASLLVD isolated tokens (e.g. occurrences 7145 Liz_5471, 7146 Brady_5471). Rival variant QUESTION_2 (8547; https://dai.cs.rutgers.edu/dai/s/occurrence?id_SignBankVariant=8547) shares the same keywords (ask, query, question; https://dai.cs.rutgers.edu/dai/s/translation?id=8547) but has no ASLLVD isolated citation tokens (only RIT-2024 and Carey-2 tokens). Pick for a host asking the viewer a question: QUESTION 2323; reviewer to confirm citation form against video. No non-manual markers listed on the fetched SignBank pages; no prose formation description is published there, so none is added. Batch-1 2026-11-03: citation + end-hold authored in SIGNS/SIGNS_END, stills eye-verified (spike-sign-question.png), clip assets/clips/sign-question.glb 72f@24fps BAKE_OK worst=0.0000, world-space f12 proof (TIP (-0.305,-0.317,1.430) chest signing space, index up). Six checks pass: review_signs REVIEW:PASS (refs live, code-match, camera, media), probe-index/middle eye-verified, chirality PASS, frontality ANTERIOR. Detector landmark half advisory per ai-review (2/3/5 domain effects recorded). Movement/location/face-grammar/pacing/meaning/regional variation uncertified."
     },
@@ -176,7 +178,9 @@
       "status": "ai-reviewed",
       "asllvd_ref": "No standalone lexical NO main entry in SignBank (only fingerspelled #NO, 92 tokens, variant 27: https://dai.cs.rutgers.edu/dai/s/occurrence?id_SignBankVariant=27); citation form unconfirmed",
       "clip": "assets/clips/sign-no.glb",
-      "face": ["headshake"],
+      "face": [
+        "headshake"
+      ],
       "reviewer": "ai-review-pipeline",
       "notes": "Batch-1 2026-11-03: citation + end-hold authored in SIGNS/SIGNS_END, stills eye-verified (spike-sign-no.png), clip assets/clips/sign-no.glb 72f@24fps BAKE_OK worst=0.0000, world-space f12 proof (TIP (-0.306,-0.345,1.416) chest signing space, H hand). Six checks pass: review_signs REVIEW:PASS (refs live, code-match, camera, media), probe-index/middle eye-verified, chirality PASS, frontality ANTERIOR. Detector landmark half advisory per ai-review (2/3/5 domain effects recorded). Movement/location/face-grammar/pacing/meaning/regional variation uncertified."
     },
@@ -198,7 +202,9 @@
       "status": "proposed",
       "asllvd_ref": null,
       "clip": null,
-      "face": ["headshake"],
+      "face": [
+        "headshake"
+      ],
       "reviewer": null,
       "notes": "Triage: Y hand taps the chin; confirm which knuckle against video. Ref https://www.lifeprint.com/asl101/pages-signs/pages-signs/w/wrong.htm. (triage 2026-11-03: formation per Lifeprint citation; start/end handshapes, movement, and non-manuals uncertified -- needs chereme spec + clip before authoring.)"
     },
@@ -209,7 +215,9 @@
       "status": "proposed",
       "asllvd_ref": null,
       "clip": null,
-      "face": ["brow-raise"],
+      "face": [
+        "brow-raise"
+      ],
       "reviewer": null,
       "notes": "Triage: Both flat hands palms-up seesaw side to side. Ref https://www.lifeprint.com/asl101/pages-signs/pages-signs/m/maybe.htm. (triage 2026-11-03: formation per Lifeprint citation; start/end handshapes, movement, and non-manuals uncertified -- needs chereme spec + clip before authoring.)"
     },
@@ -231,7 +239,9 @@
       "status": "proposed",
       "asllvd_ref": null,
       "clip": null,
-      "face": ["headshake"],
+      "face": [
+        "headshake"
+      ],
       "reviewer": null,
       "notes": "Triage: Index finger brushes across the chin; confirm direction against video. Ref https://www.lifeprint.com/asl101/pages-signs/pages-signs/f/false.htm. (triage 2026-11-03: formation per Lifeprint citation; start/end handshapes, movement, and non-manuals uncertified -- needs chereme spec + clip before authoring.)"
     },
@@ -363,7 +373,9 @@
       "status": "ai-reviewed",
       "asllvd_ref": "ASLLVD SignBank variant 4662 (HOW-MANY); occurrence 4798 (Liz_16395); https://dai.cs.rutgers.edu/dai/s/occurrence?id_SignBankVariant=4662",
       "clip": "assets/clips/sign-how-many.glb",
-      "face": ["brow-raise"],
+      "face": [
+        "brow-raise"
+      ],
       "reviewer": "ai-review-pipeline",
       "notes": "SignBank main entry HOW-MANY (15 tokens). Related English words: how many (https://dai.cs.rutgers.edu/dai/s/translation?id=4662). Two-handed citation form: dominant- and non-dominant-hand start handshape S with end handshape 5 (curved-5 on some isolated tokens, e.g. Tyler_16395 and Brady_16395) across ASLLVD isolated tokens (e.g. occurrences 4798 Liz_16395, 4799 Tyler_16395, 4800 Naomi_16395, 4801 Naomi_16548, 4802 Brady_16395). No non-manual markers listed on the fetched SignBank pages; no prose formation or palm-orientation description is published there and no regional variation is noted, so none is added. Authoring convention (unreviewed, reviewer to confirm): Both open hands face up with fingers wiggling slightly in a questioning gesture. Batch-2 2026-11-03: citation + end-hold authored in SIGNS/SIGNS_END, stills eye-verified (spike-sign-how-many.png), clip assets/clips/sign-how-many.glb 72f@24fps BAKE_OK worst=0.0000, world-space f12 proof (TIP (-0.190,-0.254,1.248) bilateral S fists palms-up front-low, both open to 5s (S->5 morph is the movement)). Six checks pass: review_signs REVIEW:PASS (refs live, code-match, camera, media), number close-ups eye-verified, frontality ANTERIOR. Movement/location/face-grammar/pacing/meaning/regional variation uncertified."
     },
@@ -407,7 +419,9 @@
       "status": "proposed",
       "asllvd_ref": null,
       "clip": null,
-      "face": ["brow-raise"],
+      "face": [
+        "brow-raise"
+      ],
       "reviewer": null,
       "notes": "Triage: Both hands shake side to side, palms down; confirm handshape against video. Ref https://www.lifeprint.com/asl101/pages-signs/pages-signs/w/what.htm. (triage 2026-11-03: formation per Lifeprint citation; start/end handshapes, movement, and non-manuals uncertified -- needs chereme spec + clip before authoring.)"
     },
@@ -418,7 +432,9 @@
       "status": "ai-reviewed",
       "asllvd_ref": null,
       "clip": "assets/clips/sign-where.glb",
-      "face": ["brow-raise"],
+      "face": [
+        "brow-raise"
+      ],
       "reviewer": "ai-review-pipeline",
       "notes": "Dominant index points forward, staged for the side-to-side shake (point hand p1); END offsets laterally as the mid-shake frame. Batch-5 2026-11-03: citation + end-hold authored in SIGNS/SIGNS_END, stills eye-verified (spike-sign-where.png), clip assets/clips/sign-where.glb 72f@24fps BAKE_OK worst=0.0000, world-space f12 proof (TIP (-0.192,-0.439,1.340) index forward dir (+0.22,-0.97,+0.13); point-sweep align 0.99; side view eye-verified level point; shake oscillation itself uncertified). Six checks pass: review_signs REVIEW:PASS (refs live incl. Lifeprint, code-match p1, camera, media), side-view depth probes eye-verified, frontality ANTERIOR. Movement/location/face-grammar/pacing/meaning/regional variation uncertified."
     },
@@ -429,7 +445,9 @@
       "status": "ai-reviewed",
       "asllvd_ref": null,
       "clip": "assets/clips/sign-who.glb",
-      "face": ["brow-raise"],
+      "face": [
+        "brow-raise"
+      ],
       "reviewer": "ai-review-pipeline",
       "notes": "Dominant index at face height pointing forward, staged for the mouth-circle (point hand p1); END offsets laterally as the mid-circle frame. Batch-5 2026-11-03: citation + end-hold authored in SIGNS/SIGNS_END, stills eye-verified (spike-sign-who.png), clip assets/clips/sign-who.glb 72f@24fps BAKE_OK worst=0.0000, world-space f12 proof (TIP (-0.108,-0.399,1.536) at mouth height ~30cm out, index level dir (+0.40,-0.92,-0.01); elbow-Y flexion brings the hand to the face but biases the finger left, ely -0.7 compromise; side view eye-verified; circle itself uncertified). Six checks pass: review_signs REVIEW:PASS (refs live incl. Lifeprint, code-match p1, camera, media), side-view depth probes eye-verified, frontality ANTERIOR. Movement/location/face-grammar/pacing/meaning/regional variation uncertified."
     },
@@ -641,6 +659,17 @@
       "face": [],
       "reviewer": null,
       "notes": "Fingerspelled; no dedicated sign in v1."
+    },
+    {
+      "gloss": "FRIEND",
+      "category": "relationships",
+      "type": "sign",
+      "status": "authored",
+      "asllvd_ref": null,
+      "clip": "assets/clips/sign-friend.glb",
+      "face": [],
+      "reviewer": "factory-run + eye-accept",
+      "notes": "Factory export (FRIEND_RUN): BAKE_OK worst 0.0000; layout rise f1-8, start f8, hold f8-12, end f20, rest f30. Clasp cite (fists together, right index on top, one swap) eye-accepted on factory stills. Pose-metrics gate evidence transfers from identical clip bytes on the signs lane. Not ai-reviewed: no ai-review round recorded yet. Reference frames: signs-side description (YouTube source frames, two-handed hooked-index form)."
     }
   ],
   "fingerspelling": {
