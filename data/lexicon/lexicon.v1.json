@@ -670,7 +670,18 @@
       "face": [],
       "reviewer": "factory-run + eye-accept",
       "notes": "Factory export (FRIEND_RUN): BAKE_OK worst 0.0000; layout rise f1-8, start f8, hold f8-12, end f20, rest f30. Clasp cite (fists together, right index on top, one swap) eye-accepted on factory stills. Pose-metrics gate evidence transfers from identical clip bytes on the signs lane. Not ai-reviewed: no ai-review round recorded yet. Reference frames: signs-side description (YouTube source frames, two-handed hooked-index form)."
-    }
+    },
+{
+      "gloss": "HI",
+      "category": "greetings",
+      "type": "sign",
+      "status": "authored",
+      "asllvd_ref": null,
+      "clip": "assets/clips/sign-hi.glb",
+      "face": [],
+      "reviewer": "factory-run + eye-accept",
+      "notes": "Factory export (hi pipeline): BAKE_OK worst 0.0000 on fiona and jay; layout rise f1-8, hold-wave f8-28 (out f14, back f20, out f26), end f34, rest f56. Open-B wave beside the head, palm forward, fingers up, solved no-touch 41-90mm, clearance 40-101mm, eye-accepted on factory stills. Pose-metrics gate PASS-PARTIAL (contact/spread/thumb SKIP by config, no reference bands). Not ai-reviewed: no ai-review round recorded yet. Reference frames: signs-side description plus Dec 22 owner seed spec (tucked thumb, slight curl quantized into the B shape)."}
+
   ],
   "fingerspelling": {
     "type": "letter",
