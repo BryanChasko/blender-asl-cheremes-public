@@ -5,11 +5,11 @@ GALLERY = os.path.join(ROOT, "docs", "motion-gallery.html")
 
 # Non-passing review outcomes must never be published.
 BANNED_LABEL_WORDS = ("mismatch", "failed", "inconclusive", "candidate")
-ALLOWED_SIGNS = {"what", "false", "fs-r", "how-many", "hello", "friend", "yes"}
+ALLOWED_SIGNS = {"what", "false", "fs-r", "how-many", "hello", "friend", "yes", "hi"}
 ALLOWED_FS = {"fs-r"}
 EXPECTED_LABEL = "ai visual match vs supplied reference"
 EXPECTED_KIND = {"what": "two-handed sign", "how-many": "two-handed sign",
-                 "false": "one-handed sign", "hello": "one-handed sign", "friend": "two-handed sign", "yes": "one-handed sign", "fs-r": "letter"}
+                 "false": "one-handed sign", "hello": "one-handed sign", "friend": "two-handed sign", "yes": "one-handed sign", "fs-r": "letter", "hi": "one-handed sign"}
 
 
 def load():
