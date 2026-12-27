@@ -383,12 +383,12 @@
       "gloss": "ME",
       "category": "reference",
       "type": "sign",
-      "status": "ai-reviewed",
+      "status": "authored",
       "asllvd_ref": null,
       "clip": "assets/clips/sign-me.glb",
       "face": [],
-      "reviewer": "ai-review-pipeline",
-      "notes": "Index finger touches the upper chest, fingertip pointing back at the body (point hand p1: n1 with tucked thumb). Batch-5 2026-11-03: citation + end-hold authored in SIGNS/SIGNS_END, stills eye-verified (spike-sign-me.png), clip assets/clips/sign-me.glb 72f@24fps BAKE_OK worst=0.0000, world-space f12 proof (TIP (0.041,-0.184,1.481) fingertip on upper chest, lips gap 149.9mm; coordinate descent sh x 1.1->0.7, wrist x ->1.7, elbow y -1.4->-1.0 to drop the hand off the chin; front still eye-verified contact, no wrist-mesh pinch). Six checks pass: review_signs REVIEW:PASS (refs live incl. Lifeprint, code-match p1, camera, media), side-view depth probes eye-verified, frontality ANTERIOR. Movement/location/face-grammar/pacing/meaning/regional variation uncertified."
+      "reviewer": "factory-run + eye-accept",
+      "notes": "Factory export (me-platform branch): BAKE_OK worst 0.0000 on fiona and jay. Default layout (rise f1-12, start f12, hold f12-20, end f44, rest f72). Dominant p1 hand touches the upper chest with the index pointing straight back (fiona tip 1.2mm off skin, jay 6.4mm off). Station re-solved forward (solve_platform aim-back, sanctioned B->C tips). Pose-metrics gate PASS-PARTIAL both hosts, zero failures (contact/spread/thumb SKIP by config: no chest probe, p1 has no reference bands). Not ai-reviewed: no ai-review round recorded yet."
     },
     {
       "gloss": "YOU",
