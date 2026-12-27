@@ -52,12 +52,12 @@
       "gloss": "SORRY",
       "category": "greetings",
       "type": "sign",
-      "status": "proposed",
+      "status": "authored",
       "asllvd_ref": null,
-      "clip": null,
+      "clip": "assets/clips/sign-sorry.glb",
       "face": [],
-      "reviewer": null,
-      "notes": "Triage: Fist circles on the chest with a remorseful face. Ref https://www.lifeprint.com/asl101/pages-signs/pages-signs/s/sorry.htm. (triage 2026-11-03: formation per Lifeprint citation; start/end handshapes, movement, and non-manuals uncertified -- needs chereme spec + clip before authoring.)"
+      "reviewer": "factory-run + eye-accept",
+      "notes": "Factory export (sorry-platform branch): BAKE_OK worst 0.0000 on fiona and jay. Default layout (rise f1-12, start f12, hold f12-20, end f44, rest f72). Dominant S fist rubs on the chest, palm in (fiona fist 5.5mm off skin, endpoints +-25mm lateral; jay 4mm off). Station floated forward with fist held at touch (solve_platform pin-tip, sanctioned B->C tips). Pose-metrics gate PASS-PARTIAL both hosts, zero failures (contact/spread/thumb SKIP by config: no chest probe, s has no reference bands). Not ai-reviewed: no ai-review round recorded yet."
     },
     {
       "gloss": "WELCOME",
