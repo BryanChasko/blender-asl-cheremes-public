@@ -63,12 +63,12 @@
       "gloss": "WELCOME",
       "category": "greetings",
       "type": "sign",
-      "status": "proposed",
+      "status": "authored",
       "asllvd_ref": null,
-      "clip": null,
+      "clip": "assets/clips/sign-welcome.glb",
       "face": [],
-      "reviewer": null,
-      "notes": "Triage: Open hand starts at the chest and moves up and out toward the addressee. Ref https://www.lifeprint.com/asl101/pages-signs/pages-signs/w/welcome.htm. (triage 2026-11-03: formation per Lifeprint citation; start/end handshapes, movement, and non-manuals uncertified -- needs chereme spec + clip before authoring.)"
+      "reviewer": "factory-run + eye-accept",
+      "notes": "Factory export (welcome-platform branch): BAKE_OK worst 0.0000 on fiona and jay. Default layout (rise f1-12, start f12, hold f12-20, end f44, rest f72). Dominant open-B palm-up slide from the chest to up-out (fiona palm 0.96->0.94, jay 0.87->0.9; rise vias f7/f10 route the torso brush). Pose-metrics gate PASS-PARTIAL both hosts, zero failures (contact/spread/thumb SKIP by config: no chest probe, b has no reference bands). Not ai-reviewed: no ai-review round recorded yet."
     },
     {
       "gloss": "HELP",
