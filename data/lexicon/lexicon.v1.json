@@ -672,6 +672,17 @@
       "notes": "Factory export (FRIEND_RUN): BAKE_OK worst 0.0000; layout rise f1-8, start f8, hold f8-12, end f20, rest f30. Clasp cite (fists together, right index on top, one swap) eye-accepted on factory stills. Pose-metrics gate evidence transfers from identical clip bytes on the signs lane. Not ai-reviewed: no ai-review round recorded yet. Reference frames: signs-side description (YouTube source frames, two-handed hooked-index form)."
     },
 {
+      "gloss": "LINE",
+      "category": "reference",
+      "type": "sign",
+      "status": "authored",
+      "asllvd_ref": null,
+      "clip": "assets/clips/sign-line.glb",
+      "face": [],
+      "reviewer": "factory-run + eye-accept",
+      "notes": "Factory export (line-nudge branch): BAKE_OK worst 0.0000 on fiona. Default layout (rise f1-12, start f12, hold f12-20, end f44, rest f72). Index draws one line forward, palm down. Start nudged by sweep_clear (clearance 3.7->12.8mm at pose, drift 8.0mm); min clearance 9.3mm over the clip. Pose-metrics gate PASS-PARTIAL (contact/spread/thumb SKIP by config: neutral-space sign, n1 single-finger metric not a quality signal). Not ai-reviewed: no ai-review round recorded yet."}
+,
+{
       "gloss": "HI",
       "category": "greetings",
       "type": "sign",
