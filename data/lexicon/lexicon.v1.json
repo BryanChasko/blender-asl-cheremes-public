@@ -565,13 +565,12 @@
       "gloss": "LEARN",
       "category": "cloud-ai",
       "type": "sign",
-      "status": "proposed",
+      "status": "authored",
       "asllvd_ref": null,
-      "clip": null,
+      "clip": "assets/clips/sign-learn.glb",
       "face": [],
-      "reviewer": null,
-      "notes": "Triage: Open fingers close onto the flat non-dominant palm while rising; confirm against video. Ref https://www.lifeprint.com/asl101/pages-signs/pages-signs/l/learn.htm. (triage 2026-11-03: formation per Lifeprint citation; start/end handshapes, movement, and non-manuals uncertified -- needs chereme spec + clip before authoring.)"
-    },
+      "reviewer": "factory-run + eye-accept",
+      "notes": "Factory export (learn-platform branch): BAKE_OK worst 0.0000 on fiona and jay. Default layout (rise f1-12, start f12, hold f12-20, end f44, rest f72). Dominant hand rises from the non-dominant palm platform to the head, pinchO throughout. Station re-solved forward off the torso (two-arm solve, hand gap 2-6mm); fiona rise via f10, return via f59; end left follows platform. Pose-metrics gate PASS-PARTIAL both hosts, zero failures (contact/spread/thumb SKIP by config: pinchO pinch contact not fingertip, no reference bands). Not ai-reviewed: no ai-review round recorded yet."},
     {
       "gloss": "INTERNET",
       "category": "cloud-ai",

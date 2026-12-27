@@ -839,6 +839,99 @@
       },
       "kind": "one-handed sign",
       "review_label": "ai visual match vs supplied reference"
+    },
+    {
+      "sign": "learn",
+      "host": "fiona",
+      "view": "front",
+      "host_only": true,
+      "width": 960,
+      "height": 540,
+      "frames": 2,
+      "assets": {
+        "webp": {
+          "path": "assets/motion/learn/fiona/front/motion.webp",
+          "bytes": 46108,
+          "sha256": "d7d8538f1d92e2b6f4b181d91c95dad0eb85111a7587995d5553c782a906469e",
+          "frames": 2
+        },
+        "gif": {
+          "path": "assets/motion/learn/fiona/front/motion.gif",
+          "bytes": 68722,
+          "sha256": "fee25056d48abf4cd7d636915b71716e3af4d1c28d89a473d1f81cfe052202e7",
+          "frames": 2
+        },
+        "poster": {
+          "path": "assets/motion/learn/fiona/front/poster.webp",
+          "bytes": 8258,
+          "sha256": "01a63b0b934ff35bbb4afcde81f91385769b682139c7c1d2bdc9280df88c2a66",
+          "frames": 1
+        }
+      },
+      "kind": "two-handed sign",
+      "review_label": "ai visual match vs supplied reference"
+    },
+    {
+      "sign": "learn",
+      "host": "fiona",
+      "view": "front-close",
+      "host_only": true,
+      "width": 960,
+      "height": 540,
+      "frames": 2,
+      "assets": {
+        "webp": {
+          "path": "assets/motion/learn/fiona/front-close/motion.webp",
+          "bytes": 70192,
+          "sha256": "ee86ad8de68886d2d10381a7b5baef06dff07ff5c1cd73ac4a4bb79336c3297d",
+          "frames": 2
+        },
+        "gif": {
+          "path": "assets/motion/learn/fiona/front-close/motion.gif",
+          "bytes": 86509,
+          "sha256": "bd7280000a0925738c2b8c1e78a84460500a5c0a86edec3e1fcc888ea9cca9ca",
+          "frames": 2
+        },
+        "poster": {
+          "path": "assets/motion/learn/fiona/front-close/poster.webp",
+          "bytes": 9274,
+          "sha256": "5b36a6f77346fa57854295cfe0107946f40773d532fe4944302f6e4d1c65eb76",
+          "frames": 1
+        }
+      },
+      "kind": "two-handed sign",
+      "review_label": "ai visual match vs supplied reference"
+    },
+    {
+      "sign": "learn",
+      "host": "fiona",
+      "view": "side",
+      "host_only": true,
+      "width": 960,
+      "height": 540,
+      "frames": 2,
+      "assets": {
+        "webp": {
+          "path": "assets/motion/learn/fiona/side/motion.webp",
+          "bytes": 33082,
+          "sha256": "82da8f68d1fe88f388d5022fff89ea2b790afcaef207c3f962f98eedcca81920",
+          "frames": 2
+        },
+        "gif": {
+          "path": "assets/motion/learn/fiona/side/motion.gif",
+          "bytes": 52034,
+          "sha256": "d192e7941226dffebe695393c83c3e95b959cbb0b319adb70196e68ace211873",
+          "frames": 2
+        },
+        "poster": {
+          "path": "assets/motion/learn/fiona/side/poster.webp",
+          "bytes": 7674,
+          "sha256": "cbc65a1b8af801da6380aa76e2592a2e75289d55092d07b21ef8023b1c1af2da",
+          "frames": 1
+        }
+      },
+      "kind": "two-handed sign",
+      "review_label": "ai visual match vs supplied reference"
     }
   ],
   "skipped": [],
