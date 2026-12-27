@@ -391,6 +391,16 @@
       "notes": "Factory export (me-platform branch): BAKE_OK worst 0.0000 on fiona and jay. Default layout (rise f1-12, start f12, hold f12-20, end f44, rest f72). Dominant p1 hand touches the upper chest with the index pointing straight back (fiona tip 1.2mm off skin, jay 6.4mm off). Station re-solved forward (solve_platform aim-back, sanctioned B->C tips). Pose-metrics gate PASS-PARTIAL both hosts, zero failures (contact/spread/thumb SKIP by config: no chest probe, p1 has no reference bands). Not ai-reviewed: no ai-review round recorded yet."
     },
     {
+      "gloss": "SELF",
+      "category": "reference",
+      "type": "sign",
+      "status": "authored",
+      "asllvd_ref": null,
+      "clip": "assets/clips/sign-self.glb",
+      "face": [],
+      "reviewer": "factory-run + eye-accept",
+      "notes": "Factory export (self-platform branch): BAKE_OK worst 0.0000 on fiona and jay. Default layout (rise f1-12, start f12, hold f12-20, end f44, rest f72). Dominant A fist taps thumb-side to the chest (fiona thumb tip 0.7mm off skin, hover start 70mm out; jay tip 8.8mm off, same hover). Station floated forward (solve_platform pin-thumb, sanctioned B->C tips). Pose-metrics gate PASS-PARTIAL both hosts, zero failures (contact/spread/thumb SKIP by config: no chest probe, a has no reference bands). Not ai-reviewed: no ai-review round recorded yet."},
+    {
       "gloss": "YOU",
       "category": "reference",
       "type": "sign",
