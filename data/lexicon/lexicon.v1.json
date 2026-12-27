@@ -570,7 +570,18 @@
       "clip": "assets/clips/sign-learn.glb",
       "face": [],
       "reviewer": "factory-run + eye-accept",
-      "notes": "Factory export (learn-platform branch): BAKE_OK worst 0.0000 on fiona and jay. Default layout (rise f1-12, start f12, hold f12-20, end f44, rest f72). Dominant hand rises from the non-dominant palm platform to the head, pinchO throughout. Station re-solved forward off the torso (two-arm solve, hand gap 2-6mm); fiona rise via f10, return via f59; end left follows platform. Pose-metrics gate PASS-PARTIAL both hosts, zero failures (contact/spread/thumb SKIP by config: pinchO pinch contact not fingertip, no reference bands). Not ai-reviewed: no ai-review round recorded yet."},
+      "notes": "Factory export (learn-platform branch): BAKE_OK worst 0.0000 on fiona and jay. Default layout (rise f1-12, start f12, hold f12-20, end f44, rest f72). Dominant hand rises from the non-dominant palm platform to the head, pinchO throughout. Station re-solved forward off the torso (two-arm solve, hand gap 2-6mm); fiona rise via f10, return via f59; end left follows platform. Pose-metrics gate PASS-PARTIAL both hosts, zero failures (contact/spread/thumb SKIP by config: pinchO pinch contact not fingertip, no reference bands). Not ai-reviewed: no ai-review round recorded yet."}
+,
+{
+      "gloss": "LOAD",
+      "category": "reference",
+      "type": "sign",
+      "status": "authored",
+      "asllvd_ref": null,
+      "clip": "assets/clips/sign-load.glb",
+      "face": [],
+      "reviewer": "factory-run + eye-accept",
+      "notes": "Factory export (load-platform branch): BAKE_OK worst 0.0000 on fiona and jay. Default layout (rise f1-12, start f12, hold f12-20, end f44, rest f72). Dominant bent hand hovers 97mm over the upturned non-dom palm platform then presses down (gap 5.0 at press). Platform re-solved forward (two-arm solve). Pose-metrics gate PASS-PARTIAL both hosts, zero failures (contact/spread/thumb SKIP by config: waist press not chin, bent has no reference bands). Not ai-reviewed: no ai-review round recorded yet."},
     {
       "gloss": "INTERNET",
       "category": "cloud-ai",
