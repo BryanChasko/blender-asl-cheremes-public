@@ -115,6 +115,12 @@ attributed in the README) — no hotlink scraping.
 - Rig kinematics: hand n2; V forward, same twist (wr x 0.5→0.9). Clip assets/clips/sign-second.glb.
 - Rig: still renders these numbers (ai-reviewed). PASS vs authored spec.
 
+## FRIEND — rig PASS (spec-match) · AI not attempted
+
+- Reference: [Lifeprint friend](https://www.lifeprint.com/asl101/pages-signs/f/friend.htm) (linked, photo not inspected).
+- Rig motion: two hooked-index holds at chest height, right hand on top first, then a mirror swap with the left hand on top. Clip sign-friend-fiona.glb; front, front-close, and side motion views are in [the motion gallery](motion-gallery.html#sign-friend).
+- Rig: renders the authored hold-1/hold-2 mirror swap. PASS vs authored spec.
+
 ## method note
 
 Nobody reworks Blender from here: rig verdicts rest on authored,
