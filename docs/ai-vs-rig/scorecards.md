@@ -127,6 +127,12 @@ attributed in the README) — no hotlink scraping.
 - Rig motion: open-B palm-up slide, chest to up-out. Clip sign-welcome-fiona.glb; front, front-close, and side motion views are in [the motion gallery](motion-gallery.html#sign-welcome).
 - Rig: renders the authored palm-up slide. PASS vs authored spec.
 
+## WHAT — rig PASS (spec-match) · AI not attempted
+
+- Reference: [Lifeprint what](https://www.lifeprint.com/asl101/pages-signs/w/what.htm) (linked, photo not inspected).
+- Rig motion: both hands in a closed-five handshape, palms up, shaking up and down. Clip sign-what-fiona.glb; front, front-close, and side motion views are in [the motion gallery](motion-gallery.html#sign-what).
+- Rig: renders the authored two-handed palm-up shake. PASS vs authored spec.
+
 ## method note
 
 Nobody reworks Blender from here: rig verdicts rest on authored,
