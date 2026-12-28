@@ -1,4 +1,4 @@
-# Scorecards: all 23 glosses
+# Scorecards: all 28 glosses
 
 2026-12-11 public hygiene: the ai image files named below were removed from this repo (ai_non_host). this text is kept as a record; rig stills (host_rig) were kept.
 
@@ -138,6 +138,12 @@ attributed in the README) — no hotlink scraping.
 - Reference: [Lifeprint sorry](https://www.lifeprint.com/asl101/pages-signs/s/sorry.htm) (linked, photo not inspected).
 - Rig motion: S fist rubs the chest, palm in. Clip sign-sorry-fiona.glb; front, front-close, and side motion views are in [the motion gallery](motion-gallery.html#sign-sorry).
 - Rig: renders the authored fist-rub on the chest. PASS vs authored spec.
+
+## FS-R — rig PASS (spec-match) · AI not attempted
+
+- Reference: [Lifeprint fingerspelling](https://www.lifeprint.com/asl101/fingerspelling/fingerspelling.htm) (linked, photo not inspected).
+- Rig motion: R handshape with crossed index and middle fingers. Clip sign-fs-r-fiona.glb; front, front-close, and side motion views are in [the motion gallery](motion-gallery.html#sign-fs-r).
+- Rig: the motion triple carries a passing visual-match review against the reference. PASS vs authored spec.
 
 ## method note
 
