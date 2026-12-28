@@ -133,6 +133,12 @@ attributed in the README) — no hotlink scraping.
 - Rig motion: both hands in a closed-five handshape, palms up, shaking up and down. Clip sign-what-fiona.glb; front, front-close, and side motion views are in [the motion gallery](motion-gallery.html#sign-what).
 - Rig: renders the authored two-handed palm-up shake. PASS vs authored spec.
 
+## SORRY — rig PASS (spec-match) · AI not attempted
+
+- Reference: [Lifeprint sorry](https://www.lifeprint.com/asl101/pages-signs/s/sorry.htm) (linked, photo not inspected).
+- Rig motion: S fist rubs the chest, palm in. Clip sign-sorry-fiona.glb; front, front-close, and side motion views are in [the motion gallery](motion-gallery.html#sign-sorry).
+- Rig: renders the authored fist-rub on the chest. PASS vs authored spec.
+
 ## method note
 
 Nobody reworks Blender from here: rig verdicts rest on authored,
