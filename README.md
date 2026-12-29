@@ -1,12 +1,12 @@
 # blender asl cheremes
 
-this repo is an asl sign dictionary and the pipeline that builds signing hosts: author a sign in blender, export it as a glb action, and play it on a host in babylon.js. it targets game characters, tutors, and vtubers on the amazon sumerian hosts sdk. the two lexicons hold 158 glosses, 58 v1 and 100 v2. 23 v1 signs have reviewed engine clips and the other 35 v1 signs are unscored drafts, tracked in [docs/reviewed-signs.md](docs/reviewed-signs.md). the clips are starting references, not final asl, and need review before use.
+this repo is an asl sign dictionary and the pipeline that builds signing hosts: author a sign in blender, export it as a glb action, and play it on a host in babylon.js. it targets game characters, tutors, and vtubers on the amazon sumerian hosts sdk. the two lexicons hold 164 glosses, 64 v1 and 100 v2. 22 v1 signs have reviewed engine clips and the other 42 v1 signs are unscored drafts, tracked in [docs/reviewed-signs.md](docs/reviewed-signs.md) (33-row table). the clips are starting references, not final asl, and need review before use.
 
 <picture>
-  <source srcset="docs/assets/friend-playback-index.webp" type="image/webp">
-  <img src="docs/assets/friend-playback-index.png" width="100%" alt="Playback frames of the sign friend performed by the Fiona, Cristine, Maya and Grace hosts, shown as a contact sheet with front view and mid-hold and mid-out phases">
+  <source srcset="assets/motion/friend/fiona/front/motion.webp" type="image/webp">
+  <img src="assets/motion/friend/fiona/front/poster.webp" width="100%" alt="Still frame: the host fiona signing friend, front view">
 </picture>
-_playback frames of the sign friend on the four hosts, captured from the babylon.js demo._
+_poster frame of the host fiona signing friend, front view, from the motion gallery._
 
 ## requirements and a rig
 
@@ -85,7 +85,12 @@ reviewers compare playback sheets next to reference stills. generated images are
 - `data/` - lexicon json, gloss examples, and pose envelopes.
 - `docs/` - schema, cookbook, review gates, decisions, and committed host renders.
   host sign motion lives in the [motion gallery](docs/motion-gallery.html);
-  its public-safe index is [data/motion-manifest.public.json](data/motion-manifest.public.json).
+  its public-safe index is [data/motion-manifest.public.json](data/motion-manifest.public.json):
+  16 fiona signs x 3 views (48 entries, 144 files); the live index serves 140 rows.
+
+_counts checked 2026-12-29: 164 lexicon glosses (64 v1 + 100 v2), 22 reviewed
+fiona clips, 33 reviewed-signs rows, 16 motion signs x 3 views (48 entries,
+144 files), live index 140 rows._
 - `scripts/` - blender render and export scripts, gloss validators, and qa tools.
 - `tests/` - unit tests for the pose metrics.
 
