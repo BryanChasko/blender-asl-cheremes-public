@@ -161,6 +161,17 @@
       "notes": "Triage: Turn-taking: tap own chest; see take-turns citation, confirm against video. Ref https://www.lifeprint.com/asl101/pages-signs/pages-signs/t/take-turns.htm. (triage 2026-11-03: formation per Lifeprint citation; start/end handshapes, movement, and non-manuals uncertified -- needs chereme spec + clip before authoring.)"
     },
     {
+      "gloss": "MUST",
+      "category": "dialogue-flow",
+      "type": "sign",
+      "status": "authored",
+      "asllvd_ref": null,
+      "clip": "assets/clips/sign-must.glb",
+      "face": [],
+      "reviewer": null,
+      "notes": "Factory export (must-platform branch): BAKE_OK worst 0.0000 on fiona (sign-must-fiona.glb, 141616 bytes; jay not baked). Default layout (rise f1-12, start f12, hold f12-20, end f44, rest f72). STAGED: start wrist from fine sweep PICK score 14.5 wr=(-0.30,+0.47,+1.10); end wrist v1 pre-sweep (-1.60,-0.20,+1.40), no sweep run on the end table. Ref https://www.lifeprint.com/asl101/pages-signs/m/must.htm. Not ai-reviewed: no ai-review round recorded yet; end table not checked against stills."
+    },
+    {
       "gloss": "YES",
       "category": "truth-response",
       "type": "sign",

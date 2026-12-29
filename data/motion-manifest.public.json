@@ -1397,6 +1397,99 @@
       },
       "kind": "one-handed sign",
       "review_label": "ai visual match vs supplied reference"
+    },
+    {
+      "sign": "must",
+      "host": "fiona",
+      "view": "front",
+      "host_only": true,
+      "width": 960,
+      "height": 540,
+      "frames": 2,
+      "assets": {
+        "webp": {
+          "path": "assets/motion/must/fiona/front/motion.webp",
+          "bytes": 42332,
+          "sha256": "6cd4caf6c459ad56ff1bdc19c7f756eeaaf4b7e8e18c98aebfea4c9f2b5196f4",
+          "frames": 2
+        },
+        "gif": {
+          "path": "assets/motion/must/fiona/front/motion.gif",
+          "bytes": 139478,
+          "sha256": "ae3d05add47481604fe3c19b2c67af8b6d55bce8e2ed60a63c118982b4367663",
+          "frames": 2
+        },
+        "poster": {
+          "path": "assets/motion/must/fiona/front/poster.webp",
+          "bytes": 11598,
+          "sha256": "147ff2817048297851f29c0e18f2e13f7f9c21dd9e1e8d1f9a3a05ad81d3e156",
+          "frames": 1
+        }
+      },
+      "kind": "one-handed sign",
+      "review_label": "staged start wrist pick 14.5, v1 pre-sweep end, no ai review"
+    },
+    {
+      "sign": "must",
+      "host": "fiona",
+      "view": "front-close",
+      "host_only": true,
+      "width": 960,
+      "height": 540,
+      "frames": 2,
+      "assets": {
+        "webp": {
+          "path": "assets/motion/must/fiona/front-close/motion.webp",
+          "bytes": 52574,
+          "sha256": "a4f2fb4792c65bf6dc7493731283abb28cffad78746173dc6b05736c64b3d60b",
+          "frames": 2
+        },
+        "gif": {
+          "path": "assets/motion/must/fiona/front-close/motion.gif",
+          "bytes": 201830,
+          "sha256": "bb06e84d9b36d4df97f42631baee6014c8d2c48a9ac3c0f730f49a5e296195e3",
+          "frames": 2
+        },
+        "poster": {
+          "path": "assets/motion/must/fiona/front-close/poster.webp",
+          "bytes": 15304,
+          "sha256": "314f062180f9f4ab2fecf5b07c8cb301855e80c4673a5d6dfa5080a58443b7eb",
+          "frames": 1
+        }
+      },
+      "kind": "one-handed sign",
+      "review_label": "staged start wrist pick 14.5, v1 pre-sweep end, no ai review"
+    },
+    {
+      "sign": "must",
+      "host": "fiona",
+      "view": "side",
+      "host_only": true,
+      "width": 960,
+      "height": 540,
+      "frames": 2,
+      "assets": {
+        "webp": {
+          "path": "assets/motion/must/fiona/side/motion.webp",
+          "bytes": 40460,
+          "sha256": "cb2bef1c9fb5cf429227d8e4b57902d597419e19ad96fa7c70078a68b2358139",
+          "frames": 2
+        },
+        "gif": {
+          "path": "assets/motion/must/fiona/side/motion.gif",
+          "bytes": 135782,
+          "sha256": "6809ea9407bb3612df469dbfc4cbcf3aa47f20d86a0d9bd68e9b4d8cc9d01fcf",
+          "frames": 2
+        },
+        "poster": {
+          "path": "assets/motion/must/fiona/side/poster.webp",
+          "bytes": 11656,
+          "sha256": "e026d530ef25c92976ba441d9257264fa227ea1ec14b832185c46ee4c08f1ebc",
+          "frames": 1
+        }
+      },
+      "kind": "one-handed sign",
+      "review_label": "staged start wrist pick 14.5, v1 pre-sweep end, no ai review"
     }
   ],
   "skipped": [],
