@@ -5,11 +5,14 @@ GALLERY = os.path.join(ROOT, "docs", "motion-gallery.html")
 
 # Non-passing review outcomes must never be published.
 BANNED_LABEL_WORDS = ("mismatch", "failed", "inconclusive", "candidate")
-ALLOWED_SIGNS = {"what", "false", "fs-r", "how-many", "hello", "friend", "yes", "hi", "line", "learn", "load", "me", "self", "sorry", "welcome"}
+ALLOWED_SIGNS = {"what", "false", "fs-r", "how-many", "hello", "friend", "yes", "hi", "line", "learn", "load", "me", "self", "sorry", "welcome", "must"}
 ALLOWED_FS = {"fs-r"}
 EXPECTED_LABEL = "ai visual match vs supplied reference"
+# Signs whose published state is staged rather than ai-reviewed carry their
+# own accurate label instead of the default ai-match label.
+EXPECTED_LABEL_BY_SIGN = {"must": "staged start wrist pick 14.5, v1 pre-sweep end, no ai review"}
 EXPECTED_KIND = {"what": "two-handed sign", "how-many": "two-handed sign",
-                 "false": "one-handed sign", "hello": "one-handed sign", "friend": "two-handed sign", "yes": "one-handed sign", "fs-r": "letter", "hi": "one-handed sign", "line": "one-handed sign", "learn": "two-handed sign", "load": "two-handed sign", "me": "one-handed sign", "self": "one-handed sign", "sorry": "one-handed sign", "welcome": "one-handed sign"}
+                 "false": "one-handed sign", "hello": "one-handed sign", "friend": "two-handed sign", "yes": "one-handed sign", "fs-r": "letter", "hi": "one-handed sign", "line": "one-handed sign", "learn": "two-handed sign", "load": "two-handed sign", "me": "one-handed sign", "self": "one-handed sign", "sorry": "one-handed sign", "welcome": "one-handed sign", "must": "one-handed sign"}
 
 
 def load():
@@ -42,7 +45,7 @@ def test_manifest_public_safe():
             assert a["sign"] in ALLOWED_FS, a["sign"]
         assert a["sign"] not in ("fs-a", "fs-h", "fs-j", "fs-o", "fs-q")
         assert a["sign"] not in ("thank-you", "please", "you", "sleep"), a["sign"]
-        assert a["review_label"] == EXPECTED_LABEL, (a["sign"], a["review_label"])
+        assert a["review_label"] == EXPECTED_LABEL_BY_SIGN.get(a["sign"], EXPECTED_LABEL), (a["sign"], a["review_label"])
         assert a["kind"] == EXPECTED_KIND[a["sign"]], (a["sign"], a["kind"])
         label = a["review_label"].lower()
         for word in BANNED_LABEL_WORDS:
