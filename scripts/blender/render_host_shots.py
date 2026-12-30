@@ -1471,6 +1471,8 @@ SHOTS = {
                    lambda out: shot_sign("seven", out)),
     "sign-eight": ("spike-sign-eight.png",
                    lambda out: shot_sign("eight", out)),
+    "sign-eight-end": ("spike-sign-eight-end.png",
+                       lambda out: shot_sign_end("eight", out)),
     "sign-nine": ("spike-sign-nine.png",
                   lambda out: shot_sign("nine", out)),
     "sign-first": ("spike-sign-first.png",

@@ -196,7 +196,7 @@ The README header shows the real page. Capture it again with:
 chromium-browser --headless --disable-gpu --no-sandbox \
   --window-size=1280,800 --virtual-time-budget=20000 \
   --screenshot=signing-hosts.png \
-  "https://bryanchasko.com/signing-hosts/?host=fiona&shot=signing"
+  "https://bryanchasko.com/blender-sign-studio/?host=fiona&shot=signing"
 ffmpeg -y -i signing-hosts.png -q:v 85 signing-hosts-live.webp
 aws s3 cp signing-hosts-live.webp \
   s3://bryanchasko-amazon-sumerian-hosts-asl-webp/webp/signing-hosts-live.webp
