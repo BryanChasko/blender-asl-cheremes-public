@@ -1,9 +1,7 @@
 # Lexicon — closed host-dialogue domain
 
 The lexicon is deliberately small: only signs host dialogue
-needs, each one authored from American Sign Language Lexicon Video
-Dataset (ASLLVD) citation form and AI-reviewed
-(`docs/ai-review.md`) before use.
+needs, each one AI-reviewed (`docs/ai-review.md`) before use.
 Anything outside this list is fingerspelled — never improvised.
 
 ASLLVD dataset citations (required by the data providers in
@@ -17,6 +15,21 @@ Thangali, and Sclaroff 2012
 (https://open.bu.edu/items/d2222a8c-c015-4a63-8b85-f913546c4358);
 Neidle and Vogler 2012
 (https://www.bu.edu/asllrp/LREC-2012_NV.pdf).
+
+Citation sources, per entry (2026-11-04 audit, issue #4 — the
+old blanket "authored from ASLLVD citation form" line was wrong).
+Three cases: (1) `asllvd_ref` set — citation form is ASLLVD
+(14 of 64 entries). (2) Lifeprint page URL in `notes` —
+citation form is Lifeprint (27 of 64, including GOODBYE and
+PLEASE, both still `proposed` pending chereme spec + clip).
+(3) Neither in the entry — then the citation, if any, lives
+only in the procedure Reference link that `review_signs.py`
+keeps live and code-matched (e.g. SIX via the "6" section's
+Lifeprint numbers page). Where no such link exists either —
+the factory-authored SORRY, WELCOME, ME, FRIEND and the
+remaining `proposed` drafts — the entry is
+citation-uncertified until an ai-review round records its
+source.
 
 Machine-readable source of truth: `data/lexicon/lexicon.v1.json`
 (the `.v1` names the current additive series — see

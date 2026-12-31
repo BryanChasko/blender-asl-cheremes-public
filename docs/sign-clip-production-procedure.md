@@ -36,6 +36,18 @@ Reference images from American Sign Language Lexicon Video Dataset
 (ASLLVD) are linked from each pose section. Every section links
 its fetched citation (Lifeprint lesson or SignBank variant).
 
+Fork tooling note (2026-11-04 audit, issue #4): several
+`scripts/qa/*` paths named below (`compare_landmarks.py`,
+`posture_compare.py`, `inspect_pose.py`, `survey_joints.py`,
+`measure_brows.py`, `sweep_brows.py`) are upstream-only tools
+that were never ported to this fork — they are derivation
+provenance, not runnable checks here. The runnable public
+equivalents are `scripts/qa/sign_pose_metrics.py` (Blender
+deformed-mesh metrics: clearance, contact, palm, spread) and
+`scripts/qa/body_pose_review.py` with `data/envelopes/`
+(MediaPipe pose review). Brow calibration has no public
+equivalent; the bind face ships (see the face verdict below).
+
 ## How to read a pose
 
 Finger flexion is one number per joint, applied as an Euler rotation
@@ -106,7 +118,8 @@ crops showed the complete hand (the first A/F/1 crops cut the
 fingers out of frame).
 
 Reference landmark signatures (MediaPipe HandLandmarker,
-`scripts/qa/compare_landmarks.py`; extension ≥ 1.4 counts as
+upstream-only `scripts/qa/compare_landmarks.py` — see the fork
+tooling note at the top; extension ≥ 1.4 counts as
 extended, distances normalized by wrist-to-middle-knuckle):
 
 | Ref | Extended set            | Signature detail                |
@@ -605,7 +618,8 @@ Reference: https://www.lifeprint.com/asl101/pages-signs/t/true.htm
 Wrist: per-sign point arm (sweep mode point: align + proximity);
 YOU/WHERE forward at chest height, THIS down-forward, WHO/TRUE at
 mouth height, ME deep wrist pitch to the chest. Camera: torso witness
-plus side-view probe (inspect_pose) for depth.
+plus side-view probe (upstream `inspect_pose`; public
+equivalent `scripts/qa/sign_pose_metrics.py`) for depth.
 
 ## HELLO — flat hand beside the forehead
 
@@ -781,8 +795,10 @@ dominant hand signs. Shoulder Z takes the same sign on both
 sides of this rig (measured; +Z abducts both arms).
 
 Arm staging is scored, not eyeballed:
-`scripts/qa/posture_compare.py` measures 280 ASLLRP SignBank
-reference frames (real signers) with MediaPipe Pose and scores
+Upstream `scripts/qa/posture_compare.py` (not in this fork —
+public equivalent `scripts/qa/body_pose_review.py` with
+`data/envelopes/`) measured 280 ASLLRP SignBank
+reference frames (real signers) with MediaPipe Pose and scored
 these renders against the reference distribution — see
 the posture-comparison table in the upstream build repo. The 2026-10-30
 fixes (tucked dominant elbow, bent non-dominant elbow, slight
@@ -827,7 +843,8 @@ thighs. The bind pose splays the arms ~45deg, so rest needs
 shoulder Z −0.35 adduction — same sign both sides (+Z abducts
 both arms on this rig; mirroring the sign flung one arm out
 sideways, caught on the wide witness). Verified by side view +
-joint survey (`scripts/qa/inspect_pose.py`): wrist at thigh
+joint survey (upstream `scripts/qa/inspect_pose.py`; public
+equivalent `scripts/qa/sign_pose_metrics.py`): wrist at thigh
 height, slightly forward of the chest plane. This is the
 between-signs rest, distinct from the raised ready stance
 below.
@@ -911,7 +928,8 @@ with zoomed close-ups is done. Do not re-apply a symmetric set.
 
 ## Sprint 1 — weight shift, clasp hands, joint survey (2026-10-30)
 
-- **Rig joint survey** (`scripts/qa/survey_joints.py`, Blender):
+- **Rig joint survey** (upstream `scripts/qa/survey_joints.py`, Blender;
+  public equivalent `scripts/qa/sign_pose_metrics.py`):
   exports world joint heads + 3D metrics per stance to
   `data/surveys/*.json` — the stance authority where MediaPipe
   is blind (clasped neutral). Note: ankle heads measure
@@ -935,8 +953,9 @@ with zoomed close-ups is done. Do not re-apply a symmetric set.
   a less hooked thumb. Transition keys now use CLASP at the
   neutral holds.
 - **Face calibration**: `--shot face-neutral` (110mm, head
-  roll zeroed) + `scripts/qa/measure_brows.py` /
-  `sweep_brows.py`. Measured: level-face brow gap 4.9px is
+  roll zeroed) + upstream `scripts/qa/measure_brows.py` /
+  `sweep_brows.py` (both upstream-only, no public equivalent).
+  Measured: level-face brow gap 4.9px is
   calibratable to 0.2px (char-L +0.05 / char-R −0.05 local Y),
   but the torso-shot brow gap (7.8px, opposite sign) is
   HEAD_NECK tilt + camera geometry, not brow skin — the

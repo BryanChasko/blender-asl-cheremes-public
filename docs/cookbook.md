@@ -3,8 +3,9 @@
 The signing cookbook moved to the
 [ASL Blender Chereme Clip Production Procedure](sign-clip-production-procedure.md).
 
-Poses are authored from American Sign Language Lexicon Video
-Dataset (ASLLVD) citation form. The dataset providers ask that
+Pose sections cite ASLLVD or Lifeprint sources per section
+(see the citation-sources note in [lexicon.md](lexicon.md)).
+Where ASLLVD material is used, the dataset providers ask that
 resulting publications and presentations carry these citations:
 Neidle and coauthors 2022, gloss labeling consistency
 (https://open.bu.edu/handle/2144/45152); Neidle, Opoku, and
