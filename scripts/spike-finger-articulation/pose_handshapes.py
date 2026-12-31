@@ -69,7 +69,7 @@ P = {
 # verified against Vicars number03 ground truth (frontality
 # -0.94, knuckles out, thumb frame-left, smooth wrist).
 # Letter arm is the long-standing presentation baseline from
-# the cookbook (hand ~29cm forward, neutral wrist, palms flat).
+# the procedure (hand ~29cm forward, neutral wrist, palms flat).
 # --chereme / CHEREME selects; IDLE_*/WRIST_* envs override.
 CHEREMES = {
     "cardinal_numeral": {"sh": (0.0, -0.4, -0.2), "el": (-2.5, -0.5, 0.0),
@@ -203,7 +203,7 @@ def render_shape(shape, out_path, profile=False):
                     continue
                 finger_bone.rotation_mode = "XYZ"
                 # Scalar = flexion amount; explicit triple = Euler
-                # (thumb base needs off-axis terms — see cookbook).
+                # (thumb base needs off-axis terms — see procedure).
                 if isinstance(joint_value, tuple):
                     finger_bone.rotation_euler = tuple(joint_value)
                 else:
