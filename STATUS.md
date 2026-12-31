@@ -1,5 +1,26 @@
 # status
 
+## 2026-12-31 — public/followups: port-queue link + open.bu.edu availability notes (PR #59 follow-ups)
+
+Fixed the two pre-existing findings noted in PR #59 (out of scope there):
+
+- port-queue link: `docs/reviewed-signs.md` pointed at the old
+  `blender-sign-studio-asl-public/issues/2` URL (lowercase, 404 with
+  no redirect). Repointed to the live
+  `BryanChasko/blender-asl-cheremes-public/issues/2` (200). Only one
+  `issues/2` reference existed; old-name release/download URLs still
+  resolve 200 via rename redirect, so they were left alone.
+- open.bu.edu citations: both `open.bu.edu` links still fail
+  certificate verification (certificate expired 2026-12-23, curl exit
+  60). Citations kept; added a dated availability note beside each
+  citation block (8 files).
+
+Gates: `generate_sign_packages.py --check` CHECK OK (35 packages),
+`lint_lexicon.py` PASS (64 entries), `validate_gloss.py --strict`
+on `data/examples/gloss-demo.json` GLOSS PASS, `pytest -q tests`
+25 passed. `review_signs.py` needs `RIG_DIR` (fails identically on
+main; environmental).
+
 ## 2026-12-31 — public/assets689: fingerspell handoff + lexicon v2 12-row port + deck cards
 
 Landed (issues #6 media part, #8 lexicon part, #9 cards part):

@@ -32,6 +32,8 @@ one joins; until then the teammate shapes the lexicon.
   https://open.bu.edu/items/d2222a8c-c015-4a63-8b85-f913546c4358;
   Neidle and Vogler 2012
   https://www.bu.edu/asllrp/LREC-2012_NV.pdf).
+
+  Availability note (2026-12-31): open.bu.edu links currently fail certificate verification (certificate expired 2026-12-23, curl exit 60); citations retained, retry after renewal.
 - In-scene legibility: hands inside frame, no occlusion by stage UI,
   signing space consistent per host.
 - Face layer: brow raise on questions, headshake on negation, mouth

@@ -6,7 +6,7 @@ Back to the [README](../README.md).
 This fork ships 22 ai-reviewed signs with engine clips (22
 of 64 v1 glosses). Upstream tracks more: 25 ai-reviewed on
 main, and a greetings bake is in flight. Track it in
-[issue #2](https://github.com/bryanchasko/blender-sign-studio-asl-public/issues/2),
+[issue #2](https://github.com/BryanChasko/blender-asl-cheremes-public/issues/2),
 the upstream port queue.
 
 December denominator is the live index (140 rows); no
@@ -44,6 +44,8 @@ Thangali, and Sclaroff 2012
 (https://open.bu.edu/items/d2222a8c-c015-4a63-8b85-f913546c4358);
 Neidle and Vogler 2012
 (https://www.bu.edu/asllrp/LREC-2012_NV.pdf).
+
+Availability note (2026-12-31): open.bu.edu links currently fail certificate verification (certificate expired 2026-12-23, curl exit 60); citations retained, retry after renewal.
 
 | sign      | reference                                                                           | Fiona                                                                 | clip                                                                                                                                             | verdict                                                                     | package                               |
 | --------- | ----------------------------------------------------------------------------------- | --------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------- | ------------------------------------- |

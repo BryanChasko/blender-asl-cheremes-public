@@ -22,6 +22,8 @@ Neidle and Vogler 2012
 (https://www.bu.edu/asllrp/LREC-2012_NV.pdf). Full list with
 credits: [credits.md](credits.md).
 
+Availability note (2026-12-31): open.bu.edu links currently fail certificate verification (certificate expired 2026-12-23, curl exit 60); citations retained, retry after renewal.
+
 ## Sign build sheets
 
 Each sign below is a named sign build sheet with a stable
