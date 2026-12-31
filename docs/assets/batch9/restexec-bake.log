@@ -1,0 +1,99 @@
+# rest-arms-down bake-verify logs (GPU i-06df17bb158b552e0, 2026-12-31)
+
+## fiona (rc=0)
+
+IDLE_REF /root/work/repo/fixtures/animations/adult_female/stand_idle.glb
+22:22:13 | INFO: Data are loaded, start creating Blender stuff
+22:22:14 | INFO: Blender create Mesh node char:dummy_skinShape.001
+22:22:14 | INFO: glTF import finished in 0.12s
+IDLE_OK 37 bones from /root/work/repo/fixtures/animations/adult_female/stand_idle.glb
+IDLE_F1 char:def_r_shoulder=(-0.0168,+0.0295,-0.4023)
+IDLE_F1 char:def_l_shoulder=(-0.0514,+0.0854,-0.4670)
+IDLE_F1 char:def_r_elbow=(+0.1152,+0.3901,-0.1143)
+IDLE_F1 char:def_l_elbow=(-0.0433,+0.2984,-0.1536)
+22:22:14 | INFO: Data are loaded, start creating Blender stuff
+22:22:14 | INFO: glTF import finished in 0.11s
+CLIP /tmp/restexec-out/rest-arms-down-fiona.glb rigs=1
+RIG Armature bones=134
+ACTION rest-arms-down
+OK  f1   char:def_r_shoulder    got=(-0.017,+0.030,-0.402) want=(-0.017,+0.030,-0.402) maxd=0.0000
+OK  f1   char:def_r_elbow       got=(+0.115,+0.390,-0.114) want=(+0.115,+0.390,-0.114) maxd=0.0000
+OK  f1   char:def_r_wrist       got=(-0.142,-0.164,+0.142) want=(-0.142,-0.164,+0.142) maxd=0.0000
+OK  f1   char:def_c_neckB       got=(+0.086,+0.028,+0.024) want=(+0.086,+0.028,+0.024) maxd=0.0000
+OK  f1   char:def_l_shoulder    got=(-0.051,+0.085,-0.467) want=(-0.051,+0.085,-0.467) maxd=0.0000
+OK  f1   char:def_l_elbow       got=(-0.043,+0.298,-0.154) want=(-0.043,+0.298,-0.154) maxd=0.0000
+OK  f1   char:def_l_wrist       got=(-0.453,-0.055,+0.214) want=(-0.453,-0.055,+0.214) maxd=0.0000
+OK  f2   char:def_r_shoulder    got=(+0.000,-0.080,-0.350) want=(+0.000,-0.080,-0.350) maxd=0.0000
+OK  f2   char:def_r_elbow       got=(+0.000,-0.300,-0.000) want=(+0.000,-0.300,+0.000) maxd=0.0000
+OK  f2   char:def_r_wrist       got=(+0.000,+0.000,+0.000) want=(+0.000,+0.000,+0.000) maxd=0.0000
+OK  f2   char:def_c_neckB       got=(+0.080,-0.000,+0.120) want=(+0.080,+0.000,+0.120) maxd=0.0000
+OK  f2   char:def_l_shoulder    got=(-0.000,-0.080,-0.350) want=(+0.000,-0.080,-0.350) maxd=0.0000
+OK  f2   char:def_l_elbow       got=(-0.000,-0.300,+0.000) want=(+0.000,-0.300,+0.000) maxd=0.0000
+OK  f2   char:def_l_wrist       got=(-0.000,-0.000,+0.000) want=(+0.000,+0.000,+0.000) maxd=0.0000
+OK  f36  char:def_r_shoulder    got=(+0.000,-0.080,-0.350) want=(+0.000,-0.080,-0.350) maxd=0.0000
+OK  f36  char:def_r_elbow       got=(+0.000,-0.300,-0.000) want=(+0.000,-0.300,+0.000) maxd=0.0000
+OK  f36  char:def_r_wrist       got=(+0.000,+0.000,+0.000) want=(+0.000,+0.000,+0.000) maxd=0.0000
+OK  f36  char:def_c_neckB       got=(+0.080,-0.000,+0.120) want=(+0.080,+0.000,+0.120) maxd=0.0000
+OK  f36  char:def_l_shoulder    got=(-0.000,-0.080,-0.350) want=(+0.000,-0.080,-0.350) maxd=0.0000
+OK  f36  char:def_l_elbow       got=(-0.000,-0.300,+0.000) want=(+0.000,-0.300,+0.000) maxd=0.0000
+OK  f36  char:def_l_wrist       got=(-0.000,-0.000,+0.000) want=(+0.000,+0.000,+0.000) maxd=0.0000
+OK  f72  char:def_r_shoulder    got=(+0.000,-0.080,-0.350) want=(+0.000,-0.080,-0.350) maxd=0.0000
+OK  f72  char:def_r_elbow       got=(+0.000,-0.300,-0.000) want=(+0.000,-0.300,+0.000) maxd=0.0000
+OK  f72  char:def_r_wrist       got=(+0.000,+0.000,+0.000) want=(+0.000,+0.000,+0.000) maxd=0.0000
+OK  f72  char:def_c_neckB       got=(+0.080,-0.000,+0.120) want=(+0.080,+0.000,+0.120) maxd=0.0000
+OK  f72  char:def_l_shoulder    got=(-0.000,-0.080,-0.350) want=(+0.000,-0.080,-0.350) maxd=0.0000
+OK  f72  char:def_l_elbow       got=(-0.000,-0.300,+0.000) want=(+0.000,-0.300,+0.000) maxd=0.0000
+OK  f72  char:def_l_wrist       got=(-0.000,-0.000,+0.000) want=(+0.000,+0.000,+0.000) maxd=0.0000
+BAKE_OK worst=0.0000 rad (tol 0.020)
+Blender 5.2.5 LTS (hash 5f2fd03c4701 built 2026-11-24 02:15:05)
+
+Blender quit
+
+## jay (rc=0)
+
+IDLE_REF /root/work/repo/fixtures/animations/adult_male/stand_idle.glb
+22:22:15 | INFO: Data are loaded, start creating Blender stuff
+22:22:15 | INFO: Blender create Mesh node char:dummy_skinShape
+22:22:15 | INFO: glTF import finished in 0.15s
+IDLE_OK 37 bones from /root/work/repo/fixtures/animations/adult_male/stand_idle.glb
+IDLE_F1 char:def_r_shoulder=(+0.0048,-0.0104,-0.4263)
+IDLE_F1 char:def_l_shoulder=(-0.0260,+0.0544,-0.4467)
+IDLE_F1 char:def_r_elbow=(+0.5765,+0.5146,-0.2466)
+IDLE_F1 char:def_l_elbow=(+0.2328,+0.3868,-0.1268)
+22:22:15 | INFO: Data are loaded, start creating Blender stuff
+22:22:15 | INFO: glTF import finished in 0.11s
+CLIP /tmp/restexec-out/rest-arms-down-jay.glb rigs=1
+RIG Armature bones=135
+ACTION rest-arms-down
+OK  f1   char:def_r_shoulder    got=(+0.005,-0.010,-0.426) want=(+0.005,-0.010,-0.426) maxd=0.0000
+OK  f1   char:def_r_elbow       got=(+0.576,+0.515,-0.247) want=(+0.576,+0.515,-0.247) maxd=0.0000
+OK  f1   char:def_r_wrist       got=(-0.792,-0.040,-0.038) want=(-0.792,-0.040,-0.038) maxd=0.0000
+OK  f1   char:def_c_neckB       got=(-0.024,+0.087,+0.058) want=(-0.024,+0.087,+0.058) maxd=0.0000
+OK  f1   char:def_l_shoulder    got=(-0.026,+0.054,-0.447) want=(-0.026,+0.054,-0.447) maxd=0.0000
+OK  f1   char:def_l_elbow       got=(+0.233,+0.387,-0.127) want=(+0.233,+0.387,-0.127) maxd=0.0000
+OK  f1   char:def_l_wrist       got=(-0.203,-0.041,+0.238) want=(-0.203,-0.041,+0.238) maxd=0.0000
+OK  f2   char:def_r_shoulder    got=(+0.000,-0.080,-0.350) want=(+0.000,-0.080,-0.350) maxd=0.0000
+OK  f2   char:def_r_elbow       got=(+0.000,-0.300,+0.000) want=(+0.000,-0.300,+0.000) maxd=0.0000
+OK  f2   char:def_r_wrist       got=(-0.000,+0.000,-0.000) want=(+0.000,+0.000,+0.000) maxd=0.0000
+OK  f2   char:def_c_neckB       got=(+0.080,-0.000,+0.120) want=(+0.080,+0.000,+0.120) maxd=0.0000
+OK  f2   char:def_l_shoulder    got=(-0.000,-0.080,-0.350) want=(+0.000,-0.080,-0.350) maxd=0.0000
+OK  f2   char:def_l_elbow       got=(-0.000,-0.300,-0.000) want=(+0.000,-0.300,+0.000) maxd=0.0000
+OK  f2   char:def_l_wrist       got=(-0.000,+0.000,+0.000) want=(+0.000,+0.000,+0.000) maxd=0.0000
+OK  f36  char:def_r_shoulder    got=(+0.000,-0.080,-0.350) want=(+0.000,-0.080,-0.350) maxd=0.0000
+OK  f36  char:def_r_elbow       got=(+0.000,-0.300,+0.000) want=(+0.000,-0.300,+0.000) maxd=0.0000
+OK  f36  char:def_r_wrist       got=(-0.000,+0.000,-0.000) want=(+0.000,+0.000,+0.000) maxd=0.0000
+OK  f36  char:def_c_neckB       got=(+0.080,-0.000,+0.120) want=(+0.080,+0.000,+0.120) maxd=0.0000
+OK  f36  char:def_l_shoulder    got=(-0.000,-0.080,-0.350) want=(+0.000,-0.080,-0.350) maxd=0.0000
+OK  f36  char:def_l_elbow       got=(-0.000,-0.300,-0.000) want=(+0.000,-0.300,+0.000) maxd=0.0000
+OK  f36  char:def_l_wrist       got=(-0.000,+0.000,+0.000) want=(+0.000,+0.000,+0.000) maxd=0.0000
+OK  f72  char:def_r_shoulder    got=(+0.000,-0.080,-0.350) want=(+0.000,-0.080,-0.350) maxd=0.0000
+OK  f72  char:def_r_elbow       got=(+0.000,-0.300,+0.000) want=(+0.000,-0.300,+0.000) maxd=0.0000
+OK  f72  char:def_r_wrist       got=(-0.000,+0.000,-0.000) want=(+0.000,+0.000,+0.000) maxd=0.0000
+OK  f72  char:def_c_neckB       got=(+0.080,-0.000,+0.120) want=(+0.080,+0.000,+0.120) maxd=0.0000
+OK  f72  char:def_l_shoulder    got=(-0.000,-0.080,-0.350) want=(+0.000,-0.080,-0.350) maxd=0.0000
+OK  f72  char:def_l_elbow       got=(-0.000,-0.300,-0.000) want=(+0.000,-0.300,+0.000) maxd=0.0000
+OK  f72  char:def_l_wrist       got=(-0.000,+0.000,+0.000) want=(+0.000,+0.000,+0.000) maxd=0.0000
+BAKE_OK worst=0.0000 rad (tol 0.020)
+Blender 5.2.5 LTS (hash 5f2fd03c4701 built 2026-11-24 02:15:05)
+
+Blender quit
