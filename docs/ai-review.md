@@ -24,7 +24,7 @@ Python 3, 5–6 need Blender. The GitHub PR is the review surface.
 
 ### 1. Live reference
 
-Every pose section in [docs/cookbook.md](cookbook.md) links its SignBank page.
+Every pose section in [docs/sign-clip-production-procedure.md](sign-clip-production-procedure.md) links its SignBank page.
 
 ```sh
 curl -s -o /dev/null -w "%{http_code}\n" \
@@ -34,7 +34,7 @@ curl -s -o /dev/null -w "%{http_code}\n" \
 Pass: HTTP 200 and the page names the sign (e.g. "Related
 English Words for Sign Variant: TWO"). A/B/F cite the Lifeprint
 letter pages, THANK-YOU cites the Lifeprint Lesson 01 page — every
-cookbook section links its citation.
+procedure section links its citation.
 
 Reference landmark signature (same check, numeric half): every
 archive reference still carries a MediaPipe extended-set that must
@@ -49,7 +49,7 @@ LD_LIBRARY_PATH=~/.cache/gles/usr/lib/x86_64-linux-gnu \
 ```
 
 Pass: extended-set per still equals the signature table in
-the cookbook ("Reference landmark signatures"), with the F
+the procedure ("Reference landmark signatures"), with the F
 thumb-index gap at most 0.2 (circle). Since the
 neutral-baseline
 re-render, our stills detect too (true palm, flat light): B, F,
@@ -57,7 +57,7 @@ re-render, our stills detect too (true palm, flat light): B, F,
 photo-calibrated 1.4 threshold on tucked-edge digits (2D
 projection effects — tightening curls measured worse, so the
 eye-verified pixels stand and the edges are recorded per shape
-in the cookbook). Renders remain certified by bone measurement
+in the procedure). Renders remain certified by bone measurement
 plus the side-by-side panels; the detector is advisory until a
 render-domain threshold calibration lands. The GLES shim is
 re-fetchable without root: `apt-get download libgles2 &&
@@ -66,13 +66,13 @@ the repo; never /tmp deliverables per repo rules).
 
 ### 2. Code matches docs
 
-The cookbook's python blocks must equal the script dicts exactly:
+The procedure's python blocks must equal the script dicts exactly:
 
 ```sh
 python3 scripts/review_signs.py
 ```
 
-Pass: script prints `REVIEW: PASS` (it parses the cookbook blocks
+Pass: script prints `REVIEW: PASS` (it parses the procedure blocks
 and compares against `pose_handshapes.SHAPES`,
 `render_host_shots.NUMBERS`, and `FLAT_HAND`). Any joint-value
 edit without a matching doc edit fails here.
@@ -149,7 +149,7 @@ change, or reference-URL death lapses `ai-reviewed` back to
 ## Worked example: TWO (2026-10-24)
 
 1. Reference live: SignBank 2933 fetched, names TWO. Pass.
-2. `review_signs.py`: cookbook n2 block equals
+2. `review_signs.py`: procedure n2 block equals
    `render_host_shots.NUMBERS["n2"]`. Pass.
 3. Own chereme/camera lines (`cardinal_numeral` preset:
    arm (0,-0.4,-0.2)/(-2.5,-0.5,0), wrist roll 0 / flex -1.0 /
