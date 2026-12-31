@@ -1,20 +1,25 @@
-# The 23 reviewed signs
+# The 22 reviewed signs
 
 Per-sign rig stills and clips, with references linked.
 Back to the [README](../README.md).
 
-This fork ships 23 ai-reviewed signs with engine clips (23
-of 58 v1 glosses). Upstream tracks more: 25 ai-reviewed on
+This fork ships 22 ai-reviewed signs with engine clips (22
+of 64 v1 glosses). Upstream tracks more: 25 ai-reviewed on
 main, and a greetings bake is in flight. Track it in
 [issue #2](https://github.com/bryanchasko/blender-sign-studio-asl-public/issues/2),
 the upstream port queue.
 
-November scorecard (115 scored, verdicts fix 94 / re-author
-5 / ship 16) is the current denominator. Ship is 16, not 115.
+December denominator is the live index (140 rows); no
+December scorecard with fresh fix / re-author / ship splits
+is committed, so the November splits (115 scored, fix 94 /
+re-author 5 / ship 16) are dated, not current.
 SIX, SEVEN, EIGHT carry thumb-contact FLAG; 9 stock emotes
-are unjudged. Private lexicon.v2 is 129 signs (116 reviewed /
-13 proposed); this fork holds 100 proposed / 0 reviewed.
-Port is open behind issue #2.
+are unjudged. lexicon.v2 is 100 signs (100 proposed /
+0 reviewed). Port is open behind issue #2.
+
+_counts checked 2026-12-29 against the README stamp
+(164 lexicon glosses: 64 v1 + 100 v2; 22 reviewed fiona
+clips; 33 reviewed-signs rows; live index 140 rows)._
 
 Five signs carry a reference link beside the rig still and
 clip. The table judges the rig against the reference first.
