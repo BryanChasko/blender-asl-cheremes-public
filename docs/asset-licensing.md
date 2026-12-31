@@ -14,6 +14,8 @@ public or ship a public demo build until each row is confirmed.
 | Host dialogue lines                                           | Original to this project                                                                                                                                                                                                                                                                                                                                                 | Original to this project; reuse freely within it.                                                                                                                                                                    |
 | Spike proof still + script                                    | Original, Blender render on rocmaibox                                                                                                                                                                                                                                                                                                                                    | Ours; committed at `docs/assets/spike-finger-v2.png` and `scripts/spike-finger-articulation/` for review.                                                                                                            |
 
+Availability note (2026-12-31): open.bu.edu links in the ASLLVD row currently fail certificate verification (certificate expired 2026-12-23, curl exit 60); citations retained, retry after renewal.
+
 Rules:
 
 1. No dataset media in git. Reference by identifier (`asllvd_ref`)

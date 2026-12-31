@@ -16,6 +16,8 @@ Thangali, and Sclaroff 2012
 Neidle and Vogler 2012
 (https://www.bu.edu/asllrp/LREC-2012_NV.pdf).
 
+Availability note (2026-12-31): open.bu.edu links currently fail certificate verification (certificate expired 2026-12-23, curl exit 60); citations retained, retry after renewal.
+
 Citation sources, per entry (2026-11-04 audit, issue #4 — the
 old blanket "authored from ASLLVD citation form" line was wrong).
 Three cases: (1) `asllvd_ref` set — citation form is ASLLVD
