@@ -46,7 +46,7 @@ This repo commits no images of people other than the project hosts, so the still
 - [SG ASL Fingerspelling/Letters](https://github.com/Studio-Galt/Sign-Language-Mocap-Archive/tree/main/SG%20ASL%20Fingerspelling/Letters)
 - [SG ASL Fingerspelling/Numbers](https://github.com/Studio-Galt/Sign-Language-Mocap-Archive/tree/main/SG%20ASL%20Fingerspelling/Numbers)
 
-The cookbook cites these entries as text links beside our renders,
+The production procedure cites these entries as text links beside our renders,
 and the QA pose checks used the crops while they were committed. CC0
 requires no attribution; credited here per repo convention. Full
 asset terms in [asset-licensing.md](asset-licensing.md).

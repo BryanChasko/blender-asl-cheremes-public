@@ -73,7 +73,7 @@ blender-5.2 -b --factory-startup --python-exit-code 1 \
 
 the export is one glb action: bone angles over 72 frames at 24 fps. babylon.js retargets it onto the host skeleton and bakes it additive. at runtime each sign is one clip on that skeleton, queued beside gestures and played on the same clock as speech and visemes. one host line plays spoken, captioned, and signed together.
 
-worked pose examples are in [docs/cookbook.md](docs/cookbook.md). token rules are in [docs/gloss-schema.md](docs/gloss-schema.md). the runtime model is in [docs/architecture.md](docs/architecture.md).
+worked pose examples are in [docs/sign-clip-production-procedure.md](docs/sign-clip-production-procedure.md). token rules are in [docs/gloss-schema.md](docs/gloss-schema.md). the runtime model is in [docs/architecture.md](docs/architecture.md).
 
 ## how a sign is checked
 
@@ -92,7 +92,7 @@ reviewers compare playback sheets next to reference stills. generated images are
 
 - `assets/` - asset notes; large binaries ship as release files, not in git.
 - `data/` - lexicon json, gloss examples, and pose envelopes.
-- `docs/` - schema, cookbook, review gates, decisions, and committed host renders.
+- `docs/` - schema, production procedure, review gates, decisions, and committed host renders.
   host sign motion lives in the [motion gallery](docs/motion-gallery.html);
   its public-safe index is [data/motion-manifest.public.json](data/motion-manifest.public.json):
   16 fiona signs x 3 views (48 entries, 144 files); the live index serves 140 rows.

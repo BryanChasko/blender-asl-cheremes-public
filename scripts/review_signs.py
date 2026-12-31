@@ -1,7 +1,7 @@
 """Machine review gate for handshape poses (rocmaibox side, no Blender).
 
 Implements checks 1-4 of docs/ai-review.md against the working tree:
-live references, cookbook-code equality, explicit per-pose camera
+live references, procedure-code equality, explicit per-pose camera
 lines, and no vendored reference media. Box-side checks 5-6
 (isolation probes, presentation still) need Blender and run on
 rocmaibox; this script does not cover them.
@@ -21,9 +21,9 @@ import sys
 import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-COOKBOOK = os.path.join(ROOT, "docs", "cookbook.md")
+PROCEDURE = os.path.join(ROOT, "docs", "sign-clip-production-procedure.md")
 
-# cookbook section -> (script module file, dict name, key)
+# procedure section -> (script module file, dict name, key)
 POSES = {
     "A": ("scripts/spike-finger-articulation/pose_handshapes.py", "SHAPES", "a"),
     "B": ("scripts/spike-finger-articulation/pose_handshapes.py", "SHAPES", "b"),
@@ -95,12 +95,12 @@ def check_body_pose(shot):
 
 
 def main():
-    text = open(COOKBOOK).read()
+    text = open(PROCEDURE).read()
     mods = {}
     for pose, (modfile, dictname, key) in POSES.items():
         body = section_body(text, pose)
         if not body:
-            note("sections", pose, "FAIL", "no cookbook section")
+            note("sections", pose, "FAIL", "no procedure section")
             continue
         # 1. live reference (TODO when citation TBD)
         urls = re.findall(r"https?://[^\s)]+", body)
@@ -124,7 +124,7 @@ def main():
                                                       len(payload)))
                 except Exception as ex:  # noqa: BLE001 - report, don't crash
                     note("reference", pose, "FAIL", "%s %s" % (u, ex))
-        # 2. cookbook block equals script dict
+        # 2. procedure block equals script dict
         blocks = re.findall(r"```python\n(.*?)```", body, re.S)
         matched = False
         if modfile not in mods:
@@ -144,7 +144,7 @@ def main():
                     note("code-match", pose,
                          "PASS" if got == want else "FAIL",
                          "" if got == want else
-                         "cookbook != %s[%s]" % (dictname, key))
+                         "procedure != %s[%s]" % (dictname, key))
                     matched = True
         if not matched:
             note("code-match", pose, "FAIL", "no parseable pose block")
