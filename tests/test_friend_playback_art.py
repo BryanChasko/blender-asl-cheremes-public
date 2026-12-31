@@ -27,9 +27,9 @@ def test_picture_fallback_order_motion_before_poster():
 
 def test_counts_checked_stamp():
     text = README.read_text()
-    assert "counts checked 2026-12-29" in text
+    assert "counts checked 2026-12-31" in text
     for token in (
-        "164 lexicon glosses",
+        "176 lexicon glosses",
         "22 reviewed",
         "33 reviewed-signs rows",
         "16 motion signs",
