@@ -97,9 +97,7 @@ reviewers compare playback sheets next to reference stills. generated images are
   its public-safe index is [data/motion-manifest.public.json](data/motion-manifest.public.json):
   16 fiona signs x 3 views (48 entries, 144 files); the live index serves 140 rows.
 
-_counts checked 2026-12-31: 176 lexicon glosses (64 v1 + 112 v2), 22 reviewed
-fiona clips, 33 reviewed-signs rows, 16 motion signs x 3 views (48 entries,
-144 files), live index 140 rows._
+_counts checked 2026-12-31: 176 lexicon glosses (64 v1 + 112 v2), 22 reviewed fiona clips, 33 reviewed-signs rows, 16 motion signs x 3 views (48 entries, 144 files), live index 140 rows._
 - `scripts/` - blender render and export scripts, gloss validators, and qa tools.
 - `tests/` - unit tests for the pose metrics.
 

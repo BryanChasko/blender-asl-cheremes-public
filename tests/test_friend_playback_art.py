@@ -26,8 +26,11 @@ def test_picture_fallback_order_motion_before_poster():
 
 
 def test_counts_checked_stamp():
+    import json
+
     text = README.read_text()
-    assert "counts checked 2026-12-31" in text
+    audit = json.loads((ROOT / "data" / "index-audit.json").read_text())
+    assert f"counts checked {audit['checked']}" in text
     for token in (
         "176 lexicon glosses",
         "22 reviewed",
