@@ -6,6 +6,18 @@ Dataset (ASLLVD) citation form and AI-reviewed
 (`docs/ai-review.md`) before use.
 Anything outside this list is fingerspelled — never improvised.
 
+ASLLVD dataset citations (required by the data providers in
+resulting publications and presentations — full list in
+[credits.md](credits.md)): Neidle and coauthors 2022
+(https://open.bu.edu/handle/2144/45152); Neidle, Opoku, and
+Metaxas 2022 (https://arxiv.org/abs/2201.07899); Neidle and
+Opoku 2021, report 19
+(https://www.bu.edu/asllrp/rpt19/asllrp19.pdf); Neidle,
+Thangali, and Sclaroff 2012
+(https://open.bu.edu/items/d2222a8c-c015-4a63-8b85-f913546c4358);
+Neidle and Vogler 2012
+(https://www.bu.edu/asllrp/LREC-2012_NV.pdf).
+
 Machine-readable source of truth: `data/lexicon/lexicon.v1.json`
 (the `.v1` names the current additive series — see
 [gloss-schema.md](gloss-schema.md)).

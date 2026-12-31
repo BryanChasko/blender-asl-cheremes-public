@@ -1,5 +1,14 @@
 # inspiration
 
+Experiment inspiration, named: this project follows the GenASL
+idea of signing avatars for spoken lines — [genai-asl-avatar-generator](https://github.com/aws-samples/genai-asl-avatar-generator)
+and [Generative AI-Powered American Sign Language Avatars](https://builder.aws.com/content/2iKJEyPEEqXBbJczm14PdU49dSk/generative-ai-powered-american-sign-language-avatars)
+(by Alak Eswaradass, Suresh Poopandi, Rob Koch, published
+Jun 27, 2024). The contrast, in plain words: GenASL stitches
+pose-estimation avatar videos from ASLLVD; this project authors
+chereme clips joint by joint on a rig in Blender and publishes
+the procedure per sign.
+
 ## what this page is
 
 on 2026-12-04 the owner decided that the muse image outputs in docs/ai-vs-rig (ai-_.webp, fp-_.webp, edit-_.webp, and cmp/cmp-_-ai.webp) are ai generated and project property, so they stay in the repo. they move off the main pages into this page. they are kept as examples of feeding prompts to the meta muse image api (muse-image-1.0) and of its inability to produce asl. the agentic review labelled some of them pass, but by the owner's eye every one fails as asl.

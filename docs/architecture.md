@@ -78,7 +78,8 @@ captions, and signs.
    in `data/examples/gloss-demo.json`.
 3. **Sign authoring** — clips authored in Blender against American
    Sign Language Lexicon Video Dataset (ASLLVD) citation-form
-   reference (multi-angle). ComfyUI assists texture/staging work, not
+   reference (multi-angle; dataset citations in
+   [credits.md](credits.md)). ComfyUI assists texture/staging work, not
    sign formation.
 4. **Face layer** — brow raise on questions, headshake on
    negation, mouth morphemes where required, on an additive layer
