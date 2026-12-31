@@ -2,7 +2,7 @@
 """Segment local rig stills with local weights: text regions + SAM 2.1 masks.
 
 Phrases handled: ``hands`` and ``person``. GroundingDINO (local snapshot)
-turns each phrase into image regions; SAM 2.1 (local snapshot) turns each
+turns each phrase into image regions; SAM 2.1 (local checkpoint) turns each
 region into a mask. Per phrase the masks are unioned. The report carries
 per-phrase pixel counts and numeric containment (hands inside person, and
 person inside hands).
@@ -13,7 +13,7 @@ fetched once during deployment (see docs/sam-ec2.md), never here.
 
 Usage (inside the pinned container, weights mounted read-only):
   python3 scripts/qa/sam_ec2_segment.py \
-    --sam-dir /weights/sam2.1-hiera-large \
+    --sam-checkpoint /weights/sam2.1-hiera-large/sam2.1_hiera_large.pt \
     --gdino-dir /weights/grounding-dino-base \
     --out-dir $OUT/sam \
     docs/assets/spike-sign-thank-you.png docs/assets/spike-sign-hello.png
@@ -56,14 +56,14 @@ def mask_stats(mask):
     return stats
 
 
-def load_models(sam_dir, gdino_dir, device):
-    """Load GroundingDINO + SAM 2.1 from local snapshots only."""
+def load_models(sam_checkpoint, sam_config, gdino_dir, device):
+    """Load GroundingDINO (local snapshot) + SAM 2.1 (local checkpoint)."""
     import torch
+    from sam2.build_sam import build_sam2
+    from sam2.sam2_image_predictor import SAM2ImagePredictor
     from transformers import (
         AutoProcessor,
         GroundingDinoForObjectDetection,
-        Sam2Model,
-        Sam2Processor,
     )
 
     torch.manual_seed(0)
@@ -72,10 +72,9 @@ def load_models(sam_dir, gdino_dir, device):
         gdino_dir, local_files_only=True
     ).to(device)
     gdino.eval()
-    sam_proc = Sam2Processor.from_pretrained(sam_dir, local_files_only=True)
-    sam = Sam2Model.from_pretrained(sam_dir, local_files_only=True).to(device)
-    sam.eval()
-    return gdino_proc, gdino, sam_proc, sam
+    model = build_sam2(sam_config, sam_checkpoint, device=device)
+    sam_predictor = SAM2ImagePredictor(model)
+    return gdino_proc, gdino, sam_predictor
 
 
 def detect_regions(gdino_proc, gdino, image, query, device, region_threshold, text_threshold):
@@ -104,31 +103,22 @@ def detect_regions(gdino_proc, gdino, image, query, device, region_threshold, te
     return regions
 
 
-def segment_regions(sam_proc, sam, image, regions, device):
+def segment_regions(sam_predictor, image, regions):
     """Union SAM mask for a list of regions; returns a bool numpy array."""
     import numpy as np
-    import torch
 
     h, w = image.size[1], image.size[0]
     if not regions:
         return np.zeros((h, w), dtype=bool)
-    prompt_regions = [[float(v) for v in r["region"]] for r in regions]
-    inputs = sam_proc(
-        images=image, input_boxes=[prompt_regions], return_tensors="pt"
-    ).to(device)
-    with torch.no_grad():
-        outputs = sam(**inputs)
-    k = len(prompt_regions)
-    ious = outputs.iou_scores.detach().reshape(k, -1)
-    best = ious.argmax(dim=1)
-    flat = outputs.pred_masks.detach().reshape(1, -1, outputs.pred_masks.shape[-2],
-                                                outputs.pred_masks.shape[-1])
-    masks = sam_proc.post_process_masks(
-        flat, original_sizes=[[h, w]], binarize=False
-    )[0]
-    m = ious.shape[1]
-    picked = masks.reshape(k, m, h, w)[range(k), best.cpu().numpy()]
-    return (picked > 0.0).any(dim=0).cpu().numpy()
+    sam_predictor.set_image(np.asarray(image.convert("RGB")))
+    union = np.zeros((h, w), dtype=bool)
+    for r in regions:
+        region = np.array([float(v) for v in r["region"]], dtype=float)
+        masks, scores, _logits = sam_predictor.predict(
+            box=region, multimask_output=True
+        )
+        union |= masks[int(np.argmax(scores))]
+    return union
 
 
 def save_mask(mask, path):
@@ -164,7 +154,10 @@ def resolve_device(requested):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("--sam-dir", required=True, help="local SAM 2.1 snapshot dir")
+    ap.add_argument("--sam-checkpoint", required=True,
+                    help="local SAM 2.1 checkpoint file (sam2.1_hiera_large.pt)")
+    ap.add_argument("--sam-config", default="configs/sam2.1/sam2.1_hiera_l.yaml",
+                    help="SAM 2.1 config name inside the installed sam2 package")
     ap.add_argument("--gdino-dir", required=True, help="local GroundingDINO snapshot dir")
     ap.add_argument("--out-dir", required=True)
     ap.add_argument("--device", default="auto", choices=("auto", "cuda", "cpu"))
@@ -179,8 +172,8 @@ def main(argv=None):
 
     device = resolve_device(args.device)
     print(f"device={device}", flush=True)
-    gdino_proc, gdino, sam_proc, sam = load_models(
-        args.sam_dir, args.gdino_dir, device
+    gdino_proc, gdino, sam_predictor = load_models(
+        args.sam_checkpoint, args.sam_config, args.gdino_dir, device
     )
     os.makedirs(args.out_dir, exist_ok=True)
 
@@ -197,7 +190,7 @@ def main(argv=None):
                 gdino_proc, gdino, image, PHRASE_QUERIES[phrase], device,
                 args.region_threshold, args.text_threshold,
             )
-            mask = segment_regions(sam_proc, sam, image, regions, device)
+            mask = segment_regions(sam_predictor, image, regions)
             masks[phrase] = mask
             stats = mask_stats(mask)
             stats["regions"] = regions
