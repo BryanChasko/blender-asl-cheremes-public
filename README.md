@@ -29,6 +29,15 @@ read `.glb`, so import the `.gltf` in blender and export it as `<id>.glb`. a sib
 `sumerian-hosts` checkout holds the same rigs at `fixtures/hosts/<id>/<id>.glb`
 (fiona, cristine, grace, maya, jay, luke, preston, wes, alien).
 
+the experiment takes its inspiration from GenASL — the
+[genai-asl-avatar-generator](https://github.com/aws-samples/genai-asl-avatar-generator)
+and [Generative AI-Powered American Sign Language Avatars](https://builder.aws.com/content/2iKJEyPEEqXBbJczm14PdU49dSk/generative-ai-powered-american-sign-language-avatars)
+(by Alak Eswaradass, Suresh Poopandi, Rob Koch, published Jun 27,
+2024). the contrast, in plain words: GenASL stitches
+pose-estimation avatar videos from ASLLVD; this project authors
+chereme clips joint by joint on a rig in Blender and publishes
+the procedure per sign. see [docs/inspiration.md](docs/inspiration.md).
+
 the render and export scripts find a rig as `RIG_DIR/<id>/<id>.glb` from the `RIG_DIR`
 variable and a `--rig <id>` flag:
 
@@ -99,6 +108,26 @@ fiona clips, 33 reviewed-signs rows, 16 motion signs x 3 views (48 entries,
 amazon ergo agents on amazon bedrock fit and repair sign poses in parallel worktrees, and draft and audit these docs. an agent can only finish after the tests, the four-host gate and the bake check pass; a person still reviews the playback. runs, costs and what was slow are in [docs/ergo-agents.md](docs/ergo-agents.md).
 
 earlier drafting and review used meta models; see [docs/meta-models.md](docs/meta-models.md).
+
+## references
+
+signs are authored from American Sign Language Lexicon Video
+Dataset (ASLLVD) citation form. the dataset providers ask that
+resulting publications and presentations carry these citations:
+
+- Neidle and coauthors 2022, gloss labeling consistency: https://open.bu.edu/handle/2144/45152
+- Neidle, Opoku, and Metaxas 2022: https://arxiv.org/abs/2201.07899
+- Neidle and Opoku 2021, report 19: https://www.bu.edu/asllrp/rpt19/asllrp19.pdf
+- Neidle, Thangali, and Sclaroff 2012: https://open.bu.edu/items/d2222a8c-c015-4a63-8b85-f913546c4358
+- Neidle and Vogler 2012: https://www.bu.edu/asllrp/LREC-2012_NV.pdf
+
+experiment inspiration (contrast: GenASL stitches
+pose-estimation avatar videos from ASLLVD; this project authors
+chereme clips on a rig in Blender and publishes the procedure
+per sign):
+
+- https://github.com/aws-samples/genai-asl-avatar-generator
+- https://builder.aws.com/content/2iKJEyPEEqXBbJczm14PdU49dSk/generative-ai-powered-american-sign-language-avatars (Alak Eswaradass, Suresh Poopandi, Rob Koch, Jun 27, 2024)
 
 ## licensing and credits
 

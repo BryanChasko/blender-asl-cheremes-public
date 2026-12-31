@@ -30,7 +30,7 @@ change starts a new file rather than rewriting entries in place.
 | `category`   | Canonical slug from docs/lexicon.md: `greetings`, `dialogue-flow`, `truth-response`, `numbers`, `reference`, `subjects`, `emotion`, `cloud-ai` |
 | `type`       | `sign` \| `fingerspell` \| `number` \| `letter`                                                                                                |
 | `status`     | `proposed` -> `authored` -> `qa-passed` -> `ai-reviewed`; only `ai-reviewed` ships                                                             |
-| `asllvd_ref` | American Sign Language Lexicon Video Dataset (ASLLVD) sign identifier used as authoring reference                                              |
+| `asllvd_ref` | American Sign Language Lexicon Video Dataset (ASLLVD) sign identifier used as authoring reference (dataset citations in [credits.md](credits.md)) |
 | `clip`       | Path/URL of the authored animation clip, once built                                                                                            |
 | `face`       | Additive face-layer clips that accompany the sign                                                                                              |
 | `reviewer`   | Approver of record: set by the automated review for `ai-reviewed`, named signer for `reviewed`                                                 |

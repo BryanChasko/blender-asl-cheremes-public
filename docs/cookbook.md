@@ -3,6 +3,20 @@
 The signing cookbook moved to the
 [ASL Blender Chereme Clip Production Procedure](sign-clip-production-procedure.md).
 
+Poses are authored from American Sign Language Lexicon Video
+Dataset (ASLLVD) citation form. The dataset providers ask that
+resulting publications and presentations carry these citations:
+Neidle and coauthors 2022, gloss labeling consistency
+(https://open.bu.edu/handle/2144/45152); Neidle, Opoku, and
+Metaxas 2022 (https://arxiv.org/abs/2201.07899); Neidle and
+Opoku 2021, report 19
+(https://www.bu.edu/asllrp/rpt19/asllrp19.pdf); Neidle,
+Thangali, and Sclaroff 2012
+(https://open.bu.edu/items/d2222a8c-c015-4a63-8b85-f913546c4358);
+Neidle and Vogler 2012
+(https://www.bu.edu/asllrp/LREC-2012_NV.pdf). Full list with
+credits: [credits.md](credits.md).
+
 - [HELLO sign build sheet](sign-clip-production-procedure.md#hello--flat-hand-beside-the-forehead)
 - [THANK-YOU sign build sheet](sign-clip-production-procedure.md#thank-you--flat-hand-at-the-chin-start-pose)
 

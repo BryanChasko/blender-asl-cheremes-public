@@ -1,5 +1,21 @@
 # Handshape reference credits
 
+Sign data in this repo is authored from American Sign Language
+Lexicon Video Dataset (ASLLVD) citation form. The dataset
+providers ask that resulting publications and presentations
+carry these citations:
+
+- Neidle and coauthors 2022, gloss labeling consistency:
+  https://open.bu.edu/handle/2144/45152
+- Neidle, Opoku, and Metaxas 2022:
+  https://arxiv.org/abs/2201.07899
+- Neidle and Opoku 2021, report 19:
+  https://www.bu.edu/asllrp/rpt19/asllrp19.pdf
+- Neidle, Thangali, and Sclaroff 2012:
+  https://open.bu.edu/items/d2222a8c-c015-4a63-8b85-f913546c4358
+- Neidle and Vogler 2012:
+  https://www.bu.edu/asllrp/LREC-2012_NV.pdf
+
 Two reference sets; both credited here.
 
 ## S3 working set (manifest)
