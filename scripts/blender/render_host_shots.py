@@ -132,7 +132,7 @@ FINGERS = ["fngThumb", "fngIndex", "fngMid", "fngRing", "fngPinky"]
 # verified against Vicars number03 ground truth (frontality
 # -0.94, knuckles out, thumb frame-left, smooth wrist).
 # Letter arm is the long-standing presentation baseline from
-# the cookbook (hand ~29cm forward, neutral wrist, palms flat).
+# the procedure (hand ~29cm forward, neutral wrist, palms flat).
 # --chereme / CHEREME selects; IDLE_*/WRIST_* envs override.
 CHEREMES = {
     "cardinal_numeral": {"sh": (0.0, -0.4, -0.2), "el": (-2.5, -0.5, 0.0),
@@ -151,7 +151,7 @@ POINT_HAND = {"fngThumb": (1.1, 1.0, 0.8),
               "fngPinky": (1.0, 1.0, 0.8)}
 # v0 number drafts: flexion per finger (A, B, C). Unreviewed.
 # A joint may be an explicit Euler triple (thumb base needs an
-# off-axis term to project laterally — see cookbook).
+# off-axis term to project laterally — see procedure).
 NUMBERS = {"p1": dict(POINT_HAND),
     "n2": {"fngThumb": (0.9, 0.7, 0.5), "fngIndex": (0.05, 0.05, 0.05),
            "fngMid": (0.05, 0.05, 0.05), "fngRing": (1.0, 1.0, 0.8),
@@ -380,7 +380,7 @@ def pose_locations(rig, specs):
 def hand_specs(side, angles):
     # A joint value is a flexion scalar (applied as (0, 0, -v)) or
     # an explicit Euler triple for joints like the thumb base that
-    # need off-axis components (see cookbook "How to read a pose").
+    # need off-axis components (see procedure "How to read a pose").
     out = []
     for finger, (curl_a, curl_b, curl_c) in angles.items():
         for joint, joint_value in (("A", curl_a), ("B", curl_b),
@@ -533,7 +533,7 @@ READY_POSE = {"l_shoulder": (1.05, -0.15, -0.30),
 # both hands flat. True axes (measured 2026-10-29): shoulder Y-
 # flexes forward, elbow Y- flexes. All pre-fix X-twist/Z-deviation
 # values parked the hand BEHIND the body (side-view verified).
-# See CHANGELOG and docs/cookbook.md for details.
+# See CHANGELOG and docs/sign-clip-production-procedure.md for details.
 SIGNING_TORSO_POSE = [(0.0, -0.6, -0.18), (0, -1.45, 0)]
 # Wrist roll presenting the palm to the front camera (neutral wrist
 # faces the palm down with the arm forward; calibrated by render).
@@ -707,7 +707,7 @@ def shot_number(name, out, profile=False):
     #
     # Number-shot camera: bone-derived viewpoint so every
     # still reads fingers-up; palm vs dorsal follows the chereme
-    # preset (cardinal = dorsal, see cookbook).
+    # preset (cardinal = dorsal, see procedure).
     from mathutils import Matrix, Vector
     rig_matrix = rig.matrix_world
     wrist_head = rig_matrix @ rig.pose.bones["char:def_r_wrist"].head
@@ -1159,7 +1159,7 @@ SIGNS = {
 
 def _arm_override(prefix, fallback):
     """Joint-sweep trials: SIGN_SH/SIGN_EL/SIGN_WR envs as x,y,z
-    override one arm joint for this run (see cookbook joint-sweep
+    override one arm joint for this run (see procedure joint-sweep
     method). Unset envs keep the SIGNS values."""
     raw = os.environ.get(prefix)
     if raw is None:
