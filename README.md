@@ -1,6 +1,6 @@
 # blender asl cheremes
 
-this repo is an asl sign dictionary and the pipeline that builds signing hosts: author a sign in blender, export it as a glb action, and play it on a host in babylon.js. it targets game characters, tutors, and vtubers on the amazon sumerian hosts sdk. the two lexicons hold 164 glosses, 64 v1 and 100 v2. 22 v1 signs have reviewed engine clips and the other 42 v1 signs are unscored drafts, tracked in [docs/reviewed-signs.md](docs/reviewed-signs.md) (33-row table). the clips are starting references, not final asl, and need review before use.
+this repo is an asl sign dictionary and the pipeline that builds signing hosts: author a sign in blender, export it as a glb action, and play it on a host in babylon.js. it targets game characters, tutors, and vtubers on the amazon sumerian hosts sdk. the two lexicons hold 176 glosses, 64 v1 and 112 v2. 22 v1 signs have reviewed engine clips and the other 42 v1 signs are unscored drafts, tracked in [docs/reviewed-signs.md](docs/reviewed-signs.md) (33-row table). the clips are starting references, not final asl, and need review before use.
 
 <picture>
   <source srcset="assets/motion/friend/fiona/front/motion.webp" type="image/webp">
@@ -97,7 +97,7 @@ reviewers compare playback sheets next to reference stills. generated images are
   its public-safe index is [data/motion-manifest.public.json](data/motion-manifest.public.json):
   16 fiona signs x 3 views (48 entries, 144 files); the live index serves 140 rows.
 
-_counts checked 2026-12-29: 164 lexicon glosses (64 v1 + 100 v2), 22 reviewed
+_counts checked 2026-12-31: 176 lexicon glosses (64 v1 + 112 v2), 22 reviewed
 fiona clips, 33 reviewed-signs rows, 16 motion signs x 3 views (48 entries,
 144 files), live index 140 rows._
 - `scripts/` - blender render and export scripts, gloss validators, and qa tools.

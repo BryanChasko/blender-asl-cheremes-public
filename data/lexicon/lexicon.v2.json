@@ -2,7 +2,7 @@
   "version": "2.0.0-draft",
   "language": "ASL",
   "status": "draft",
-  "notes": "100-term technical vocabulary for cloud/developer host dialogue. Additive v2 per docs/asl-gloss-core-rules.md. All entries proposed, pending AI review. Sources: CNCF Cloud Native Glossary (https://github.com/cncf/glossary) for cloud-native terms; Sign Language Tech Interview (https://github.com/signlanguagetech/sign-tech-interview) for developer skill domains. Categories: cloud-native (CNCF terms), architecture (system design), tech-verbs (actions), security (auth/crypto), languages-frameworks (programming), dev-workflow (CI/CD processes).",
+  "notes": "112-term technical vocabulary for cloud/developer host dialogue. Additive v2 per docs/asl-gloss-core-rules.md. 100 entries proposed, pending AI review; 12 hero fingerspell ports (AMAZON SUMERIAN META HOSTS MUSE SPARK WONDER GLIMMER IMAGE VOICE TRANSCRIBE SAM) carried over ai-reviewed with per-row review notes. Sources: CNCF Cloud Native Glossary (https://github.com/cncf/glossary) for cloud-native terms; Sign Language Tech Interview (https://github.com/signlanguagetech/sign-tech-interview) for developer skill domains. Categories: cloud-native (CNCF terms), architecture (system design), tech-verbs (actions), security (auth/crypto), languages-frameworks (programming), dev-workflow (CI/CD processes).",
   "signs": [
     {
       "gloss": "API",
@@ -1203,6 +1203,150 @@
       "reviewer": null,
       "notes": "Compound: GATE + WAY signs; API gateway.",
       "source_ref": "cncf:gateway"
+    },
+    {
+      "gloss": "AMAZON",
+      "category": "cloud-native",
+      "type": "fingerspell",
+      "status": "ai-reviewed",
+      "asllvd_ref": null,
+      "clip": null,
+      "face": [],
+      "reviewer": "ai-review-pipeline",
+      "notes": "Hero wave 2026-11-04: fingerspell A-M-A-Z-O-N on Fiona (adult_female). Proper noun/name, no lexical ASL sign in Lifeprint/Handspeak references; spelled per gloss rule 6. Static letter holds eye-checked on Fiona (fingerspelling close-up proofs + signing-box staging stills, docs/assets/hero-handoff/AMAZON/); letter clips assets/clips/adult_female/sign-fs-<letter>.glb 72f@24fps BAKE_OK worst=0.0000 via scripts/blender/export_sign_clip.py + scripts/qa/verify_sign_clip_bake.py (Blender 4.4.0; 5.2 not installed on workstation). Review gate REVIEW:PASS incl. new cookbook Z. Inter-letter flow and coarticulation uncertified; regional variation uncertified. Z is a static index hold; the Z trace motion is uncertified.",
+      "source_ref": "hero:amazon"
+    },
+    {
+      "gloss": "SUMERIAN",
+      "category": "cloud-native",
+      "type": "fingerspell",
+      "status": "ai-reviewed",
+      "asllvd_ref": null,
+      "clip": null,
+      "face": [],
+      "reviewer": "ai-review-pipeline",
+      "notes": "Hero wave 2026-11-04: fingerspell S-U-M-E-R-I-A-N on Fiona (adult_female). Proper noun/name, no lexical ASL sign in Lifeprint/Handspeak references; spelled per gloss rule 6. Static letter holds eye-checked on Fiona (fingerspelling close-up proofs + signing-box staging stills, docs/assets/hero-handoff/SUMERIAN/); letter clips assets/clips/adult_female/sign-fs-<letter>.glb 72f@24fps BAKE_OK worst=0.0000 via scripts/blender/export_sign_clip.py + scripts/qa/verify_sign_clip_bake.py (Blender 4.4.0; 5.2 not installed on workstation). Review gate REVIEW:PASS incl. new cookbook Z. Inter-letter flow and coarticulation uncertified; regional variation uncertified. No lexical sign found in references (Lifeprint/Handspeak search 2026-11-04); Sumer fingerspelled as a name.",
+      "source_ref": "hero:sumerian"
+    },
+    {
+      "gloss": "META",
+      "category": "cloud-native",
+      "type": "fingerspell",
+      "status": "ai-reviewed",
+      "asllvd_ref": null,
+      "clip": null,
+      "face": [],
+      "reviewer": "ai-review-pipeline",
+      "notes": "Hero wave 2026-11-04: fingerspell M-E-T-A on Fiona (adult_female). Proper noun/name, no lexical ASL sign in Lifeprint/Handspeak references; spelled per gloss rule 6. Static letter holds eye-checked on Fiona (fingerspelling close-up proofs + signing-box staging stills, docs/assets/hero-handoff/META/); letter clips assets/clips/adult_female/sign-fs-<letter>.glb 72f@24fps BAKE_OK worst=0.0000 via scripts/blender/export_sign_clip.py + scripts/qa/verify_sign_clip_bake.py (Blender 4.4.0; 5.2 not installed on workstation). Review gate REVIEW:PASS incl. new cookbook Z. Inter-letter flow and coarticulation uncertified; regional variation uncertified.",
+      "source_ref": "hero:meta"
+    },
+    {
+      "gloss": "HOSTS",
+      "category": "cloud-native",
+      "type": "fingerspell",
+      "status": "ai-reviewed",
+      "asllvd_ref": null,
+      "clip": null,
+      "face": [],
+      "reviewer": "ai-review-pipeline",
+      "notes": "Hero wave 2026-11-04: fingerspell H-O-S-T-S on Fiona (adult_female). No lexical HOST citation with usable formation in text references (Lifeprint host.htm is video-only; Handspeak search returned no text formation), so fingerspell chosen per gloss rule 3. H restaged 2026-11-04 follow-up (h1-h9): U handshape staged sideways (fingers horizontal out to the signer right, palm forward), turn shared across shoulder X/Z plus elbow X roll with the wrist kept neutral so it never creases (thank-you-style). Static letter holds eye-checked on Fiona (frontal world-up H close-up + side wrist check + signing-box staging stills, docs/assets/hero-handoff/HOSTS/); letter clips assets/clips/adult_female/sign-fs-<letter>.glb 72f@24fps BAKE_OK worst=0.0000 via scripts/blender/export_sign_clip.py + scripts/qa/verify_sign_clip_bake.py (Blender 4.4.0; 5.2 not installed on workstation). Review gate REVIEW:PASS. Inter-letter flow and coarticulation uncertified; regional variation uncertified.",
+      "source_ref": "hero:hosts"
+    },
+    {
+      "gloss": "MUSE",
+      "category": "cloud-native",
+      "type": "fingerspell",
+      "status": "ai-reviewed",
+      "asllvd_ref": null,
+      "clip": null,
+      "face": [],
+      "reviewer": "muse-code (muse-wonder-full-1.0)",
+      "notes": "Batch-16 wave-14 fingerspell 2026-11-05: spelled live on fiona via the engine letter-sequence player (spell-a-word cadence 260ms/letter). Hero fingerspell word: movement = fingerspell cadence, uncertified as lexical movement; regional variation uncertified.",
+      "source_ref": "hero:muse"
+    },
+    {
+      "gloss": "SPARK",
+      "category": "cloud-native",
+      "type": "fingerspell",
+      "status": "ai-reviewed",
+      "asllvd_ref": null,
+      "clip": null,
+      "face": [],
+      "reviewer": "muse-code (muse-wonder-full-1.0)",
+      "notes": "Batch-16 wave-14 fingerspell 2026-11-05: spelled live on fiona via the engine letter-sequence player (spell-a-word cadence 260ms/letter). Hero fingerspell word: movement = fingerspell cadence, uncertified as lexical movement; regional variation uncertified.",
+      "source_ref": "hero:spark"
+    },
+    {
+      "gloss": "WONDER",
+      "category": "cloud-native",
+      "type": "fingerspell",
+      "status": "ai-reviewed",
+      "asllvd_ref": null,
+      "clip": null,
+      "face": [],
+      "reviewer": "muse-code (muse-wonder-full-1.0)",
+      "notes": "Batch-16 wave-14 fingerspell 2026-11-05: spelled live on fiona via the engine letter-sequence player (spell-a-word cadence 260ms/letter). Hero fingerspell word: movement = fingerspell cadence, uncertified as lexical movement; regional variation uncertified.",
+      "source_ref": "hero:wonder"
+    },
+    {
+      "gloss": "GLIMMER",
+      "category": "cloud-native",
+      "type": "fingerspell",
+      "status": "ai-reviewed",
+      "asllvd_ref": null,
+      "clip": null,
+      "face": [],
+      "reviewer": "muse-code (muse-wonder-full-1.0)",
+      "notes": "Batch-16 wave-14 fingerspell 2026-11-05: spelled live on fiona via the engine letter-sequence player (spell-a-word cadence 260ms/letter). Hero fingerspell word: movement = fingerspell cadence, uncertified as lexical movement; regional variation uncertified.",
+      "source_ref": "hero:glimmer"
+    },
+    {
+      "gloss": "IMAGE",
+      "category": "cloud-native",
+      "type": "fingerspell",
+      "status": "ai-reviewed",
+      "asllvd_ref": null,
+      "clip": null,
+      "face": [],
+      "reviewer": "muse-code (muse-wonder-full-1.0)",
+      "notes": "Batch-16 wave-14 fingerspell 2026-11-05: spelled live on fiona via the engine letter-sequence player (spell-a-word cadence 260ms/letter). Hero fingerspell word: movement = fingerspell cadence, uncertified as lexical movement; regional variation uncertified.",
+      "source_ref": "hero:image"
+    },
+    {
+      "gloss": "VOICE",
+      "category": "cloud-native",
+      "type": "fingerspell",
+      "status": "ai-reviewed",
+      "asllvd_ref": null,
+      "clip": null,
+      "face": [],
+      "reviewer": "muse-code (muse-wonder-full-1.0)",
+      "notes": "Batch-16 wave-14 fingerspell 2026-11-05: spelled live on fiona via the engine letter-sequence player (spell-a-word cadence 260ms/letter). Hero fingerspell word: movement = fingerspell cadence, uncertified as lexical movement; regional variation uncertified.",
+      "source_ref": "hero:voice"
+    },
+    {
+      "gloss": "TRANSCRIBE",
+      "category": "cloud-native",
+      "type": "fingerspell",
+      "status": "ai-reviewed",
+      "asllvd_ref": null,
+      "clip": null,
+      "face": [],
+      "reviewer": "muse-code (muse-wonder-full-1.0)",
+      "notes": "Batch-16 wave-14 fingerspell 2026-11-05: spelled live on fiona via the engine letter-sequence player (spell-a-word cadence 260ms/letter). Hero fingerspell word: movement = fingerspell cadence, uncertified as lexical movement; regional variation uncertified.",
+      "source_ref": "hero:transcribe"
+    },
+    {
+      "gloss": "SAM",
+      "category": "cloud-native",
+      "type": "fingerspell",
+      "status": "ai-reviewed",
+      "asllvd_ref": null,
+      "clip": null,
+      "face": [],
+      "reviewer": "muse-code (muse-wonder-full-1.0)",
+      "notes": "Batch-16 wave-14 fingerspell 2026-11-05: spelled live on fiona via the engine letter-sequence player (spell-a-word cadence 260ms/letter). Hero fingerspell word: movement = fingerspell cadence, uncertified as lexical movement; regional variation uncertified.",
+      "source_ref": "hero:sam"
     }
   ]
 }

@@ -14,11 +14,11 @@ December scorecard with fresh fix / re-author / ship splits
 is committed, so the November splits (115 scored, fix 94 /
 re-author 5 / ship 16) are dated, not current.
 SIX, SEVEN, EIGHT carry thumb-contact FLAG; 9 stock emotes
-are unjudged. lexicon.v2 is 100 signs (100 proposed /
-0 reviewed). Port is open behind issue #2.
+are unjudged. lexicon.v2 is 112 signs (100 proposed /
+12 ai-reviewed hero fingerspell ports). Port is open behind issue #2.
 
-_counts checked 2026-12-29 against the README stamp
-(164 lexicon glosses: 64 v1 + 100 v2; 22 reviewed fiona
+_counts checked 2026-12-31 against the README stamp
+(176 lexicon glosses: 64 v1 + 112 v2; 22 reviewed fiona
 clips; 33 reviewed-signs rows; live index 140 rows)._
 
 Five signs carry a reference link beside the rig still and
