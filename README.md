@@ -93,6 +93,11 @@ _the export is one glb action: start hold, end hold, and the arc between._
 | --- | --- | --- |
 _the stance underneath every sign: rest, ready, active._
 
+| ![camera on hands](docs/assets/cam-hands.png) | ![camera on torso](docs/assets/cam-torso.png) |
+| --- | --- |
+_framing for the citation still: hands, then torso._
+
+
 
 
 ```bash
@@ -130,6 +135,10 @@ a model may propose a draft, but the validators dispose. the review gate in [doc
 ![friend playback index beside its reference](docs/assets/friend-playback-index.webp)
 _reviewers compare playback sheets next to reference stills: the friend index._
 
+![five reviewed signs in one strip](docs/assets/fiona-five-strip.webp)
+_five reviewed signs in one strip: hello, thank-you, yes, eight, first._
+
+
 
 reviewers compare playback sheets next to reference stills. generated images are foils, never references. a human reviewer makes the final call. human eye review is acceptance. per-sign verdicts live in [docs/reviewed-signs.md](docs/reviewed-signs.md), and [docs/inspiration.md](docs/inspiration.md) shows why image generators cannot stand in for the rigs. [docs/reviewer-guide.md](docs/reviewer-guide.md) describes the signer path, and [docs/ai-vs-rig/scorecards.md](docs/ai-vs-rig/scorecards.md) holds the per-gloss pose values.
 
@@ -150,9 +159,24 @@ _three entries from the motion gallery: friend, learn, hello._
 | --- | --- | --- |
 _three more from the gallery: must, hi, self._
 
+| ![load front poster](assets/motion/load/fiona/front/poster.webp) | ![line front poster](assets/motion/line/fiona/front/poster.webp) | ![welcome front poster](assets/motion/welcome/fiona/front/poster.webp) |
+| --- | --- | --- |
+_and three more: load, line, welcome._
+
+| ![friend moving](assets/motion/friend/fiona/front/motion.gif) | ![learn moving](assets/motion/learn/fiona/front/motion.gif) | ![hello moving](assets/motion/hello/fiona/front/motion.gif) |
+| --- | --- | --- |
+_the same three signs moving._
+
+
+
 | ![thank-you citation card](docs/assets/cards/thank-you.webp) | ![hello citation card](docs/assets/cards/hello.webp) | ![me citation card](docs/assets/cards/me.webp) |
 | --- | --- | --- |
 _per-sign citation cards: thank-you, hello, me._
+
+| ![self citation card](docs/assets/cards/self.webp) | ![yes citation card](docs/assets/cards/yes.webp) | ![goodbye citation card](docs/assets/cards/goodbye.webp) |
+| --- | --- | --- |
+_three more cards: self, yes, goodbye._
+
 
 
 
@@ -168,6 +192,11 @@ amazon ergo agents on amazon bedrock fit and repair sign poses in parallel workt
 | ![rest arms down before](docs/assets/batch9/rest-arms-down-fiona.png) | ![rest arms down after agent repair](docs/assets/batch9/rest-arms-down-exec-fiona.png) |
 | --- | --- |
 _an ergo agent repair, before and after: rest arms down._
+
+| ![jay before repair](docs/assets/batch9/rest-arms-down-jay.png) | ![jay after agent repair](docs/assets/batch9/rest-arms-down-exec-jay.png) |
+| --- | --- |
+_a second host, same repair: jay before and after._
+
 
 
 earlier drafting and review used meta models; see [docs/meta-models.md](docs/meta-models.md).
