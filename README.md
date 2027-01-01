@@ -89,6 +89,11 @@ _author in blender: imported, posed, playing._
 | --- | --- | --- |
 _the export is one glb action: start hold, end hold, and the arc between._
 
+| ![stance rest](docs/assets/posture-transition/side-rest.png) | ![stance ready](docs/assets/posture-transition/side-ready.png) | ![stance active](docs/assets/posture-transition/side-active.png) |
+| --- | --- | --- |
+_the stance underneath every sign: rest, ready, active._
+
+
 
 ```bash
 # render the citation still
@@ -115,6 +120,11 @@ python3 scripts/validate_gloss.py data/examples/gloss-demo.json
 python3 scripts/lint_lexicon.py
 ```
 
+| ![number 2](docs/assets/spike-hand-number-2.png) | ![number 3](docs/assets/spike-hand-number-3.png) | ![number 4](docs/assets/spike-hand-number-4.png) |
+| --- | --- | --- |
+_unambiguous test cases for the pose tables: numbers 2, 3, 4._
+
+
 a model may propose a draft, but the validators dispose. the review gate in [docs/ai-review.md](docs/ai-review.md) sets the bar: a clip must match its dictionary citation before it is called a sign. never improvise a sign or label a generic gesture as one.
 
 ![friend playback index beside its reference](docs/assets/friend-playback-index.webp)
@@ -135,6 +145,16 @@ reviewers compare playback sheets next to reference stills. generated images are
 | ![friend front poster](assets/motion/friend/fiona/front/poster.webp) | ![learn front poster](assets/motion/learn/fiona/front/poster.webp) | ![hello front poster](assets/motion/hello/fiona/front/poster.webp) |
 | --- | --- | --- |
 _three entries from the motion gallery: friend, learn, hello._
+
+| ![must front poster](assets/motion/must/fiona/front/poster.webp) | ![hi front poster](assets/motion/hi/fiona/front/poster.webp) | ![self front poster](assets/motion/self/fiona/front/poster.webp) |
+| --- | --- | --- |
+_three more from the gallery: must, hi, self._
+
+| ![thank-you citation card](docs/assets/cards/thank-you.webp) | ![hello citation card](docs/assets/cards/hello.webp) | ![me citation card](docs/assets/cards/me.webp) |
+| --- | --- | --- |
+_per-sign citation cards: thank-you, hello, me._
+
+
 
 
 _counts checked 2026-12-31: 176 lexicon glosses (64 v1 + 112 v2), 22 reviewed fiona clips, 33 reviewed-signs rows, 16 motion signs x 3 views (48 entries, 144 files), live index 140 rows._
