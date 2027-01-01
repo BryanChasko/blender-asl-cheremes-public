@@ -8,6 +8,11 @@ this repo is an asl sign dictionary and the pipeline that builds signing hosts: 
 </picture>
 _poster frame of the host fiona signing friend, front view, from the motion gallery._
 
+| ![cristine full body](docs/assets/lineup-cristine-full-body.png) | ![fiona full body](docs/assets/lineup-fiona-full-body.png) | ![fiona signing torso](docs/assets/lineup-fiona-signing-torso.png) |
+| --- | --- | --- |
+_the two host rigs full body, plus fiona in the signing torso framing. rendered headless with `scripts/blender/render_host_shots.py`._
+
+
 ## requirements and a rig
 
 you need blender 5.2 lts, python 3 and a host rig.
@@ -28,6 +33,10 @@ take the whole folder: the `.gltf`, its `.bin` and `textures/`. the scripts
 read `.glb`, so import the `.gltf` in blender and export it as `<id>.glb`. a sibling
 `sumerian-hosts` checkout holds the same rigs at `fixtures/hosts/<id>/<id>.glb`
 (fiona, cristine, grace, maya, jay, luke, preston, wes, alien).
+
+![imported fiona rig in the blender window](docs/assets/gui-step1-imported.png)
+_the imported fiona rig in the blender window, first of three gui steps._
+
 
 the experiment takes its inspiration from GenASL — the
 [genai-asl-avatar-generator](https://github.com/aws-samples/genai-asl-avatar-generator)
@@ -57,7 +66,39 @@ a sign is built from cheremes, the smallest contrastive parts of a sign. this re
 - movement: the path the hand travels, such as the forward-down arc of thank-you.
 - palm orientation: which way the palm faces. presets cover nearly every case.
 
+| ![handshape a](docs/assets/spike-hand-a.png) | ![handshape b](docs/assets/spike-hand-b.png) | ![handshape f](docs/assets/spike-hand-f.png) |
+| --- | --- | --- |
+_three handshapes from the pose tables: a, b, f._
+
+| ![hello at the forehead](docs/assets/location-sign-hello.png) | ![thank-you at the chin](docs/assets/spike-sign-thank-you.png) | ![me at the chest](docs/assets/location-sign-me.png) |
+| --- | --- | --- |
+_three locations: hello at the forehead, thank-you at the chin, me at the chest._
+
+| ![thank-you arc frame 1](docs/assets/sign-thank-you-move/frame_0001.png) | ![thank-you arc frame 24](docs/assets/sign-thank-you-move/frame_0024.png) | ![thank-you arc frame 48](docs/assets/sign-thank-you-move/frame_0048.png) |
+| --- | --- | --- |
+_one movement, three frames: the forward-down arc of thank-you._
+
+
 start and end arm poses live in the pose tables in `scripts/blender/render_host_shots.py`. author in blender, render a still, and compare it with the dictionary citation before exporting.
+
+| ![step 1 imported](docs/assets/gui-step1-imported.png) | ![step 2 posed](docs/assets/gui-step2-posed.png) | ![step 3 playing](docs/assets/gui-step3-playing.png) |
+| --- | --- | --- |
+_author in blender: imported, posed, playing._
+
+| ![thank-you start hold](docs/assets/spike-sign-thank-you.png) | ![thank-you end hold](docs/assets/spike-sign-thank-you-end.png) | ![thank-you mid-arc](docs/assets/sign-thank-you-move/frame_0024.png) |
+| --- | --- | --- |
+_the export is one glb action: start hold, end hold, and the arc between._
+
+| ![stance rest](docs/assets/posture-transition/side-rest.png) | ![stance ready](docs/assets/posture-transition/side-ready.png) | ![stance active](docs/assets/posture-transition/side-active.png) |
+| --- | --- | --- |
+_the stance underneath every sign: rest, ready, active._
+
+| ![camera on hands](docs/assets/cam-hands.png) | ![camera on torso](docs/assets/cam-torso.png) |
+| --- | --- |
+_framing for the citation still: hands, then torso._
+
+
+
 
 ```bash
 # render the citation still
@@ -84,7 +125,20 @@ python3 scripts/validate_gloss.py data/examples/gloss-demo.json
 python3 scripts/lint_lexicon.py
 ```
 
+| ![number 2](docs/assets/spike-hand-number-2.png) | ![number 3](docs/assets/spike-hand-number-3.png) | ![number 4](docs/assets/spike-hand-number-4.png) |
+| --- | --- | --- |
+_unambiguous test cases for the pose tables: numbers 2, 3, 4._
+
+
 a model may propose a draft, but the validators dispose. the review gate in [docs/ai-review.md](docs/ai-review.md) sets the bar: a clip must match its dictionary citation before it is called a sign. never improvise a sign or label a generic gesture as one.
+
+![friend playback index beside its reference](docs/assets/friend-playback-index.webp)
+_reviewers compare playback sheets next to reference stills: the friend index._
+
+![five reviewed signs in one strip](docs/assets/fiona-five-strip.webp)
+_five reviewed signs in one strip: hello, thank-you, yes, eight, first._
+
+
 
 reviewers compare playback sheets next to reference stills. generated images are foils, never references. a human reviewer makes the final call. human eye review is acceptance. per-sign verdicts live in [docs/reviewed-signs.md](docs/reviewed-signs.md), and [docs/inspiration.md](docs/inspiration.md) shows why image generators cannot stand in for the rigs. [docs/reviewer-guide.md](docs/reviewer-guide.md) describes the signer path, and [docs/ai-vs-rig/scorecards.md](docs/ai-vs-rig/scorecards.md) holds the per-gloss pose values.
 
@@ -97,6 +151,36 @@ reviewers compare playback sheets next to reference stills. generated images are
   its public-safe index is [data/motion-manifest.public.json](data/motion-manifest.public.json):
   16 fiona signs x 3 views (48 entries, 144 files); the live index serves 140 rows.
 
+| ![friend front poster](assets/motion/friend/fiona/front/poster.webp) | ![learn front poster](assets/motion/learn/fiona/front/poster.webp) | ![hello front poster](assets/motion/hello/fiona/front/poster.webp) |
+| --- | --- | --- |
+_three entries from the motion gallery: friend, learn, hello._
+
+| ![must front poster](assets/motion/must/fiona/front/poster.webp) | ![hi front poster](assets/motion/hi/fiona/front/poster.webp) | ![self front poster](assets/motion/self/fiona/front/poster.webp) |
+| --- | --- | --- |
+_three more from the gallery: must, hi, self._
+
+| ![load front poster](assets/motion/load/fiona/front/poster.webp) | ![line front poster](assets/motion/line/fiona/front/poster.webp) | ![welcome front poster](assets/motion/welcome/fiona/front/poster.webp) |
+| --- | --- | --- |
+_and three more: load, line, welcome._
+
+| ![friend moving](assets/motion/friend/fiona/front/motion.gif) | ![learn moving](assets/motion/learn/fiona/front/motion.gif) | ![hello moving](assets/motion/hello/fiona/front/motion.gif) |
+| --- | --- | --- |
+_the same three signs moving._
+
+
+
+| ![thank-you citation card](docs/assets/cards/thank-you.webp) | ![hello citation card](docs/assets/cards/hello.webp) | ![me citation card](docs/assets/cards/me.webp) |
+| --- | --- | --- |
+_per-sign citation cards: thank-you, hello, me._
+
+| ![self citation card](docs/assets/cards/self.webp) | ![yes citation card](docs/assets/cards/yes.webp) | ![goodbye citation card](docs/assets/cards/goodbye.webp) |
+| --- | --- | --- |
+_three more cards: self, yes, goodbye._
+
+
+
+
+
 _counts checked 2026-12-31: 176 lexicon glosses (64 v1 + 112 v2), 22 reviewed fiona clips, 33 reviewed-signs rows, 16 motion signs x 3 views (48 entries, 144 files), live index 140 rows._
 - `scripts/` - blender render and export scripts, gloss validators, and qa tools.
 - `tests/` - unit tests for the pose metrics.
@@ -104,6 +188,16 @@ _counts checked 2026-12-31: 176 lexicon glosses (64 v1 + 112 v2), 22 reviewed fi
 ## built with amazon ergo agents
 
 amazon ergo agents on amazon bedrock fit and repair sign poses in parallel worktrees, and draft and audit these docs. an agent can only finish after the tests, the four-host gate and the bake check pass; a person still reviews the playback. runs, costs and what was slow are in [docs/ergo-agents.md](docs/ergo-agents.md).
+
+| ![rest arms down before](docs/assets/batch9/rest-arms-down-fiona.png) | ![rest arms down after agent repair](docs/assets/batch9/rest-arms-down-exec-fiona.png) |
+| --- | --- |
+_an ergo agent repair, before and after: rest arms down._
+
+| ![jay before repair](docs/assets/batch9/rest-arms-down-jay.png) | ![jay after agent repair](docs/assets/batch9/rest-arms-down-exec-jay.png) |
+| --- | --- |
+_a second host, same repair: jay before and after._
+
+
 
 earlier drafting and review used meta models; see [docs/meta-models.md](docs/meta-models.md).
 
